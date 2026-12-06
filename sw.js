@@ -1,5 +1,5 @@
-const cacheName = 'quality-library-shell-2';
-const shell = ['./','./index.html','./library.css','./library.mjs','./workspace.mjs','./prototype.mjs','./manifest.webmanifest','./library-icon.svg'];
+const cacheName = 'quality-library-shell-3';
+const shell = ['./','./index.html','./library.css','./library.mjs?v=academy-2','./workspace.mjs?v=academy-2','./prototype.mjs','./manifest.webmanifest','./library-icon.svg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(shell))));
 self.addEventListener('activate', event => event.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('quality-library-shell-') && key !== cacheName).map(key => caches.delete(key))))

@@ -682,7 +682,25 @@ async function chooseBackup(file) {
           const snapshots = await Promise.all(refs.map(target => transaction.get(target)));
           let count = 0;
           for (const [index, row] of current.entries()) {
-            if (snapshots[index].exists()) continue;
+            const existing = snapshots[index];
+            if (existing.exists()) {
+              if (row.group !== 'courses' || row.data.legacySource !== 'app-problem-solving' ||
+                  existing.get('legacySource') || existing.get('trashedAt')) continue;
+              const old = courseModules(existing.data());
+              const source = courseModules(row.data);
+              if (old.length !== source.length || old.some((module, i) =>
+                  module.id !== source[i].id || module.lessons.length !== source[i].lessons.length ||
+                  module.lessons.some((lesson, j) => lesson.id !== source[i].lessons[j].id))) continue;
+              transaction.update(refs[index], {
+                legacySource: row.data.legacySource, resources: row.data.resources,
+                modules: old.map((module,i) => ({
+                  ...module, reference: source[i].reference, lessons: module.lessons.map((lesson,j) => ({
+                    ...source[i].lessons[j], ...lesson
+                  }))
+                }))
+              });
+              continue;
+            }
             transaction.set(refs[index], row.data);
             count++;
           }

@@ -2,7 +2,7 @@ import {
   auth, db, registerLibrary, openCatalogPdf, clearPdf, restoreFolders,
   navigatePdf, zoomPdf, findPdfPages
 } from './prototype.mjs';
-import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs';
+import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs?v=academy-2';
 import { onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js';
 import {
   collection, doc, getDocFromServer, onSnapshot, runTransaction, updateDoc, setDoc, serverTimestamp
