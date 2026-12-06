@@ -82,3 +82,7 @@ La seconda revisione riprende le tre onde, i riflessi a 119° e la sfocatura a 7
 **Personalizza** permette di cambiare colore, tema, trasparenza, dimensione del testo, arrotondamento, visibilità delle onde, riquadri della Scrivania e nomi del menu. Le modifiche sono visibili in anteprima e si salvano nel browser. **Ripristina impostazioni iniziali** ripropone il bordeaux e i valori originali, da confermare con **Salva impostazioni**. Il collegamento a Control Room apre una scheda separata.
 
 Academy raggruppa i comandi secondari in **Gestisci modulo** e **Gestisci lezione**. I comandi di studio restano a portata di mano. Nei browser compatibili la Scrivania usa la rifrazione SVG ai bordi ripresa da ProblemSolvingApp, con il trattamento più semplice come alternativa.
+
+### Indice di Academy
+
+**Academy** apre una vista dedicata con indice dei moduli, lezione selezionata e appunti salvabili per lezione. **Inizia il corso** e **Riprendi** aprono direttamente il modulo e la lezione di destinazione. Su schermi stretti le colonne sono disposte in verticale.

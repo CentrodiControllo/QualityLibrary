@@ -326,3 +326,55 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
 #courses-list fieldset .inline {align-items:baseline;line-height:1.4;margin:.1rem 0}
 #courses-list fieldset input[type="radio"] {flex:none}
 dialog form .inline input:is([type="checkbox"],[type="radio"]) {width:auto;flex:none}
+
+/* Indice di Academy: moduli e lezioni si aprono nel loro contesto. */
+.academy-outline {margin:.8rem 0 1rem}
+.academy-outline > h4 {margin:0 0 .45rem;font-size:1.04rem}
+.academy-module,.academy-lesson {min-width:0;border:1px solid var(--line);border-radius:.7rem;overflow:hidden}
+.academy-module {margin:.55rem 0;background:color-mix(in srgb,var(--surface) 44%,transparent)}
+.academy-lesson {margin:.45rem 0;background:color-mix(in srgb,var(--surface) 68%,transparent)}
+:is(.academy-course-summary,.academy-module-summary,.academy-lesson-summary) {
+  display:flex;align-items:center;gap:.45rem .8rem;flex-wrap:wrap;list-style:none;padding:.55rem .7rem;
+}
+:is(.academy-course-summary,.academy-module-summary,.academy-lesson-summary)::-webkit-details-marker {display:none}
+:is(.academy-course-summary,.academy-module-summary,.academy-lesson-summary)::before {
+  content:"";width:.44rem;height:.44rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;
+  transform:rotate(-45deg);margin-right:.2rem;flex:none;
+}
+details[open] > :is(.academy-course-summary,.academy-module-summary,.academy-lesson-summary)::before {
+  transform:rotate(45deg);
+}
+.academy-title {flex:1;min-width:min(13rem,100%);overflow-wrap:anywhere}
+.academy-status {max-width:100%;font-weight:500;overflow-wrap:anywhere}
+.academy-module[open] > summary,.academy-lesson[open] > summary {border-bottom:1px solid var(--line)}
+.academy-module-body,.academy-content {min-width:0;padding:.6rem .7rem}
+.academy-module-actions {margin-top:.7rem}
+.academy-reference {font-size:.875rem;color:var(--muted);margin:0 0 .5rem}
+.academy-content > p:first-child {margin-top:.2rem}
+
+body[data-view="library"] #courses,body[data-view="academy"] :is(.dashboard,#catalog,#cards,#collections,#data-tools,#manage,#add) {display:none}
+body[data-view="academy"] #courses {margin-top:0}
+.academy-study {display:grid;grid-template-columns:minmax(12rem,.85fr) minmax(0,1.65fr) minmax(12rem,.9fr);gap:.8rem;align-items:start;margin:.8rem 0 1rem}
+.academy-study > * {min-width:0;overflow-wrap:anywhere}
+.academy-study .academy-outline {margin:0}
+.academy-stage,.academy-notes {border:1px solid var(--line);border-radius:.7rem;background:var(--surface);padding:.75rem}
+.academy-stage > .academy-content {padding:0}
+.academy-stage > :first-child,.academy-notes > :first-child {margin-top:0}
+.study-title {margin:0 0 .45rem;font-size:1.13rem}
+.study-notes textarea {margin:.35rem 0;min-height:8rem;background:var(--control-surface)}
+.study-notes label {font-weight:650}
+.study-notes textarea {font-weight:400}
+.academy-lesson-trigger {display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.1rem;width:100%;margin:.35rem 0;border-radius:.6rem;white-space:normal}
+.academy-lesson-trigger[aria-current="location"] {outline:2px solid var(--app-color);outline-offset:-2px}
+.academy-lesson-trigger .academy-title {flex:auto;min-width:0}
+.academy-module-body .academy-module-summary {padding-inline:.4rem}
+.academy-content {overflow-wrap:anywhere}
+.academy-stage fieldset {max-width:100%;min-width:0}
+@media(min-width:801px) and (max-width:1130px) {
+  .academy-study {grid-template-columns:minmax(12rem,.75fr) minmax(0,1.5fr)}
+  .academy-study > .academy-notes {grid-column:2}
+}
+@media(max-width:800px) {
+  .academy-study {grid-template-columns:1fr}
+  .academy-module-summary .academy-title {min-width:min(10rem,100%)}
+}

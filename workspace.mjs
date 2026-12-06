@@ -13,6 +13,9 @@ let documents = [];
 let entries = { cards: [], collections: [], courses: [] };
 let subscriptions = [];
 const quizResults = new Map();
+const openStudy = new Map();
+const noteDrafts = new Map();
+const noteFeedback = new Map();
 
 function node(tag, value = '', className = '') {
   const result = document.createElement(tag);
@@ -289,7 +292,7 @@ function moduleAction(course, module, transform) {
     item.id === module.id ? { ...item, lessons: transform(item.lessons) } : item) }));
 }
 function cloneLesson(lesson) {
-  return { ...lesson, id: crypto.randomUUID(), done: false };
+  return { ...lesson, id: crypto.randomUUID(), done: false, personalNote: '' };
 }
 function lessonMaterials(lesson, course) {
   const panel = node('details');
@@ -408,7 +411,55 @@ function academyMenu(label, controls) {
   return menu;
 }
 
-function courseDetail(container, course) {
+function indexSummary(title, detail, className) {
+  const summary = node('summary', '', className);
+  summary.append(node('span', title, 'academy-title'), node('small', detail, 'academy-status'));
+  return summary;
+}
+
+function studyNotes(course, module, lesson) {
+  const key = course.id + '/' + module.id + '/' + lesson.id;
+  const form = node('form', '', 'study-notes');
+  form.dataset.noteKey = key;
+  const label = node('label', 'Appunti della lezione');
+  const area = node('textarea');
+  area.rows = 10;
+  area.maxLength = 4000;
+  area.value = noteDrafts.get(key) ?? lesson.personalNote ?? '';
+  area.placeholder = 'Scrivi un appunto…';
+  label.append(area);
+  const message = node('p');
+  message.setAttribute('role','status');
+  message.textContent = noteFeedback.get(key) || '';
+  const setFeedback = text => {
+    noteFeedback.set(key,text);
+    message.textContent = text;
+  };
+  const save = node('button','Salva appunti','primary');
+  form.append(label,save,message);
+  area.oninput = () => { noteDrafts.set(key,area.value); setFeedback('Modifiche da salvare.'); };
+  form.onsubmit = async event => {
+    event.preventDefault();
+    const value = area.value;
+    const account = uid;
+    save.disabled = true;
+    setFeedback('Salvataggio…');
+    try {
+      await moduleAction(course,module,items => items.map(item => item.id === lesson.id ? { ...item, personalNote: value } : item));
+      if (uid !== account) return;
+      if (noteDrafts.get(key) === value) noteDrafts.delete(key);
+      setFeedback(noteDrafts.has(key) ? 'Modifiche da salvare.' : 'Appunti salvati.');
+      const current = document.querySelectorAll('.study-notes[data-note-key]');
+      for (const displayed of current) {
+        if (displayed.dataset.noteKey === key) displayed.querySelector('[role=status]').textContent = noteFeedback.get(key);
+      }
+    } catch { if (uid === account) setFeedback('Salvataggio non riuscito. Riprova.'); }
+    finally { save.disabled = false; }
+  };
+  return form;
+}
+
+function courseDetail(container, course, openOutline) {
   const modules = courseModules(course);
   const lessons = modules.flatMap(module => module.lessons);
   const done = lessons.filter(lesson => lesson.done).length;
@@ -427,13 +478,57 @@ function courseDetail(container, course) {
   const courseActions = node('div', '', 'row academy-actions');
   if (course.legacySource === 'app-problem-solving') courseActions.append(legacyProgressControl(course));
   const last = lessons.find(lesson => lesson.id === course.lastLessonId);
-  if (last) courseActions.append(action('Riprendi: ' + last.title, () => document.getElementById('lesson-' + last.id)?.scrollIntoView()));
+  if (last) courseActions.append(action('Riprendi: ' + last.title, () => selectLesson(last.id, true)));
+  else if (lessons.length) courseActions.append(action('Inizia il corso', () => selectLesson(lessons[0].id, true)));
   courseActions.append(action('Aggiungi modulo', () => createModule(course)));
   container.append(courseActions);
-  for (const module of modules) {
-    const block = node('div', '', 'lesson');
-    block.append(node('h4', module.title));
-    if (module.reference) block.append(node('p', 'Nel manuale · ' + module.reference));
+  if (!modules.length) {
+    container.append(node('p', 'Aggiungi un modulo per organizzare le lezioni.'));
+    return;
+  }
+  const layout = node('div', '', 'academy-study');
+  const outline = node('nav', '', 'academy-outline');
+  outline.setAttribute('aria-label', 'Indice del corso');
+  const stage = node('section', '', 'academy-stage');
+  stage.setAttribute('aria-label', 'Lezione');
+  const notes = node('aside', '', 'academy-notes');
+  notes.setAttribute('aria-label', 'Appunti');
+  const index = new Map();
+  outline.append(node('h4', 'Indice del corso'));
+  stage.append(node('p','Scegli una lezione dall’indice per iniziare.'));
+  notes.append(node('p','Gli appunti compaiono quando apri una lezione.'));
+  layout.append(outline,stage,notes);
+  container.append(layout);
+  function selectLesson(id, focus) {
+    const entry = index.get(id);
+    if (!entry) return;
+    if (focus) entry.modulePanel.open = true;
+    openStudy.set(course.id,id);
+    for (const [lessonId, indexed] of index) {
+      if (lessonId === id) indexed.trigger.setAttribute('aria-current','location');
+      else indexed.trigger.removeAttribute('aria-current');
+    }
+    const heading = node('h4',entry.title,'study-title');
+    heading.tabIndex = -1;
+    stage.replaceChildren(heading,entry.body);
+    notes.replaceChildren(studyNotes(course,entry.module,entry.lesson));
+    if (focus) {
+      heading.focus({preventScroll:true});
+      stage.scrollIntoView({block:'nearest'});
+    }
+  }
+  for (const [moduleIndex, module] of modules.entries()) {
+    const moduleKey = course.id + '/module/' + module.id;
+    const block = node('details', '', 'academy-module');
+    block.dataset.moduleId = module.id;
+    block.dataset.outlineKey = moduleKey;
+    block.setAttribute('name', 'academy-modules-' + course.id);
+    block.open = openOutline.has(moduleKey);
+    const moduleDone = module.lessons.filter(lesson => lesson.done).length;
+    block.append(indexSummary('Modulo ' + (moduleIndex + 1) + ' · ' + module.title,
+      moduleDone + ' di ' + module.lessons.length + ' completate', 'academy-module-summary'));
+    const moduleBody = node('div', '', 'academy-module-body');
+    if (module.reference) moduleBody.append(node('p', 'Riferimento nel manuale: ' + module.reference, 'academy-reference'));
     const mainActions = node('div', '', 'row academy-actions');
     mainActions.append(action('Aggiungi lezione', () => createLesson(course, module)));
     const controls = node('div', '', 'academy-action-grid');
@@ -448,11 +543,17 @@ function courseDetail(container, course) {
         () => perform(() => mutateCourse(course.id, current => ({ modules: moved(courseModules(current), module.id, step) }))))),
       action('Elimina modulo', () => confirmAction('Elimina modulo', 'Eliminare il modulo e le sue lezioni?', () =>
         mutateCourse(course.id, current => ({ modules: courseModules(current).filter(entry => entry.id !== module.id) })))));
-    block.append(mainActions, academyMenu('Gestisci modulo', controls));
-    for (const lesson of module.lessons) {
-      const row = node('div', '', 'lesson');
-      row.id = 'lesson-' + lesson.id;
-      row.append(node('strong', lesson.title), node('p', lesson.description));
+    const moduleActions = node('div', '', 'academy-module-actions');
+    moduleActions.append(mainActions, academyMenu('Gestisci modulo', controls));
+    if (!module.lessons.length) moduleBody.append(node('p', 'Questo modulo non contiene ancora lezioni.'));
+    for (const [lessonIndex, lesson] of module.lessons.entries()) {
+      const lessonState = lesson.done ? 'Completata' : lesson.id === course.lastLessonId ? 'Da riprendere' : 'Da fare';
+      const lessonLabel = (moduleIndex + 1) + '.' + (lessonIndex + 1) + ' · ' + lesson.title;
+      const trigger = action('', () => selectLesson(lesson.id,true));
+      trigger.className = 'academy-lesson-trigger';
+      trigger.append(node('span',lessonLabel,'academy-title'),node('small',lessonState,'academy-status'));
+      const row = node('div', '', 'academy-content');
+      row.append(node('p', lesson.description));
       if (lesson.questions?.length || lesson.example || lesson.lab) row.append(lessonMaterials(lesson, course));
       if (safeUrl(lesson.url)) row.append(link('Apri materiale', lesson.url));
       linkedDocuments(row, lesson.documentIds);
@@ -479,10 +580,15 @@ function courseDetail(container, course) {
         action('Elimina', () => confirmAction('Elimina lezione', 'Eliminare questa lezione?', () =>
           moduleAction(course, module, items => items.filter(item => item.id !== lesson.id)))));
       row.append(studyActions, academyMenu('Gestisci lezione', lessonControls));
-      block.append(row);
+      index.set(lesson.id,{title:lessonLabel,body:row,module,lesson,modulePanel:block,trigger});
+      moduleBody.append(trigger);
     }
-    container.append(block);
+    moduleBody.append(moduleActions);
+    block.append(moduleBody);
+    outline.append(block);
   }
+  const selected = openStudy.get(course.id);
+  if (selected) selectLesson(selected,false);
 }
 function trash(group, item) {
   confirmAction('Sposta nel cestino', 'Il riferimento verrà spostato nel cestino. Il file originale resta su Drive.', () =>
@@ -492,7 +598,8 @@ export function trashDocument(item) { trash('documents', item); }
 
 function renderGroup(group) {
   const container = el(group + '-list');
-  const expanded = new Set([...container.querySelectorAll('details[open]')].map(entry => entry.dataset.id));
+  const expanded = new Set([...container.querySelectorAll(':scope > details[data-id][open]')].map(entry => entry.dataset.id));
+  const openOutline = new Set([...container.querySelectorAll('details[data-outline-key][open]')].map(entry => entry.dataset.outlineKey));
   container.replaceChildren();
   const term = el('search').value.trim().toLocaleLowerCase('it');
   const visible = entries[group].filter(item => !item.trashedAt && [item.title,item.description,
@@ -503,7 +610,13 @@ function renderGroup(group) {
     const detail = node('details', '', 'workspace-detail');
     detail.dataset.id = item.id;
     detail.open = expanded.has(item.id);
-    detail.append(node('summary', item.title));
+    if (group === 'courses') {
+      const modules = courseModules(item);
+      const lessons = modules.flatMap(module => module.lessons);
+      detail.append(indexSummary(item.title,
+        (modules.length === 1 ? '1 modulo' : modules.length + ' moduli') + ' · ' +
+        (lessons.length === 1 ? '1 lezione' : lessons.length + ' lezioni'), 'academy-course-summary'));
+    } else detail.append(node('summary', item.title));
     if (group === 'cards') cardText(detail, item.description);
     else if (item.description) detail.append(node('p', item.description));
     if (storedImage(item.image)) {
@@ -513,7 +626,7 @@ function renderGroup(group) {
       detail.append(img);
     }
     linkedDocuments(detail, item.documentIds);
-    if (group === 'courses') courseDetail(detail, item);
+    if (group === 'courses') courseDetail(detail, item, openOutline);
     const controls = node('div', '', 'row');
     controls.append(action('Modifica', () => edit(group, item)), action('Cestina', () => trash(group, item)));
     if (group === 'courses') {
@@ -560,6 +673,9 @@ export function setWorkspaceUser(user) {
   subscriptions = [];
   uid = user;
   quizResults.clear();
+  openStudy.clear();
+  noteDrafts.clear();
+  noteFeedback.clear();
   documents = [];
   entries = { cards: [], collections: [], courses: [] };
   if (!uid && dialog.open) dialog.close();
@@ -606,6 +722,7 @@ function ids(value) { return Array.isArray(value) ? value.filter(id => typeof id
 function cleanLesson(lesson) {
   const clean = {
     id: lesson.id, title: string(lesson.title, 140), description: string(lesson.description, 2000),
+    personalNote: string(lesson.personalNote,4000),
     url: safeUrl(string(lesson.url, 600)), done: lesson.done === true, documentIds: ids(lesson.documentIds).slice(0, 20)
   };
   for (const field of ['level','example','exercise','solution']) {

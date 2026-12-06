@@ -136,14 +136,4 @@ document.getElementById('appearance-reset').addEventListener('click', () => {
 });
 document.getElementById('appearance-cancel').addEventListener('click', () => dialog.close());
 dialog.addEventListener('close', () => apply(saved));
-function activeLink() {
-  const hash = location.hash || '#home';
-  for (const label of labels) {
-    const link = label.closest('a');
-    if (link.getAttribute('href') === hash) link.setAttribute('aria-current','location');
-    else link.removeAttribute('aria-current');
-  }
-}
-window.addEventListener('hashchange', activeLink);
 apply(saved);
-activeLink();
