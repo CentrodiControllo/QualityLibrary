@@ -22,6 +22,9 @@ Prototipo tecnico statico. Apri la [pagina di collaudo su GitHub Pages](https://
 
 - Controllata la sintassi del modulo con Node.js.
 - Simulati con servizi sostitutivi l'accesso e l'uscita, l'abilitazione dei comandi, la scrittura e la lettura Firestore, il consenso Drive, l'annullamento Picker, il corpo multipart dell'upload e la gestione HTTP 401.
-- Restano da collaudare con gli account reali Firebase Authentication, le regole Firestore pubblicate, OAuth, la selezione e il download privati e l'upload. Il rendering PDF.js effettivo non è coperto dalle simulazioni.
+- Il 6 dicembre 2026 la pagina è stata aperta su GitHub Pages. Verificati nel browser il rendering di un PDF locale di due pagine e il passaggio dalla prima alla seconda.
+- Con sessione Firebase reale, verificati accesso, conferma di scrittura del dato di prova e rilettura dal server Firestore.
+- Con l'account Google autorizzato nel browser, verificati consenso OAuth con `drive.file`, upload di un PDF sintetico nella radice di Il mio Drive, selezione dello stesso PDF tramite Picker, download autenticato e apertura in PDF.js.
+- Il collaudo ha usato l'account Firebase autorizzato. Il rifiuto delle richieste di altri utenti e le impostazioni di condivisione del file caricato non sono stati verificati separatamente nella console.
 
 [Riferimento Firebase Authentication](https://firebase.google.com/docs/auth/web/password-auth) · [Guida Google Picker](https://developers.google.com/workspace/drive/picker/guides/web-picker) · [Upload Drive](https://developers.google.com/workspace/drive/api/guides/manage-uploads) · [Esempi PDF.js](https://mozilla.github.io/pdf.js/examples/)
