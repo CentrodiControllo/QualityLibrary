@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=library-covers-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
+<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=category-columns-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
 </head>
 <body data-view="scrivania">
 <aside class="sidebar">
@@ -71,6 +71,15 @@
         <label class="inline"><input name="academy" type="checkbox" checked> Academy</label>
       </fieldset>
       <fieldset>
+        <legend>Disposizione della Biblioteca</legend>
+        <label>Colonne delle categorie <select name="catalog-columns">
+          <option value="1">Una colonna</option><option value="2">Due colonne</option><option value="3">Tre colonne</option>
+        </select></label>
+        <p class="appearance-help">I file restano in verticale nella loro categoria. Su telefoni stretti, le colonne si dispongono una sotto l’altra.</p>
+        <p>Ordine delle categorie</p>
+        <ol id="catalog-order-options" class="catalog-order-options"></ol>
+      </fieldset>
+      <fieldset>
         <legend>Nomi nel menu laterale</legend>
         <label>Scrivania<input name="label-home" maxlength="30" value="Scrivania"></label><label>Biblioteca<input name="label-catalog" maxlength="30" value="Biblioteca"></label><label>Schede rapide<input name="label-cards" maxlength="30" value="Schede rapide"></label><label>Raccolte<input name="label-collections" maxlength="30" value="Raccolte"></label><label>Academy<input name="label-courses" maxlength="30" value="Academy"></label><label>Backup e cestino<input name="label-data-tools" maxlength="30" value="Backup e cestino"></label>
       </fieldset>
@@ -102,7 +111,7 @@
     <p id="chosen" role="status"></p>
     <form id="document-form" hidden>
       <label>Titolo <input id="document-title" maxlength="160" required></label>
-      <label>Categoria <select id="document-category"></select></label>
+      <label>Categoria di destinazione <select id="document-category" required></select></label><p id="category-tip" class="appearance-help" hidden>Puoi archiviare questo file in HTML oppure scegliere un’altra categoria.</p>
       <label id="document-category-new-label" hidden>Nome della nuova categoria <input id="document-category-new" maxlength="80"></label>
       <button id="save-document" class="primary">Salva in Biblioteca</button>
     </form>
@@ -144,5 +153,5 @@
       </div>
       <p id="firestore-status" role="status"></p>
     </section></div>
-</main><script type="module" src="./appearance.mjs?v=preferences-3"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=library-covers-1"></script>
+</main><script type="module" src="./appearance.mjs?v=category-columns-1"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=category-columns-1"></script>
 </body></html>

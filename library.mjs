@@ -17,7 +17,8 @@ let items = [];
 let unsubscribe;
 let userId;
 let chosen;
-const baseCategories = ['Auditor','Problem Solving','Corsi'];
+const baseCategories = ['Auditor','HTML','Problem Solving','Corsi'];
+const uncategorizedOption = '__no_category__';
 const newCategory = '__new_category__';
 let active;
 let editing;
@@ -63,7 +64,10 @@ function list(target, records, empty, controls = false) {
     const row = node('li');
     const open = button('', () => read(item), 'doc-open');
     if (covers) open.append(cover(item));
-    open.append(node('strong', item.title), node('small', [item.category, item.subcategory].filter(Boolean).join(' → ') || 'Senza categoria'));
+    const metadata = node('span', '', 'document-card-label');
+    metadata.append(node('strong', item.title), node('small',
+      [documentKind(item),item.subcategory].filter(Boolean).join(' · ')));
+    open.append(metadata);
     row.append(open);
     if (controls) {
       const actions = node('div', '', 'actions');
@@ -117,9 +121,11 @@ function categoryInputs(prefix, selected = '') {
   const field = el(prefix + '-category-new');
   const names = categoryNames();
   const match = names.find(name => categoryKey(name) === categoryKey(selected));
-  control.replaceChildren(new Option('Senza categoria',''),...names.map(name => new Option(name,name)),
-    new Option('＋ Nuova categoria…',newCategory));
-  control.value = match || (selected ? newCategory : '');
+  const placeholder = new Option('Scegli una categoria','');
+  placeholder.disabled = true;
+  control.replaceChildren(placeholder,...names.map(name => new Option(name,name)),
+    new Option('＋ Nuova categoria…',newCategory),new Option('Senza categoria',uncategorizedOption));
+  control.value = match || (selected ? newCategory : prefix === 'edit' ? uncategorizedOption : '');
   field.value = match ? '' : selected;
   categoryField(prefix);
 }
@@ -132,9 +138,11 @@ function categoryField(prefix) {
 
 function readCategory(prefix) {
   const selected = el(prefix + '-category').value;
+  if (!selected) throw new Error('Scegli la categoria di destinazione.');
+  if (selected === uncategorizedOption) return '';
   if (selected !== newCategory) return selected;
   const name = el(prefix + '-category-new').value.trim().replace(/\s+/g,' ');
-  if (!name || name === newCategory) throw new Error('Scrivi il nome della nuova categoria.');
+  if (!name || [newCategory,uncategorizedOption].includes(name)) throw new Error('Scrivi il nome della nuova categoria.');
   return categoryNames().find(category => categoryKey(category) === categoryKey(name)) || name;
 }
 
@@ -154,15 +162,25 @@ function renderCatalog(records, names) {
   const query = el('search').value.trim();
   const selection = el('category-filter').value;
   const favoriteOnly = el('favorites').getAttribute('aria-pressed') === 'true';
-  const sections = selection ? [selection] : [...names,''];
+  let savedOrder = [];
+  try { savedOrder = JSON.parse(document.documentElement.dataset.catalogOrder || '[]'); }
+  catch { /* Use the default order if preferences are unavailable. */ }
+  const positions = new Map(savedOrder.map((name,index) => [categoryKey(name),index]));
+  const ordered = [...names].sort((a,b) =>
+    (positions.get(categoryKey(a)) ?? positions.size) - (positions.get(categoryKey(b)) ?? positions.size));
+  const sections = selection ? [selection] : [...ordered,''];
   target.replaceChildren();
+  target.classList.toggle('category-columns',!selection);
   for (const category of sections) {
     const group = records.filter(record => categoryKey(record.category) === categoryKey(category));
     if (!group.length && (!category || query || favoriteOnly)) continue;
     const section = node('section','','catalog-group');
+    const header = node('div','','catalog-group-heading');
     const heading = node('h3', category || 'Senza categoria');
-    const content = node('div');
-    section.append(heading,content);
+    const count = node('small',group.length === 1 ? '1 file' : group.length + ' file');
+    header.append(heading,count);
+    const content = node('div','','catalog-group-files');
+    section.append(header,content);
     target.append(section);
     if (group.length) list(content,group,'',true);
     else content.append(node('p','Nessun documento in questa categoria.','category-empty'));
@@ -175,6 +193,7 @@ function render() {
   const categoryFilter = el('category-filter');
   const currentCategory = categoryFilter.value;
   const categories = categoryNames();
+  document.dispatchEvent(new CustomEvent('quality-library:categories',{detail:categories}));
   categoryFilter.replaceChildren(new Option('Tutte', ''), ...categories.map(name => new Option(name, name)));
   if (categories.includes(currentCategory)) categoryFilter.value = currentCategory;
   const term = el('search').value.trim().toLocaleLowerCase('it');
@@ -224,6 +243,7 @@ function resetSelection() {
   chosen = undefined;
   el('document-form').reset();
   el('document-form').hidden = true;
+  el('category-tip').hidden = true;
   show('chosen', '');
   show('save-document', 'Salva in Biblioteca');
   show('document-status', '');
@@ -234,6 +254,8 @@ registerLibrary({
     chosen = item;
     el('document-title').value = replacing?.title || item.name.replace(/\.(pdf|html?)$/i, '').slice(0,160);
     categoryInputs('document',replacing?.category || '');
+    if (replacing && !replacing.category) el('document-category').value = uncategorizedOption;
+    el('category-tip').hidden = item.mimeType !== 'text/html';
     el('document-form').hidden = false;
     show('chosen', replacing ? 'Documento pronto per sostituire il file di ' + replacing.title + '.' : 'Documento selezionato. Salvalo per aggiungerlo al catalogo.');
     show('document-status', '');
@@ -315,6 +337,7 @@ onAuthStateChanged(auth, (user) => {
 
 el('search').oninput = render;
 el('category-filter').onchange = render;
+document.addEventListener('quality-library:catalog-layout',render);
 el('view-toggle').onclick = () => {
   const covers = el('view-toggle').getAttribute('aria-pressed') === 'true';
   el('view-toggle').setAttribute('aria-pressed', String(!covers));
@@ -348,6 +371,11 @@ el('document-form').onsubmit = async (event) => {
   event.preventDefault();
   const title = el('document-title').value.trim();
   if (!userId || !chosen || !title) return;
+  if (!el('document-category').value) {
+    show('document-status','Scegli la categoria di destinazione.');
+    el('document-category').focus();
+    return;
+  }
   const item = chosen;
   const currentUser = userId;
   const formButton = event.submitter;

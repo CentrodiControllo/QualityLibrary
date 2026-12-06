@@ -3,9 +3,13 @@ const dialog = document.getElementById('appearance-dialog');
 const form = document.getElementById('appearance-form');
 const opener = document.getElementById('appearance-open');
 const storageKey = 'quality-library-appearance-v1';
+const orderList = document.getElementById('catalog-order-options');
+let availableCategories = ['Auditor','HTML','Problem Solving','Corsi'];
+let pendingOrder = [];
 const labels = [...document.querySelectorAll('[data-nav-label]')];
 const panels = [...document.querySelectorAll('[data-home-panel]')];
 const defaults = {
+  columns: 2, catalogOrder: ['Auditor','HTML','Problem Solving','Corsi'],
   color: '#9f3655', theme: 'system', glass: 50, font: 16, radius: 23, waves: true,
   panels: Object.fromEntries(panels.map(panel => [panel.dataset.homePanel, true])),
   labels: Object.fromEntries(labels.map(label => [label.dataset.navLabel, label.textContent]))
@@ -29,6 +33,9 @@ function sanitize(value) {
     glass: bounded(clean.glass,0,100,defaults.glass),
     font: bounded(clean.font,14,20,defaults.font),
     radius: bounded(clean.radius,12,32,defaults.radius),
+    columns: bounded(clean.columns,1,3,defaults.columns),
+    catalogOrder: Array.isArray(clean.catalogOrder) ? [...new Set(clean.catalogOrder.filter(name =>
+      typeof name === 'string' && name.trim() && name.length <= 80))].slice(0,250) : defaults.catalogOrder,
     waves: clean.waves !== false,
     panels: Object.fromEntries(Object.keys(defaults.panels).map(key => [key,clean.panels?.[key] !== false])),
     labels: Object.fromEntries(Object.entries(defaults.labels).map(([key,label]) =>
@@ -68,6 +75,61 @@ function recolorWaves(color) {
   root.style.setProperty('--wave-image', 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")');
 }
 
+function catalogLayout(settings) {
+  const columns = String(settings.columns);
+  const order = JSON.stringify(settings.catalogOrder);
+  if (root.dataset.catalogColumns === columns && root.dataset.catalogOrder === order) return;
+  root.dataset.catalogColumns = columns;
+  root.dataset.catalogOrder = order;
+  document.dispatchEvent(new CustomEvent('quality-library:catalog-layout'));
+}
+
+function categoryIdentity(value) { return value.trim().toLocaleLowerCase('it'); }
+
+function fillCategoryOrder() {
+  const byKey = new Map(availableCategories.map(name => [categoryIdentity(name),name]));
+  const ordered = [...new Set([...pendingOrder,...availableCategories].map(categoryIdentity))]
+    .filter(key => byKey.has(key)).map(key => byKey.get(key));
+  orderList.replaceChildren();
+  for (const [position,name] of ordered.entries()) {
+    const row = document.createElement('li');
+    const line = document.createElement('div');
+    line.className = 'row';
+    const title = document.createElement('span');
+    title.textContent = name;
+    const actions = document.createElement('div');
+    actions.className = 'row';
+    for (const step of [-1,1]) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = step < 0 ? 'Su' : 'Giù';
+      button.setAttribute('aria-label',(step < 0 ? 'Sposta su ' : 'Sposta giù ') + name);
+      button.disabled = position + step < 0 || position + step >= ordered.length;
+      button.onclick = () => {
+        const next = position + step;
+        [ordered[position],ordered[next]] = [ordered[next],ordered[position]];
+        const visible = new Set(ordered.map(categoryIdentity));
+        pendingOrder = [...ordered,...pendingOrder.filter(category => !visible.has(categoryIdentity(category)))];
+        fillCategoryOrder();
+        apply(read());
+        const buttons = [...orderList.querySelectorAll('button')].filter(candidate =>
+          candidate.getAttribute('aria-label')?.endsWith(' ' + name));
+        (buttons.find(candidate => !candidate.disabled) || form.elements.namedItem('catalog-columns')).focus();
+      };
+      actions.append(button);
+    }
+    line.append(title,actions);
+    row.append(line);
+    orderList.append(row);
+  }
+}
+
+document.addEventListener('quality-library:categories',event => {
+  if (!Array.isArray(event.detail) || JSON.stringify(event.detail) === JSON.stringify(availableCategories)) return;
+  availableCategories = event.detail;
+  if (dialog.open) fillCategoryOrder();
+});
+
 function apply(settings) {
   root.style.setProperty('--app-color', settings.color);
   root.style.setProperty('--accessible-app', readableAccent(settings.color));
@@ -81,9 +143,13 @@ function apply(settings) {
   document.querySelector('meta[name="theme-color"]').content = readableAccent(settings.color);
   for (const panel of panels) panel.hidden = !settings.panels[panel.dataset.homePanel];
   for (const label of labels) label.textContent = settings.labels[label.dataset.navLabel];
+  catalogLayout(settings);
 }
 
 function fill(settings) {
+  form.elements.namedItem('catalog-columns').value = settings.columns;
+  pendingOrder = [...settings.catalogOrder];
+  fillCategoryOrder();
   for (const key of ['color','theme','glass','font','radius']) form.elements.namedItem(key).value = settings[key];
   form.elements.namedItem('waves').checked = settings.waves;
   for (const [key, visible] of Object.entries(settings.panels)) form.elements.namedItem(key).checked = visible;
@@ -95,6 +161,7 @@ function read() {
   const fields = new FormData(form);
   return sanitize({
     color: fields.get('color'), theme: fields.get('theme'), glass: Number(fields.get('glass')),
+    columns: Number(fields.get('catalog-columns')), catalogOrder: pendingOrder,
     font: Number(fields.get('font')), radius: Number(fields.get('radius')), waves: fields.has('waves'),
     panels: Object.fromEntries(Object.keys(defaults.panels).map(key => [key,fields.has(key)])),
     labels: Object.fromEntries(Object.keys(defaults.labels).map(key => [key,fields.get('label-' + key)]))
