@@ -368,6 +368,7 @@ function lessonMaterials(lesson, course) {
       }));
     } catch { feedback.append(node('p', 'Non è stato possibile salvare l’avanzamento.')); }
   };
+  panel.append(form);
   return panel;
 }
 
