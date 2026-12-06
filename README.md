@@ -35,3 +35,17 @@ Il prototipo conserva le due scelte di cartella in memoria e le azzera al nuovo 
 ## Biblioteca iniziale
 
 Accedi e configura le due cartelle Drive per la sessione. Aggiungi un PDF esistente o caricane uno in Documenti, poi salva titolo e categoria nel catalogo. Il catalogo è memorizzato in `libraries/{uid}/documents/{driveFileId}`. La Biblioteca include ricerca, preferiti, appunti, modifica dei metadati e ripresa della lettura. Academy ha una scheda in anteprima. I risultati di collaudo sopra riguardano il prototipo tecnico.
+
+## Funzioni della Biblioteca
+
+- Catalogo con vista elenco e copertine, categorie, sottocategorie, descrizioni, tag e ricerca.
+- PDF con zoom, ricerca nel testo disponibile, segnalibri, schermo intero quando supportato, appunti e ripresa dall'ultima pagina. I PDF scansionati senza testo richiedono OCR esterno.
+- Schede rapide con grassetto, titoli, formule testuali, tabelle semplici e un'immagine. Raccolte e lezioni possono collegare i documenti del catalogo.
+- Academy con corsi, moduli, lezioni, link a materiali, duplicazione e riordino di moduli e lezioni, ultima lezione e avanzamento.
+- Cestino recuperabile e backup JSON manuale. Il ripristino aggiunge solo elementi mancanti. Il cestino non elimina gli originali Drive e non svuota automaticamente gli elementi.
+- Le cartelle Drive vengono ricordate in Firestore e riconvalidate dopo l'autorizzazione. Il token resta in memoria durante la sessione. Le copertine e le immagini delle schede sono ridimensionate e salvate in Firestore.
+- È presente un manifest per l'installazione e un service worker limitato ai file pubblici dell'interfaccia. La consultazione dei PDF privati richiede connessione.
+
+### Attività separate
+
+La migrazione dei corsi della vecchia Academy, il lettore nativo di Word, Excel e video, il backup pianificato e il collaudo sui dispositivi reali restano da completare. I materiali non PDF possono essere collegati in Academy come URL. Il ripristino protegge i dati già presenti e non sovrascrive una versione più recente.

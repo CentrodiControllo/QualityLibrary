@@ -34,6 +34,7 @@ let tokenClient;
 let pdf;
 let pageNumber = 1;
 let libraryHooks;
+let zoom = 1;
 
 function updateControls() {
   const loggedIn = Boolean(auth.currentUser);
@@ -106,6 +107,7 @@ Promise.allSettled([
             updateControls();
           }, Math.max(0, access.expiresAt - Date.now()));
           show('drive-status', 'Drive autorizzato per questa sessione.');
+          void libraryHooks?.onConnect();
         }
         busy = false;
         updateControls();
@@ -276,6 +278,7 @@ el('select-documents').onclick = () => run('folder-status', async () => {
     throw new Error('Scegli Documenti direttamente dentro Quality Library.');
   }
   documentsFolder = item;
+  libraryHooks?.onFolders({ library: libraryFolder, documents: documentsFolder });
   return 'Cartella attiva: Quality Library → Documenti.';
 });
 
@@ -316,7 +319,50 @@ export async function openCatalogPdf(item, page) {
   });
 }
 
+export async function restoreFolders(settings) {
+  const access = driveAccess;
+  const initialFolder = libraryFolder;
+  if (!access || !settings?.library?.id || !settings?.documents?.id) return;
+  const [root, child] = await Promise.all([metadata(settings.library), metadata(settings.documents)]);
+  if (driveAccess !== access || libraryFolder !== initialFolder) return;
+  if (root.trashed || child.trashed || root.mimeType !== folderMime || child.mimeType !== folderMime ||
+      root.name !== 'Quality Library' || child.name !== 'Documenti' || !child.parents?.includes(settings.library.id)) {
+    throw new Error('La cartella salvata è cambiata.');
+  }
+  libraryFolder = settings.library;
+  documentsFolder = settings.documents;
+  show('folder-status', 'Cartella attiva: Quality Library → Documenti.');
+  updateControls();
+}
+
 export function registerLibrary(hooks) { libraryHooks = hooks; }
+
+export async function navigatePdf(page) {
+  if (!pdf || busy || page < 1 || page > pdf.numPages) return;
+  await run('pdf-status', async () => {
+    await renderPage(page);
+    return 'Pagina visualizzata.';
+  });
+}
+
+export async function zoomPdf(step) {
+  if (!pdf || busy) return;
+  zoom = Math.max(.5, Math.min(2, Math.round((zoom + step) * 100) / 100));
+  await navigatePdf(pageNumber);
+}
+
+export async function findPdfPages(query) {
+  const current = pdf;
+  const found = [];
+  if (!current) return found;
+  for (let number = 1; number <= current.numPages; number++) {
+    if (pdf !== current) return [];
+    const page = await current.getPage(number);
+    const text = await page.getTextContent();
+    if (text.items.map(item => item.str || '').join(' ').toLocaleLowerCase('it').includes(query)) found.push(number);
+  }
+  return found;
+}
 export { auth, db, clearPdf };
 
 el('upload-file').onchange = updateControls;
@@ -354,17 +400,20 @@ el('upload').onclick = () => run('upload-status', async () => {
 async function clearPdf() {
   const previous = pdf;
   pdf = undefined;
+  zoom = 1;
   const canvas = el('pdf-canvas');
   canvas.hidden = true;
   canvas.width = canvas.height = 0;
   show('pdf-page', '');
+  canvas.classList.remove('zoomed');
+  libraryHooks?.onPdfClosed();
   if (previous) await previous.destroy();
 }
 
 async function renderPage(number) {
   const page = await pdf.getPage(number);
   const original = page.getViewport({ scale: 1 });
-  const viewport = page.getViewport({ scale: Math.min(1.5, 1800 / Math.max(original.width, original.height)) });
+  const viewport = page.getViewport({ scale: Math.min(1.5, 1600 / Math.max(original.width, original.height)) * zoom });
   const canvas = el('pdf-canvas');
   canvas.width = Math.ceil(viewport.width);
   canvas.height = Math.ceil(viewport.height);
@@ -372,7 +421,8 @@ async function renderPage(number) {
   pageNumber = number;
   canvas.hidden = false;
   show('pdf-page', 'Pagina ' + pageNumber + ' di ' + pdf.numPages);
-  libraryHooks?.onPage(pageNumber);
+  canvas.classList.toggle('zoomed', zoom > 1);
+  libraryHooks?.onPage(pageNumber, zoom);
 }
 
 async function openPdf(bytes, startPage = 1) {

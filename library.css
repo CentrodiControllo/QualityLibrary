@@ -65,3 +65,26 @@ dialog form input {width:100%}
 @media(max-width:440px) {.toolbar input{flex-basis:100%}.list li{align-items:flex-start}.actions{flex-wrap:wrap;justify-content:end;max-width:6.25rem}}
 
 #drive-dialog[open] {position:fixed;inset:10vh 0 auto;z-index:5;box-shadow:0 12px 64px #28151b60}
+
+select {font:inherit;border:1px solid #aa9da4;border-radius:.4rem;padding:.45rem;background:white;color:var(--ink);max-width:100%}
+.inline {display:inline-flex;align-items:center;gap:.45rem}
+.inline input {width:auto}
+.academy a {display:inline-block;margin-top:.35rem;color:white}
+.cover-image {display:block;width:7.5rem;aspect-ratio:3/4;object-fit:cover;border-radius:.25rem}
+.cover-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.9rem}
+.cover-grid li {display:flex;flex-direction:column;align-items:stretch;border:1px solid var(--line);border-radius:.5rem;padding:.65rem}
+.cover-grid .cover,.cover-grid .cover-image {width:100%;height:10rem;margin-bottom:.5rem}
+.cover-grid .actions {max-width:none;justify-content:flex-start;flex-wrap:wrap}
+.workspace-detail,.lesson {border:1px solid var(--line);border-radius:.5rem;padding:.75rem;margin:.75rem 0}
+.workspace-detail summary {cursor:pointer;font-weight:650}
+.workspace-detail p,.workspace-text {white-space:pre-wrap;overflow-wrap:anywhere}
+.workspace-detail img {max-width:100%;max-height:24rem;object-fit:contain}
+.workspace-detail table {border-collapse:collapse;display:block;max-width:100%;overflow:auto}
+.workspace-detail th,.workspace-detail td {border:1px solid var(--line);padding:.35rem;text-align:left}
+.workspace-preview {margin-top:.65rem;padding:.65rem;border:1px solid var(--line);border-radius:.45rem}
+.workspace-help {font-size:.875rem;color:var(--muted)}
+#workspace-body label,#workspace-body fieldset {margin-bottom:.55rem}
+.reader-tools {border-bottom:1px solid var(--line)}
+.reader-layout>section {overflow:auto}
+.reader-layout canvas.zoomed {max-width:none}
+@media print {.sidebar,.toolbar,dialog {display:none!important}main {margin:0}}

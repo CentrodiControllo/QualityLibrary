@@ -1,0 +1,558 @@
+import {
+  collection, doc, getDocsFromServer, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc
+} from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js';
+
+const el = (id) => document.getElementById(id);
+const types = { cards: 'Scheda', collections: 'Raccolta', courses: 'Corso' };
+const groups = ['documents', 'cards', 'collections', 'courses'];
+const dialog = el('workspace-dialog');
+const body = el('workspace-body');
+let options;
+let uid;
+let documents = [];
+let entries = { cards: [], collections: [], courses: [] };
+let subscriptions = [];
+
+function node(tag, value = '', className = '') {
+  const result = document.createElement(tag);
+  result.textContent = value;
+  if (className) result.className = className;
+  return result;
+}
+function action(label, callback) {
+  const button = node('button', label);
+  button.type = 'button';
+  button.onclick = callback;
+  return button;
+}
+function ref(group, id) { return doc(options.db, 'libraries', uid, group, id); }
+function groupRef(group) { return collection(options.db, 'libraries', uid, group); }
+function status(id, text) { el(id).textContent = text; }
+function readable(value) { return typeof value === 'string' ? value : ''; }
+
+function safeUrl(value) {
+  try {
+    const url = new URL(value);
+    return ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password ? url.href : '';
+  } catch { return ''; }
+}
+function link(label, url) {
+  const target = safeUrl(url);
+  if (!target) return node('span', label);
+  const a = node('a', label);
+  a.href = target;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  return a;
+}
+function field(form, label, name, value, max, multiline = false) {
+  const wrapper = node('label', label);
+  const input = node(multiline ? 'textarea' : 'input');
+  input.name = name;
+  input.maxLength = max;
+  input.value = readable(value);
+  if (multiline) input.rows = 7;
+  wrapper.append(input);
+  form.append(wrapper);
+  return input;
+}
+function checkbox(list, name, label, value, checked) {
+  const wrapper = node('label', '', 'inline');
+  const input = node('input');
+  input.type = 'checkbox';
+  input.name = name;
+  input.value = value;
+  input.checked = checked;
+  wrapper.append(input, label);
+  list.append(wrapper, document.createElement('br'));
+}
+function documentChoices(form, ids = []) {
+  const set = node('fieldset');
+  set.append(node('legend', 'Documenti collegati'));
+  const current = documents.filter(item => !item.trashedAt);
+  for (const item of current) checkbox(set, 'documents', item.title, item.id, ids.includes(item.id));
+  if (!current.length) set.append(node('p', 'Aggiungi prima qualche PDF in Biblioteca.'));
+  form.append(set);
+}
+function linkedDocuments(container, ids = []) {
+  const links = node('div', '', 'row');
+  for (const id of ids) {
+    const item = documents.find(entry => entry.id === id && !entry.trashedAt);
+    if (item) links.append(action(item.title, () => {
+      if (dialog.open) dialog.close();
+      options.openDocument(item);
+    }));
+  }
+  if (links.childElementCount) container.append(links);
+}
+function storedImage(value) {
+  return typeof value === 'string' && value.length < 430000 &&
+    /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(value) ? value : '';
+}
+export async function smallImage(file) {
+  if (!file?.size || !['image/jpeg','image/png','image/webp'].includes(file.type) || file.size > 12 * 1024 * 1024) {
+    throw new Error('Scegli un’immagine JPEG, PNG o WebP fino a 12 MiB.');
+  }
+  const bitmap = await createImageBitmap(file);
+  const canvas = node('canvas');
+  const ratio = Math.min(1, 960 / Math.max(bitmap.width, bitmap.height));
+  canvas.width = Math.max(1, Math.round(bitmap.width * ratio));
+  canvas.height = Math.max(1, Math.round(bitmap.height * ratio));
+  canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  bitmap.close();
+  const data = storedImage(canvas.toDataURL('image/webp', .76));
+  if (!data) throw new Error('L’immagine è troppo grande. Prova con una versione più piccola.');
+  return data;
+}
+
+function formatInline(line) {
+  const fragment = document.createDocumentFragment();
+  for (const part of line.split(/(\*\*[^*]+\*\*|\x60[^\x60]+\x60)/g)) {
+    if (part.startsWith('**') && part.endsWith('**')) fragment.append(node('strong', part.slice(2, -2)));
+    else if (part.startsWith('\x60') && part.endsWith('\x60')) fragment.append(node('code', part.slice(1, -1)));
+    else fragment.append(document.createTextNode(part));
+  }
+  return fragment;
+}
+function cardText(container, text) {
+  let table;
+  for (const line of readable(text).split('\n')) {
+    if (line.startsWith('|') && line.endsWith('|')) {
+      if (/^[|\s:-]+$/.test(line)) continue;
+      if (!table) {
+        table = node('table');
+        container.append(table);
+      }
+      const header = !table.rows.length;
+      const row = table.insertRow();
+      for (const cell of line.slice(1, -1).split('|')) {
+        const value = node(header ? 'th' : 'td');
+        value.append(formatInline(cell.trim()));
+        if (header) value.scope = 'col';
+        row.append(value);
+      }
+      continue;
+    }
+    table = undefined;
+    if (!line.trim()) continue;
+    const heading = /^#{1,3}\s/.test(line);
+    const block = node(heading ? 'h4' : 'p', '', 'workspace-text');
+    block.append(formatInline(heading ? line.replace(/^#{1,3}\s/, '') : line));
+    container.append(block);
+  }
+}
+function submit(form, onSave) {
+  const result = node('p');
+  result.setAttribute('role', 'status');
+  const save = node('button', 'Salva', 'primary');
+  form.append(save, result);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (!uid) return;
+    save.disabled = true;
+    try {
+      await onSave(new FormData(form));
+      dialog.close();
+    } catch (error) {
+      result.textContent = error.message || 'Salvataggio non riuscito.';
+    } finally { save.disabled = false; }
+  };
+}
+function edit(group, item) {
+  body.replaceChildren();
+  status('workspace-heading', (item ? 'Modifica ' : 'Nuovo ') + types[group].toLocaleLowerCase('it'));
+  const form = node('form');
+  const title = field(form, 'Titolo', 'title', item?.title, 160);
+  title.required = true;
+  field(form, group === 'cards' ? 'Contenuto' : 'Descrizione', 'description', item?.description, 16000, true);
+  let image;
+  let remove;
+  if (group === 'cards') {
+    form.append(node('p', 'Usa **grassetto**, testo tra accenti gravi per formule e righe | colonna | colonna | per le tabelle.', 'workspace-help'));
+    const imageLabel = node('label', 'Immagine');
+    image = node('input');
+    image.type = 'file';
+    image.accept = 'image/jpeg,image/png,image/webp';
+    imageLabel.append(image);
+    form.append(imageLabel);
+    if (item?.image) {
+      const label = node('label', '', 'inline');
+      remove = node('input');
+      remove.type = 'checkbox';
+      label.append(remove, 'Rimuovi immagine');
+      form.append(label);
+    }
+  }
+  documentChoices(form, item?.documentIds);
+  submit(form, async (data) => {
+    const currentUid = uid;
+    const target = item ? ref(group, item.id) : doc(groupRef(group));
+    const selectedTitle = title.value.trim();
+    if (!selectedTitle) throw new Error('Inserisci un titolo.');
+    const values = {
+      title: selectedTitle, description: readable(data.get('description')).trim(),
+      documentIds: data.getAll('documents'), updatedAt: serverTimestamp()
+    };
+    if (group === 'cards') values.image = image.files[0] ? await smallImage(image.files[0]) : remove?.checked ? '' : item?.image || '';
+    if (uid !== currentUid) throw new Error('Sessione terminata.');
+    await setDoc(target, values, { merge: true });
+  });
+  body.append(form);
+  dialog.showModal();
+}
+async function mutateCourse(id, transform) {
+  const courseRef = ref('courses', id);
+  await runTransaction(options.db, async transaction => {
+    const course = await transaction.get(courseRef);
+    if (!course.exists() || course.get('trashedAt')) return;
+    transaction.update(courseRef, { ...transform(course.data()), updatedAt: serverTimestamp() });
+  });
+}
+function courseModules(course) { return Array.isArray(course.modules) ? course.modules : []; }
+function createModule(course, module) {
+  body.replaceChildren();
+  status('workspace-heading', module ? 'Modifica modulo' : 'Nuovo modulo');
+  const form = node('form');
+  const name = field(form, 'Titolo del modulo', 'name', module?.title, 160);
+  name.required = true;
+  submit(form, async () => {
+    const title = name.value.trim();
+    if (!title) throw new Error('Inserisci un titolo.');
+    const id = module?.id || crypto.randomUUID();
+    await mutateCourse(course.id, current => {
+      const modules = courseModules(current);
+      if (!module && modules.length >= 50) throw new Error('Il corso può contenere fino a 50 moduli.');
+      return { modules: module ? modules.map(entry => entry.id === id ? { ...entry, title } : entry) : [...modules, { id, title, lessons: [] }] };
+    });
+  });
+  body.append(form);
+  dialog.showModal();
+}
+function createLesson(course, module, lesson) {
+  body.replaceChildren();
+  status('workspace-heading', lesson ? 'Modifica lezione' : 'Nuova lezione');
+  const form = node('form');
+  const name = field(form, 'Titolo della lezione', 'name', lesson?.title, 140);
+  name.required = true;
+  const description = field(form, 'Appunti, esercizi e materiali', 'description', lesson?.description, 2000, true);
+  const material = field(form, 'Link a video, dispensa o attestato', 'link', lesson?.url, 600);
+  documentChoices(form, lesson?.documentIds);
+  submit(form, async (data) => {
+    const title = name.value.trim();
+    const url = material.value.trim();
+    if (!title) throw new Error('Inserisci un titolo.');
+    if (url && !safeUrl(url)) throw new Error('Inserisci un collegamento HTTP o HTTPS.');
+    const id = lesson?.id || crypto.randomUUID();
+    const values = { id, title, description: description.value.trim(), url, documentIds: data.getAll('documents').slice(0, 20) };
+    await mutateCourse(course.id, current => {
+      const modules = courseModules(current);
+      if (!lesson && modules.flatMap(entry => entry.lessons).length >= 150) throw new Error('Il corso può contenere fino a 150 lezioni.');
+      return { modules: modules.map(entry => entry.id === module.id ? {
+        ...entry, lessons: lesson ? entry.lessons.map(row => row.id === id ? { ...row, ...values } : row) :
+          [...entry.lessons, { ...values, done: false }]
+      } : entry) };
+    });
+  });
+  body.append(form);
+  dialog.showModal();
+}
+function moved(items, id, step) {
+  const copy = [...items];
+  const index = copy.findIndex(item => item.id === id);
+  const next = index + step;
+  if (index < 0 || next < 0 || next >= copy.length) return copy;
+  [copy[index], copy[next]] = [copy[next], copy[index]];
+  return copy;
+}
+function confirmAction(title, message, operation) {
+  body.replaceChildren(node('p', message));
+  status('workspace-heading', title);
+  const feedback = node('p');
+  feedback.setAttribute('role', 'status');
+  const confirm = action('Conferma', async () => {
+    confirm.disabled = true;
+    try { await operation(); dialog.close(); }
+    catch (error) { feedback.textContent = error.message || 'Operazione non riuscita.'; }
+    finally { confirm.disabled = false; }
+  });
+  confirm.className = 'primary';
+  body.append(confirm, feedback);
+  if (!dialog.open) dialog.showModal();
+}
+async function perform(operation) {
+  try { await operation(); }
+  catch { status('library-status', 'Operazione non riuscita. Riprova.'); }
+}
+function moduleAction(course, module, transform) {
+  return mutateCourse(course.id, current => ({ modules: courseModules(current).map(item =>
+    item.id === module.id ? { ...item, lessons: transform(item.lessons) } : item) }));
+}
+function cloneLesson(lesson) {
+  return { ...lesson, id: crypto.randomUUID(), done: false };
+}
+function courseDetail(container, course) {
+  const modules = courseModules(course);
+  const lessons = modules.flatMap(module => module.lessons);
+  const done = lessons.filter(lesson => lesson.done).length;
+  container.append(node('p', done + ' di ' + lessons.length + ' lezioni completate'));
+  const last = lessons.find(lesson => lesson.id === course.lastLessonId);
+  if (last) container.append(action('Riprendi: ' + last.title, () => document.getElementById('lesson-' + last.id)?.scrollIntoView()));
+  container.append(action('Aggiungi modulo', () => createModule(course)));
+  for (const module of modules) {
+    const block = node('div', '', 'lesson');
+    block.append(node('h4', module.title));
+    const controls = node('div', '', 'row');
+    controls.append(action('Aggiungi lezione', () => createLesson(course, module)), action('Modifica modulo', () => createModule(course, module)),
+      action('Duplica modulo', () => perform(() => mutateCourse(course.id, current => {
+        const all = courseModules(current);
+        const source = all.find(entry => entry.id === module.id);
+        if (!source || all.length >= 50 || all.flatMap(entry => entry.lessons).length + source.lessons.length > 150) throw new Error();
+        return { modules: [...all, { ...source, id: crypto.randomUUID(), title: source.title.slice(0, 150) + ' (copia)', lessons: source.lessons.map(cloneLesson) }] };
+      }))),
+      ...[-1, 1].map(step => action(step < 0 ? 'Sposta modulo su' : 'Sposta modulo giù',
+        () => perform(() => mutateCourse(course.id, current => ({ modules: moved(courseModules(current), module.id, step) }))))),
+      action('Elimina modulo', () => confirmAction('Elimina modulo', 'Eliminare il modulo e le sue lezioni?', () =>
+        mutateCourse(course.id, current => ({ modules: courseModules(current).filter(entry => entry.id !== module.id) })))));
+    block.append(controls);
+    for (const lesson of module.lessons) {
+      const row = node('div', '', 'lesson');
+      row.id = 'lesson-' + lesson.id;
+      row.append(node('strong', lesson.title), node('p', lesson.description));
+      if (safeUrl(lesson.url)) row.append(link('Apri materiale', lesson.url));
+      linkedDocuments(row, lesson.documentIds);
+      const lessonControls = node('div', '', 'row');
+      const completion = action(lesson.done ? 'Segna da completare' : 'Segna completata', () => perform(() =>
+        mutateCourse(course.id, current => ({
+          lastLessonId: lesson.id,
+          modules: courseModules(current).map(entry => entry.id === module.id ?
+            { ...entry, lessons: entry.lessons.map(item => item.id === lesson.id ? { ...item, done: !item.done } : item) } : entry)
+        }))));
+      lessonControls.append(action('Segna come ultima lezione', () => perform(() =>
+          mutateCourse(course.id, () => ({ lastLessonId: lesson.id })))), completion,
+        action('Modifica', () => createLesson(course, module, lesson)),
+        action('Duplica', () => perform(() => mutateCourse(course.id, current => {
+          const all = courseModules(current);
+          if (all.flatMap(entry => entry.lessons).length >= 150) throw new Error();
+          return { modules: all.map(entry => entry.id === module.id ? {
+            ...entry, lessons: [...entry.lessons, cloneLesson(lesson)]
+          } : entry) };
+        }))),
+        ...[-1, 1].map(step => action(step < 0 ? 'Sposta su' : 'Sposta giù',
+          () => perform(() => moduleAction(course, module, items => moved(items, lesson.id, step))))),
+        action('Elimina', () => confirmAction('Elimina lezione', 'Eliminare questa lezione?', () =>
+          moduleAction(course, module, items => items.filter(item => item.id !== lesson.id)))));
+      row.append(lessonControls);
+      block.append(row);
+    }
+    container.append(block);
+  }
+}
+function trash(group, item) {
+  confirmAction('Sposta nel cestino', 'Il riferimento verrà spostato nel cestino. Il file originale resta su Drive.', () =>
+    updateDoc(ref(group, item.id), { trashedAt: serverTimestamp() }));
+}
+export function trashDocument(item) { trash('documents', item); }
+
+function renderGroup(group) {
+  const container = el(group + '-list');
+  const expanded = new Set([...container.querySelectorAll('details[open]')].map(entry => entry.dataset.id));
+  container.replaceChildren();
+  const term = el('search').value.trim().toLocaleLowerCase('it');
+  const visible = entries[group].filter(item => !item.trashedAt && [item.title,item.description,
+    ...courseModules(item).flatMap(module => [module.title, ...module.lessons.map(lesson => lesson.title + ' ' + lesson.description)])
+  ].some(value => readable(value).toLocaleLowerCase('it').includes(term)));
+  if (!visible.length) container.textContent = uid ? 'Nessun risultato in questa sezione.' : 'Accedi per visualizzare questa sezione.';
+  for (const item of visible) {
+    const detail = node('details', '', 'workspace-detail');
+    detail.dataset.id = item.id;
+    detail.open = expanded.has(item.id);
+    detail.append(node('summary', item.title));
+    if (group === 'cards') cardText(detail, item.description);
+    else if (item.description) detail.append(node('p', item.description));
+    if (storedImage(item.image)) {
+      const img = node('img');
+      img.alt = 'Immagine della scheda ' + item.title;
+      img.src = item.image;
+      detail.append(img);
+    }
+    linkedDocuments(detail, item.documentIds);
+    if (group === 'courses') courseDetail(detail, item);
+    const controls = node('div', '', 'row');
+    controls.append(action('Modifica', () => edit(group, item)), action('Cestina', () => trash(group, item)));
+    if (group === 'courses') {
+      controls.append(action('Duplica corso', () => perform(async () => {
+        const modules = courseModules(item).map(module => ({
+          ...module, id: crypto.randomUUID(), lessons: module.lessons.map(cloneLesson)
+        }));
+        await setDoc(doc(groupRef(group)), {
+          title: item.title.slice(0, 150) + ' (copia)', description: item.description || '',
+          documentIds: item.documentIds || [], modules, updatedAt: serverTimestamp()
+        });
+      })));
+    }
+    detail.append(controls);
+    container.append(detail);
+  }
+}
+function renderTrash() {
+  const target = el('trash-list');
+  const all = groups.flatMap(group => (group === 'documents' ? documents : entries[group])
+    .filter(item => item.trashedAt).map(item => ({ group, item })));
+  target.replaceChildren();
+  if (!all.length) target.textContent = uid ? 'Il cestino è vuoto.' : 'Accedi per consultare il cestino.';
+  for (const { group, item } of all) {
+    const row = node('p', '', 'row');
+    const date = item.trashedAt?.toDate?.();
+    row.append(node('span', item.title + (date ? ' · ' + date.toLocaleDateString('it-IT') : '')),
+      action('Ripristina', () => perform(() => updateDoc(ref(group, item.id), { trashedAt: null }))));
+    target.append(row);
+  }
+}
+function renderWorkspace() {
+  for (const group of Object.keys(types)) renderGroup(group);
+  renderTrash();
+  const active = entries.courses.filter(course => !course.trashedAt);
+  const latest = [...active].sort((a,b) => (b.updatedAt?.toMillis?.() || 0) - (a.updatedAt?.toMillis?.() || 0))[0];
+  const lessons = latest ? courseModules(latest).flatMap(module => module.lessons) : [];
+  status('academy-summary', latest ? latest.title + ' · ' + lessons.filter(lesson => lesson.done).length +
+    ' di ' + lessons.length + ' lezioni completate' : uid ? 'Crea un corso per iniziare.' : 'Accedi per ritrovare i tuoi corsi.');
+}
+export function setWorkspaceDocuments(records) { documents = records; renderWorkspace(); }
+export function setWorkspaceUser(user) {
+  for (const stop of subscriptions) stop();
+  subscriptions = [];
+  uid = user;
+  documents = [];
+  entries = { cards: [], collections: [], courses: [] };
+  if (!uid && dialog.open) dialog.close();
+  for (const id of ['new-card','new-collection','new-course','backup-download','backup-restore']) el(id).disabled = !uid;
+  renderWorkspace();
+  if (!uid) return;
+  for (const group of Object.keys(types)) {
+    const current = uid;
+    subscriptions.push(onSnapshot(groupRef(group), snapshot => {
+      if (uid !== current) return;
+      entries[group] = snapshot.docs.map(item => ({ ...item.data(), id: item.id }));
+      renderWorkspace();
+    }, () => { if (uid === current) status(group + '-list', 'Impossibile leggere i dati da Firestore.'); }));
+  }
+}
+
+function encode(item) {
+  const result = { ...item };
+  for (const field of ['createdAt','updatedAt','notesAt','openedAt','trashedAt']) {
+    if (result[field]?.toMillis) result[field] = { timestamp: result[field].toMillis() };
+  }
+  return result;
+}
+async function exportBackup() {
+  const account = uid;
+  const snapshots = await Promise.all(groups.map(group => getDocsFromServer(groupRef(group))));
+  if (uid !== account) return;
+  const datasets = Object.fromEntries(groups.map((group, index) => [group,
+    snapshots[index].docs.map(entry => ({ id: entry.id, data: encode(entry.data()) }))]));
+  const blob = new Blob([JSON.stringify({ version: 1, exportedAt: new Date().toISOString(), datasets }, null, 2)],
+    { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = node('a');
+  a.href = url;
+  a.download = 'quality-library-' + new Date().toISOString().slice(0, 10) + '.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  status('backup-status', 'Backup esportato.');
+}
+
+const idPattern = /^[A-Za-z0-9_-]{1,160}$/;
+function string(value, limit) { return readable(value).slice(0, limit); }
+function ids(value) { return Array.isArray(value) ? value.filter(id => typeof id === 'string' && idPattern.test(id)).slice(0, 300) : []; }
+function cleanRecord(group, raw) {
+  if (!raw || typeof raw !== 'object' || !readable(raw.title).trim()) throw new Error('Backup non valido.');
+  const cleaned = { title: string(raw.title, 160) };
+  for (const field of ['createdAt','updatedAt','notesAt','openedAt','trashedAt']) {
+    const milliseconds = raw[field]?.timestamp;
+    if (Number.isFinite(milliseconds) && milliseconds >= 0 && milliseconds <= 8640000000000000) cleaned[field] = new Date(milliseconds);
+  }
+  if (group === 'documents') return {
+    ...cleaned, category: string(raw.category, 80), subcategory: string(raw.subcategory, 80),
+    description: string(raw.description, 4000), tags: string(raw.tags, 300), cover: storedImage(raw.cover),
+    driveFileId: ids([raw.driveFileId])[0] || '', fileName: string(raw.fileName, 500), resourceKey: string(raw.resourceKey, 200),
+    notes: string(raw.notes, 12000), page: Number.isSafeInteger(raw.page) && raw.page > 0 ? raw.page : 1,
+    bookmarks: Array.isArray(raw.bookmarks) ? raw.bookmarks.filter(page => Number.isSafeInteger(page) && page > 0).slice(0, 100) : [],
+    favorite: raw.favorite === true
+  };
+  Object.assign(cleaned, { description: string(raw.description, 16000), documentIds: ids(raw.documentIds) });
+  if (group === 'cards') cleaned.image = storedImage(raw.image);
+  if (group === 'courses') {
+    let count = 0;
+    cleaned.lastLessonId = ids([raw.lastLessonId])[0] || '';
+    cleaned.modules = courseModules(raw).slice(0, 50).filter(module => ids([module?.id]).length).map(module => ({
+      id: module.id, title: string(module.title, 160),
+      lessons: (Array.isArray(module.lessons) ? module.lessons : []).filter(lesson => ids([lesson?.id]).length)
+        .slice(0, Math.max(0, 150 - count)).map(lesson => {
+          count += 1;
+          return { id: lesson.id, title: string(lesson.title, 140), description: string(lesson.description, 2000),
+            url: safeUrl(string(lesson.url, 600)), done: lesson.done === true, documentIds: ids(lesson.documentIds).slice(0, 20) };
+        })
+    }));
+  }
+  return cleaned;
+}
+async function chooseBackup(file) {
+  if (!file || file.size > 15 * 1024 * 1024) throw new Error('Scegli un backup JSON fino a 15 MiB.');
+  const parsed = JSON.parse(await file.text());
+  if (parsed.version !== 1 || !parsed.datasets) throw new Error('Versione del backup non riconosciuta.');
+  const records = groups.flatMap(group => {
+    if (!Array.isArray(parsed.datasets[group])) throw new Error('Backup incompleto.');
+    return parsed.datasets[group].map(entry => {
+      if (!entry || !idPattern.test(entry.id || '')) throw new Error('Identificatore nel backup non valido.');
+      return { group, id: entry.id, data: cleanRecord(group, entry.data) };
+    });
+  });
+  if (records.length > 5000) throw new Error('Il backup contiene più di 5.000 elementi.');
+  if (new Set(records.map(record => record.group + '/' + record.id)).size !== records.length) throw new Error('Il backup contiene identificatori duplicati.');
+  const account = uid;
+  confirmAction('Ripristina dati mancanti', 'Il backup contiene ' + records.length +
+    ' elementi. Saranno aggiunti solo quelli mancanti, mantenendo i dati già presenti.', async () => {
+    let added = 0;
+    for (let offset = 0; offset < records.length; offset += 10) {
+      if (!account || uid !== account) throw new Error('Sessione terminata. Puoi riprendere il ripristino più tardi.');
+      const current = records.slice(offset, offset + 10);
+      try {
+        added += await runTransaction(options.db, async transaction => {
+          const refs = current.map(row => ref(row.group, row.id));
+          const snapshots = await Promise.all(refs.map(target => transaction.get(target)));
+          let count = 0;
+          for (const [index, row] of current.entries()) {
+            if (snapshots[index].exists()) continue;
+            transaction.set(refs[index], row.data);
+            count++;
+          }
+          return count;
+        });
+      } catch {
+        throw new Error('Ripristino interrotto dopo ' + added + ' inserimenti. Puoi riprovare con lo stesso backup.');
+      }
+    }
+    status('backup-status', added + ' elementi ripristinati; ' + (records.length - added) + ' già presenti.');
+  });
+}
+
+export function startWorkspace(config) {
+  options = config;
+  el('new-card').onclick = () => edit('cards');
+  el('new-collection').onclick = () => edit('collections');
+  el('new-course').onclick = () => edit('courses');
+  el('backup-download').onclick = async () => {
+    try { await exportBackup(); }
+    catch { status('backup-status', 'Esportazione non riuscita.'); }
+  };
+  el('backup-restore').onclick = () => el('backup-file').click();
+  el('backup-file').onchange = async () => {
+    const file = el('backup-file').files[0];
+    el('backup-file').value = '';
+    if (!file) return;
+    try { await chooseBackup(file); }
+    catch (error) { status('backup-status', error.message || 'Backup non leggibile.'); }
+  };
+  el('search').addEventListener('input', renderWorkspace);
+}

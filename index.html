@@ -2,12 +2,12 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quality Library</title><link rel="stylesheet" href="./library.css">
+<title>Quality Library</title><meta name="theme-color" content="#790929"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css">
 </head>
 <body>
 <aside class="sidebar">
   <a class="brand" href="#home">▤ Quality<br>Library</a>
-  <nav aria-label="Navigazione"><a href="#home">Scrivania</a><a href="#catalog">Biblioteca</a><a href="#academy">Academy</a></nav>
+  <nav aria-label="Navigazione"><a href="#home">Scrivania</a><a href="#catalog">Biblioteca</a><a href="#cards">Schede rapide</a><a href="#collections">Raccolte</a><a href="#courses">Academy</a><a href="#data-tools">Backup e cestino</a></nav>
   <a class="test" href="./collaudo.html">Pagina di collaudo</a>
 </aside>
 <main id="home">
@@ -32,9 +32,21 @@
     <section class="panel wine"><h2>Continua a leggere</h2><div id="resume" class="body">Accedi per ritrovare i tuoi documenti.</div></section>
     <section class="panel wine"><h2>Appunti recenti</h2><div id="recent-notes" class="body">Gli appunti dei documenti appariranno qui.</div></section>
     <section class="panel"><div class="head"><h2>Documenti recenti</h2><a href="#catalog">Vedi tutti</a></div><div id="recent" class="body">La biblioteca è privata.</div></section>
-    <section id="academy" class="panel academy"><div class="head"><h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Academy</h2></div><div class="body">I corsi saranno disponibili in una prossima versione.</div></section>
+    <section id="academy" class="panel academy"><div class="head"><h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Academy</h2></div><div class="body"><p id="academy-summary">Accedi per ritrovare i tuoi corsi.</p><a href="#courses">Vedi i corsi</a></div></section>
   </div>
-  <section id="catalog" class="panel catalog"><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
+  <section id="catalog" class="panel catalog"><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div class="body row"><label class="inline">Categoria <select id="category-filter" disabled><option value="">Tutte</option></select></label><button id="view-toggle" aria-pressed="false" disabled>Copertine</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
+  <section id="cards" class="panel catalog"><div class="head"><h2>Schede rapide</h2><button id="new-card" class="primary" disabled>Nuova scheda</button></div><div id="cards-list" class="body">Accedi per consultare le schede.</div></section>
+  <section id="collections" class="panel catalog"><div class="head"><h2>Raccolte</h2><button id="new-collection" class="primary" disabled>Nuova raccolta</button></div><div id="collections-list" class="body">Accedi per consultare le raccolte.</div></section>
+  <section id="courses" class="panel catalog"><div class="head"><h2>Academy</h2><button id="new-course" class="primary" disabled>Nuovo corso</button></div><div id="courses-list" class="body">Accedi per consultare i corsi.</div></section>
+  <section id="data-tools" class="panel catalog">
+    <div class="head"><h2>Backup e cestino</h2></div>
+    <div class="body">
+      <div class="row"><button id="backup-download" disabled>Esporta dati</button><button id="backup-restore" disabled>Ripristina da backup</button><input id="backup-file" type="file" accept=".json,application/json" hidden></div>
+      <p>Il backup contiene il catalogo, gli appunti, le schede, le raccolte e i corsi. Gli originali rimangono in Drive.</p>
+      <p id="backup-status" role="status"></p><h3>Cestino</h3><div id="trash-list">Accedi per consultare il cestino.</div>
+    </div>
+  </section>
+  <dialog id="workspace-dialog" aria-labelledby="workspace-heading"><div class="head"><h2 id="workspace-heading"></h2><button type="button" data-close="workspace-dialog">Chiudi</button></div><div id="workspace-body" class="body"></div></dialog>
   <dialog id="drive-dialog" aria-label="Google Drive">
     <div class="head"><h2>Google Drive</h2><button data-close="drive-dialog">Chiudi</button></div>
     <div class="body">    <section>
@@ -58,13 +70,19 @@
     <form id="document-form" hidden>
       <label>Titolo <input id="document-title" maxlength="160" required></label>
       <label>Categoria <input id="document-category" maxlength="80"></label>
-      <button class="primary">Salva in Biblioteca</button>
+      <button id="save-document" class="primary">Salva in Biblioteca</button>
     </form>
     <p id="document-status" role="status"></p></div>
   </dialog>
   <dialog id="reader-dialog" aria-label="Lettore PDF e appunti">
     <div class="head"><h2 id="reader-title">Lettore PDF</h2><button data-close="reader-dialog">Chiudi</button></div>
-    <div class="reader-layout">
+    <div class="body row reader-tools">
+    <button id="zoom-out" disabled aria-label="Riduci zoom">−</button><span id="zoom-level">100%</span><button id="zoom-in" disabled aria-label="Aumenta zoom">＋</button>
+    <button id="reader-fullscreen">Schermo intero</button>
+    <form id="pdf-search-form" class="row"><input id="pdf-search" type="search" aria-label="Cerca nel PDF" placeholder="Cerca nel PDF"><button id="pdf-search-button" disabled>Cerca</button></form>
+    <button id="bookmark" disabled>Salva segnalibro</button><select id="bookmark-list" aria-label="Segnalibri" disabled><option value="">Segnalibri</option></select>
+    <span id="pdf-search-status" role="status"></span>
+  </div><div class="reader-layout">
           <section>
       <div hidden><input id="local-file" type="file"><button id="local-open" disabled>Apri PDF locale</button></div>
       <p id="pdf-status" role="status"></p>
@@ -80,7 +98,7 @@
   </dialog>
   <dialog id="edit-dialog" aria-label="Modifica documento">
     <div class="head"><h2>Modifica documento</h2><button data-close="edit-dialog">Annulla</button></div>
-    <form id="edit-form" class="body"><label>Titolo <input id="edit-title" maxlength="160" required></label><label>Categoria <input id="edit-category" maxlength="80"></label><button class="primary">Salva modifiche</button><p id="edit-status" role="status"></p></form>
+    <form id="edit-form" class="body"><label>Titolo <input id="edit-title" maxlength="160" required></label><label>Categoria <input id="edit-category" maxlength="80"></label><label>Sottocategoria <input id="edit-subcategory" maxlength="80"></label><label>Descrizione <textarea id="edit-description" rows="3" maxlength="4000"></textarea></label><label>Tag <input id="edit-tags" maxlength="300" placeholder="Audit, ISO, processi"></label><label>Copertina (immagine JPEG, PNG o WebP)<input id="edit-cover" type="file" accept="image/jpeg,image/png,image/webp"></label><label class="inline"><input id="remove-cover" type="checkbox"> Rimuovi copertina</label><div class="row"><button class="primary">Salva modifiche</button><button type="button" id="replace-pdf">Sostituisci PDF</button></div><p id="edit-status" role="status"></p></form>
   </dialog>
   <div hidden>    <section>
       <h2>Firestore</h2>
