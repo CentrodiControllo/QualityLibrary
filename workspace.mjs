@@ -402,6 +402,12 @@ function legacyProgressControl(course) {
   return section;
 }
 
+function academyMenu(label, controls) {
+  const menu = node('details', '', 'academy-management');
+  menu.append(node('summary', label), controls);
+  return menu;
+}
+
 function courseDetail(container, course) {
   const modules = courseModules(course);
   const lessons = modules.flatMap(module => module.lessons);
@@ -418,16 +424,20 @@ function courseDetail(container, course) {
     }
     container.append(resources);
   }
-  if (course.legacySource === 'app-problem-solving') container.append(legacyProgressControl(course));
+  const courseActions = node('div', '', 'row academy-actions');
+  if (course.legacySource === 'app-problem-solving') courseActions.append(legacyProgressControl(course));
   const last = lessons.find(lesson => lesson.id === course.lastLessonId);
-  if (last) container.append(action('Riprendi: ' + last.title, () => document.getElementById('lesson-' + last.id)?.scrollIntoView()));
-  container.append(action('Aggiungi modulo', () => createModule(course)));
+  if (last) courseActions.append(action('Riprendi: ' + last.title, () => document.getElementById('lesson-' + last.id)?.scrollIntoView()));
+  courseActions.append(action('Aggiungi modulo', () => createModule(course)));
+  container.append(courseActions);
   for (const module of modules) {
     const block = node('div', '', 'lesson');
     block.append(node('h4', module.title));
     if (module.reference) block.append(node('p', 'Nel manuale · ' + module.reference));
-    const controls = node('div', '', 'row');
-    controls.append(action('Aggiungi lezione', () => createLesson(course, module)), action('Modifica modulo', () => createModule(course, module)),
+    const mainActions = node('div', '', 'row academy-actions');
+    mainActions.append(action('Aggiungi lezione', () => createLesson(course, module)));
+    const controls = node('div', '', 'academy-action-grid');
+    controls.append(action('Modifica modulo', () => createModule(course, module)),
       action('Duplica modulo', () => perform(() => mutateCourse(course.id, current => {
         const all = courseModules(current);
         const source = all.find(entry => entry.id === module.id);
@@ -438,7 +448,7 @@ function courseDetail(container, course) {
         () => perform(() => mutateCourse(course.id, current => ({ modules: moved(courseModules(current), module.id, step) }))))),
       action('Elimina modulo', () => confirmAction('Elimina modulo', 'Eliminare il modulo e le sue lezioni?', () =>
         mutateCourse(course.id, current => ({ modules: courseModules(current).filter(entry => entry.id !== module.id) })))));
-    block.append(controls);
+    block.append(mainActions, academyMenu('Gestisci modulo', controls));
     for (const lesson of module.lessons) {
       const row = node('div', '', 'lesson');
       row.id = 'lesson-' + lesson.id;
@@ -446,16 +456,17 @@ function courseDetail(container, course) {
       if (lesson.questions?.length || lesson.example || lesson.lab) row.append(lessonMaterials(lesson, course));
       if (safeUrl(lesson.url)) row.append(link('Apri materiale', lesson.url));
       linkedDocuments(row, lesson.documentIds);
-      const lessonControls = node('div', '', 'row');
+      const studyActions = node('div', '', 'row academy-actions');
+      const lessonControls = node('div', '', 'academy-action-grid');
       const completion = action(lesson.done ? 'Segna da completare' : 'Segna completata', () => perform(() =>
         mutateCourse(course.id, current => ({
           lastLessonId: lesson.id,
           modules: courseModules(current).map(entry => entry.id === module.id ?
             { ...entry, lessons: entry.lessons.map(item => item.id === lesson.id ? { ...item, done: !item.done } : item) } : entry)
         }))));
-      lessonControls.append(action('Segna come ultima lezione', () => perform(() =>
-          mutateCourse(course.id, () => ({ lastLessonId: lesson.id })))), completion,
-        action('Modifica', () => createLesson(course, module, lesson)),
+      studyActions.append(action('Segna come ultima lezione', () => perform(() =>
+          mutateCourse(course.id, () => ({ lastLessonId: lesson.id })))), completion);
+      lessonControls.append(action('Modifica', () => createLesson(course, module, lesson)),
         action('Duplica', () => perform(() => mutateCourse(course.id, current => {
           const all = courseModules(current);
           if (all.flatMap(entry => entry.lessons).length >= 150) throw new Error();
@@ -467,7 +478,7 @@ function courseDetail(container, course) {
           () => perform(() => moduleAction(course, module, items => moved(items, lesson.id, step))))),
         action('Elimina', () => confirmAction('Elimina lezione', 'Eliminare questa lezione?', () =>
           moduleAction(course, module, items => items.filter(item => item.id !== lesson.id)))));
-      row.append(lessonControls);
+      row.append(studyActions, academyMenu('Gestisci lezione', lessonControls));
       block.append(row);
     }
     container.append(block);

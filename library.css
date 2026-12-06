@@ -273,3 +273,43 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
 .sidebar nav a span {min-width:0;overflow-wrap:anywhere}
 .brand {backdrop-filter:blur(7px) saturate(140%)}
 @media (prefers-reduced-transparency: reduce) {.brand{backdrop-filter:none}}
+
+/* Rifrazione ai bordi e comandi di Academy. */
+.glass-defs {position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+@supports (backdrop-filter:url("#ql-toolbar-refraction")) {
+  :is(.toolbar,.brand,.panel,.session)[data-refraction] {
+    backdrop-filter:var(--refraction) blur(2px) saturate(145%);
+  }
+}
+:root[data-theme="dark"] :is(.toolbar,.brand,.panel,.session)[data-refraction] {
+  backdrop-filter:blur(7px) saturate(140%);
+}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme="light"]) :is(.toolbar,.brand,.panel,.session)[data-refraction] {
+    backdrop-filter:blur(7px) saturate(140%);
+  }
+}
+@media (prefers-reduced-transparency:reduce) {
+  :is(.toolbar,.brand,.panel,.session)[data-refraction] {backdrop-filter:none}
+}
+#courses-list .lesson {min-width:0;overflow-wrap:anywhere}
+#courses-list .academy-actions {gap:.55rem .7rem;margin:.75rem 0;align-items:flex-start}
+#courses-list .academy-actions > * {min-width:0;max-width:100%}
+#courses-list :is(.academy-actions,.academy-action-grid) button {
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  line-height:1.35;
+}
+.academy-management {margin:.55rem 0}
+.academy-management > summary {width:fit-content;color:var(--control-ink);padding:.25rem .4rem}
+.academy-action-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(9.5rem,100%),1fr));
+  gap:.5rem;
+  padding:.55rem 0;
+}
+#courses-list fieldset {min-inline-size:0;max-width:100%;margin:.65rem 0}
+#courses-list fieldset .inline {align-items:baseline;line-height:1.4;margin:.1rem 0}
+#courses-list fieldset input[type="radio"] {flex:none}
+dialog form .inline input:is([type="checkbox"],[type="radio"]) {width:auto;flex:none}
