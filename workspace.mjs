@@ -12,6 +12,7 @@ let uid;
 let documents = [];
 let entries = { cards: [], collections: [], courses: [] };
 let subscriptions = [];
+const quizResults = new Map();
 
 function node(tag, value = '', className = '') {
   const result = document.createElement(tag);
@@ -290,17 +291,140 @@ function moduleAction(course, module, transform) {
 function cloneLesson(lesson) {
   return { ...lesson, id: crypto.randomUUID(), done: false };
 }
+function lessonMaterials(lesson, course) {
+  const panel = node('details');
+  const quizKey = course.id + '/' + lesson.id;
+  panel.open = quizResults.has(quizKey);
+  panel.append(node('summary', 'Esempio, esercizio e verifica'));
+  if (lesson.level) panel.append(node('p', 'Livello: ' + lesson.level));
+  if (lesson.example) panel.append(node('h5', 'Esempio svolto'), node('p', lesson.example));
+  if (lesson.lab) {
+    const { caption, headings: labels, rows } = lesson.lab;
+    const table = node('table');
+    table.createCaption().textContent = caption;
+    const heading = table.createTHead().insertRow();
+    for (const label of labels) {
+      const col = node('th', label);
+      col.scope = 'col';
+      heading.append(col);
+    }
+    const grid = table.createTBody();
+    for (const values of rows) {
+      const row = grid.insertRow();
+      for (const value of values.cells) row.insertCell().textContent = value;
+    }
+    panel.append(table);
+  }
+  if (lesson.exercise) {
+    const label = node('label', 'Risposta di prova');
+    const answer = node('textarea');
+    answer.rows = 3;
+    label.append(answer);
+    panel.append(node('h5', 'Esercizio'), node('p', lesson.exercise), label);
+  }
+  if (lesson.solution) {
+    const solution = node('details');
+    solution.append(node('summary', 'Mostra la soluzione'), node('p', lesson.solution));
+    panel.append(solution);
+  }
+  if (!lesson.questions?.length) return panel;
+  const form = node('form');
+  form.append(node('h5', 'Verifica la lezione'));
+  for (const [index, question] of lesson.questions.entries()) {
+    const field = node('fieldset');
+    field.append(node('legend', question.question));
+    for (const [answer, label] of question.options.entries()) {
+      checkbox(field, 'answer-' + index, label, String(answer), false);
+      const input = field.querySelectorAll('input')[answer];
+      input.type = 'radio';
+      input.required = true;
+    }
+    form.append(field);
+  }
+  const feedback = node('div');
+  feedback.setAttribute('role', 'status');
+  feedback.textContent = quizResults.get(quizKey) || '';
+  form.append(node('button', 'Controlla le risposte'), feedback);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const results = lesson.questions.map((question,index) => ({
+      correct: data.get('answer-' + index) === String(question.correct),
+      explanation: question.explanation
+    }));
+    const count = results.filter(result => result.correct).length;
+    feedback.replaceChildren(node('strong', count + ' risposte corrette su ' + results.length));
+    for (const [index, result] of results.entries()) {
+      feedback.append(node('p', (index + 1) + '. ' + result.explanation));
+    }
+    if (count !== results.length || lesson.done) return;
+    quizResults.set(quizKey, count + ' risposte corrette su ' + results.length);
+    try {
+      await mutateCourse(course.id, current => ({
+        lastLessonId: lesson.id,
+        modules: courseModules(current).map(module => ({
+          ...module, lessons: module.lessons.map(item => item.id === lesson.id ? { ...item, done: true } : item)
+        }))
+      }));
+    } catch { feedback.append(node('p', 'Non è stato possibile salvare l’avanzamento.')); }
+  };
+  return panel;
+}
+
+function legacyProgressControl(course) {
+  const section = node('div');
+  const picker = node('input');
+  picker.type = 'file';
+  picker.accept = '.json,application/json';
+  picker.hidden = true;
+  picker.onchange = async () => {
+    const file = picker.files[0];
+    picker.value = '';
+    if (!file) return;
+    try {
+      if (file.size > 15 * 1024 * 1024) throw new Error('Backup troppo grande.');
+      const progress = JSON.parse(await file.text()).academy;
+      if (!Array.isArray(progress?.completed)) throw new Error('Nel backup manca l’avanzamento di Academy.');
+      const completed = new Set(progress.completed);
+      confirmAction('Importa avanzamento Academy', 'Importa solo l’ultima lezione e i completamenti. I fascicoli e gli altri dati del backup restano fuori.', () =>
+        mutateCourse(course.id, current => {
+          const all = courseModules(current);
+          return {
+            lastLessonId: all.some(entry => entry.lessons.some(lesson => lesson.id === progress.last)) ? progress.last : current.lastLessonId || '',
+            modules: all.map(entry => ({ ...entry, lessons: entry.lessons.map(lesson =>
+              completed.has(lesson.id) ? { ...lesson, done: true } : lesson) }))
+          };
+        }));
+    } catch (error) { status('library-status', error.message || 'Backup non leggibile.'); }
+  };
+  section.append(action('Importa progressi da ProblemSolvingApp', () => picker.click()), picker);
+  return section;
+}
+
 function courseDetail(container, course) {
   const modules = courseModules(course);
   const lessons = modules.flatMap(module => module.lessons);
   const done = lessons.filter(lesson => lesson.done).length;
   container.append(node('p', done + ' di ' + lessons.length + ' lezioni completate'));
+  if (course.resources?.length) {
+    const resources = node('details', '', 'workspace-detail');
+    resources.append(node('summary', 'Strumenti di consultazione'));
+    for (const {title, terms} of course.resources) {
+      resources.append(node('h4', title));
+      const list = node('dl');
+      for (const {term, description} of terms) list.append(node('dt', term), node('dd', description));
+      resources.append(list);
+    }
+    container.append(resources);
+  }
+  if (course.legacySource === 'app-problem-solving') container.append(legacyProgressControl(course));
   const last = lessons.find(lesson => lesson.id === course.lastLessonId);
   if (last) container.append(action('Riprendi: ' + last.title, () => document.getElementById('lesson-' + last.id)?.scrollIntoView()));
   container.append(action('Aggiungi modulo', () => createModule(course)));
   for (const module of modules) {
     const block = node('div', '', 'lesson');
     block.append(node('h4', module.title));
+    if (module.reference) block.append(node('p', 'Nel manuale · ' + module.reference));
     const controls = node('div', '', 'row');
     controls.append(action('Aggiungi lezione', () => createLesson(course, module)), action('Modifica modulo', () => createModule(course, module)),
       action('Duplica modulo', () => perform(() => mutateCourse(course.id, current => {
@@ -318,6 +442,7 @@ function courseDetail(container, course) {
       const row = node('div', '', 'lesson');
       row.id = 'lesson-' + lesson.id;
       row.append(node('strong', lesson.title), node('p', lesson.description));
+      if (lesson.questions?.length || lesson.example || lesson.lab) row.append(lessonMaterials(lesson, course));
       if (safeUrl(lesson.url)) row.append(link('Apri materiale', lesson.url));
       linkedDocuments(row, lesson.documentIds);
       const lessonControls = node('div', '', 'row');
@@ -422,6 +547,7 @@ export function setWorkspaceUser(user) {
   for (const stop of subscriptions) stop();
   subscriptions = [];
   uid = user;
+  quizResults.clear();
   documents = [];
   entries = { cards: [], collections: [], courses: [] };
   if (!uid && dialog.open) dialog.close();
@@ -465,6 +591,29 @@ async function exportBackup() {
 const idPattern = /^[A-Za-z0-9_-]{1,160}$/;
 function string(value, limit) { return readable(value).slice(0, limit); }
 function ids(value) { return Array.isArray(value) ? value.filter(id => typeof id === 'string' && idPattern.test(id)).slice(0, 300) : []; }
+function cleanLesson(lesson) {
+  const clean = {
+    id: lesson.id, title: string(lesson.title, 140), description: string(lesson.description, 2000),
+    url: safeUrl(string(lesson.url, 600)), done: lesson.done === true, documentIds: ids(lesson.documentIds).slice(0, 20)
+  };
+  for (const field of ['level','example','exercise','solution']) {
+    if (lesson[field]) clean[field] = string(lesson[field], 6000);
+  }
+  if (Array.isArray(lesson.questions)) clean.questions = lesson.questions.slice(0,30)
+    .filter(q => q && readable(q.question) && Array.isArray(q.options) &&
+      Number.isInteger(q.correct) && q.correct >= 0 && q.correct < Math.min(q.options.length,12))
+    .map(q => ({ question: string(q.question,2000), options: q.options.slice(0,12).map(value => string(value,1500)),
+      correct:q.correct, explanation:string(q.explanation,4000) }));
+  if (Array.isArray(lesson.lab) && lesson.lab.length === 3 && Array.isArray(lesson.lab[1]) && Array.isArray(lesson.lab[2])) {
+    clean.lab = { caption:string(lesson.lab[0],250), headings:lesson.lab[1].slice(0,20).map(value => string(value,250)),
+      rows:lesson.lab[2].filter(Array.isArray).slice(0,100).map(row => ({ cells:row.slice(0,20).map(value => string(value,500)) })) };
+  } else if (lesson.lab && Array.isArray(lesson.lab.headings) && Array.isArray(lesson.lab.rows)) {
+    clean.lab = { caption:string(lesson.lab.caption,250), headings:lesson.lab.headings.slice(0,20).map(value => string(value,250)),
+      rows:lesson.lab.rows.filter(row => Array.isArray(row?.cells)).slice(0,100)
+        .map(row => ({ cells:row.cells.slice(0,20).map(value => string(value,500)) })) };
+  }
+  return clean;
+}
 function cleanRecord(group, raw) {
   if (!raw || typeof raw !== 'object' || !readable(raw.title).trim()) throw new Error('Backup non valido.');
   const cleaned = { title: string(raw.title, 160) };
@@ -484,14 +633,24 @@ function cleanRecord(group, raw) {
   if (group === 'cards') cleaned.image = storedImage(raw.image);
   if (group === 'courses') {
     let count = 0;
+    if (raw.legacySource === 'app-problem-solving') cleaned.legacySource = raw.legacySource;
+    if (Array.isArray(raw.resources)) cleaned.resources = raw.resources.slice(0,20).flatMap(entry => {
+      const title = Array.isArray(entry) ? entry[0] : entry?.title;
+      const terms = Array.isArray(entry) ? entry[1] : entry?.terms;
+      if (!readable(title) || !Array.isArray(terms)) return [];
+      return [{ title: string(title,250), terms:terms.slice(0,80).flatMap(item => {
+        const term = Array.isArray(item) ? item[0] : item?.term;
+        const description = Array.isArray(item) ? item[1] : item?.description;
+        return readable(term) ? [{ term:string(term,250), description:string(description,4000) }] : [];
+      }) }];
+    });
     cleaned.lastLessonId = ids([raw.lastLessonId])[0] || '';
     cleaned.modules = courseModules(raw).slice(0, 50).filter(module => ids([module?.id]).length).map(module => ({
-      id: module.id, title: string(module.title, 160),
+      id: module.id, title: string(module.title, 160), reference: string(module.reference, 300),
       lessons: (Array.isArray(module.lessons) ? module.lessons : []).filter(lesson => ids([lesson?.id]).length)
         .slice(0, Math.max(0, 150 - count)).map(lesson => {
           count += 1;
-          return { id: lesson.id, title: string(lesson.title, 140), description: string(lesson.description, 2000),
-            url: safeUrl(string(lesson.url, 600)), done: lesson.done === true, documentIds: ids(lesson.documentIds).slice(0, 20) };
+          return cleanLesson(lesson);
         })
     }));
   }
