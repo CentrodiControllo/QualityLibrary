@@ -56,4 +56,5 @@ La migrazione dei corsi della vecchia Academy, il lettore nativo di Word, Excel 
 - Creati un corso, un modulo e una lezione di prova. Il riepilogo di Academy ha mostrato una lezione completata su una.
 - Creata una scheda con contenuto formattato e una raccolta collegata al PDF sintetico del collaudo.
 - Spostata la raccolta nel cestino e poi ripristinata. Esportato il backup JSON e reimportato lo stesso file con i record già presenti. L'app ha confermato zero nuovi inserimenti.
-- Restano da verificare separatamente il ripristino di elementi mancanti, i nuovi controlli del lettore PDF, la riconnessione alle cartelle salvate e l'installabilità su dispositivi reali.
+- Verificati la conferma di entrambe le cartelle in Google Picker, la ripresa del PDF sintetico dalla pagina 2, lo zoom al 125%, la ricerca nel testo e la navigazione a una pagina tramite segnalibro.
+- Restano da verificare separatamente il ripristino di elementi mancanti, lo schermo intero, la riconnessione alle cartelle salvate e l'installabilità su dispositivi reali.
