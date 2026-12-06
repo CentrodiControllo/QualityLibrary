@@ -62,3 +62,9 @@ Il lettore nativo di Word, Excel e video, il backup pianificato e il collaudo su
 ## Importazione dalla vecchia Academy
 
 La Biblioteca può ripristinare file di corso compatibili con il backup Quality Library, inclusi esempi, esercizi, soluzioni, verifiche, tabelle e risorse. I contenuti importati rimangono nel catalogo privato Firestore. Nel corso importato, **Importa progressi da ProblemSolvingApp** legge solo ultima lezione e completamenti da un backup della vecchia app e conserva i completamenti già registrati nella nuova Academy.
+
+### Esito migrazione Problem Solving industriale
+
+- Importato nell'Academy privata il corso con 9 moduli, 28 lezioni, 76 domande, 7 tabelle di laboratorio e 5 gruppi di risorse. Verificata la presenza delle domande nell'esportazione da Firestore.
+- Corretto il rendering del form del quiz. Verificati in locale il collegamento del form, le opzioni e il riscontro di un tentativo con risposta errata.
+- Il trasferimento dei progressi storici richiede un backup della vecchia app. Il corso importato conserva lo stato iniziale a zero lezioni completate.
