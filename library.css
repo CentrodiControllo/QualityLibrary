@@ -24,7 +24,7 @@ body {
   position: relative;
   isolation: isolate;
   color: var(--ink);
-  background: #f1e2e8;
+  background: linear-gradient(126deg, #c5849b, #f8e6ee 50%, #be728d 86%, #f5dbe6) fixed;
 }
 body::before, .academy::before {
   content: "";
@@ -165,7 +165,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
 .reader-layout canvas.zoomed {max-width:none}
 @media print {.sidebar,.toolbar,dialog {display:none!important}main {margin:0}}
 
-/* Onde e riflessi di ProblemSolvingApp, con la palette di Quality Library. */
+/* Onde e riflessi di ControlRoom nella palette bordeaux di Quality Library. */
 @supports (color: light-dark(black, white)) {
   :root {
     color-scheme: light dark;
@@ -180,33 +180,39 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     --control-ink: light-dark(#562238, #fff4f8);
     --glass-edge: light-dark(#ffffffcf, #ffffff50);
     --glass-fill: light-dark(
-      color-mix(in srgb, var(--pale) calc(37% - 20% * var(--transparency)), transparent),
-      rgb(33 24 31 / calc(.8 - .3 * var(--transparency)))
+      rgb(255 242 249 / calc(.54 - .36 * var(--transparency))),
+      rgb(45 18 32 / calc(.80 - .30 * var(--transparency)))
     );
     --glass-glint: light-dark(
-      linear-gradient(119deg,#ffffff76,#ffffff1f 20%,transparent 42%,transparent 64%,#ffffff12 81%,#ffffff4f),
-      linear-gradient(119deg,#ffffff30,#ffffff0d 20%,transparent 42%,transparent 64%,#ffffff0d 81%,#ffffff24)
+      linear-gradient(126deg,#ffffffa6 0%,#ffffff46 12%,transparent 32%,#ffffff0d 68%,#ffffff85 100%),
+      linear-gradient(126deg,#edb2c952,#a05d761a 26%,transparent 55%,#dbaac247)
     );
-    --glass-shadow: inset 0 1px 1px #fff, inset 0 -1px 2px #ffffff93,
-      inset 1px 0 1px #ffffff69, 0 9px 23px -11px var(--deep);
+    --glass-rim: linear-gradient(180deg,light-dark(#ffffffa8,#ffe3f024),transparent 30px);
+    --glass-shadow: inset 0 2px 2px light-dark(#fff,#ffd9ea68),
+      inset 1px 0 2px light-dark(#ffffffb3,#f9c8df37),
+      inset 0 -2px 3px light-dark(#fff1f7d9,#f9c8df40), 0 14px 28px -17px #58192fa0;
   }
   :root[data-theme="light"] { color-scheme: light; }
   :root[data-theme="dark"] { color-scheme: dark; }
   body {
     background: light-dark(
-      linear-gradient(132deg,
-        color-mix(in srgb,var(--app-color) 60%,white),
-        color-mix(in srgb,var(--app-color) 22%,white) 42%,
-        color-mix(in srgb,var(--app-color) 48%,white) 76%,var(--pale)),
-      linear-gradient(132deg,var(--deep),#2c1d28 42%,#432638 76%,#2f202b)
+      linear-gradient(126deg,
+        color-mix(in srgb,var(--app-color) 72%,#d47799),
+        color-mix(in srgb,var(--app-color) 18%,#fff5fa) 50%,
+        color-mix(in srgb,var(--app-color) 60%,#da86a5) 86%,var(--pale)),
+      linear-gradient(126deg,#673148,#24141e 60%,#632942)
     ) fixed;
   }
-  body::before { opacity: light-dark(1,.32); }
-  body::after { opacity: light-dark(1,.18); }
+  body::before { opacity: light-dark(1,.63); }
+  body::after {
+    opacity: light-dark(.9,.48);
+    background: radial-gradient(ellipse at 70% 8%, #fff8f8a6, transparent 57%),
+      radial-gradient(ellipse at 12% 90%, #6d25406b, transparent 48%);
+  }
   .panel:not(.academy), .session, .toolbar, dialog {
     border: 2px solid var(--glass-edge);
     border-radius: var(--glass-radius);
-    background: var(--glass-glint), var(--glass-fill);
+    background: var(--glass-glint), var(--glass-rim), var(--glass-fill);
     box-shadow: var(--glass-shadow);
     backdrop-filter: blur(7px) saturate(140%);
   }
@@ -235,7 +241,12 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
       color-mix(in srgb,var(--accessible-app) 98%,white),var(--wine) 50%,var(--accessible-app));
     box-shadow: inset 0 1px 1px #ffffffac,inset 0 -1px 2px #ffffff5c,0 4px 11px #52223855;
   }
-  .academy { border: 2px solid var(--glass-edge);border-radius:var(--glass-radius);box-shadow:var(--glass-shadow); }
+  .academy {
+    border: 2px solid var(--glass-edge);
+    border-radius: var(--glass-radius);
+    background: var(--glass-rim), linear-gradient(126deg,#833752e8,#3e172bdf);
+    box-shadow: var(--glass-shadow);
+  }
   .reader-layout canvas { background: white; }
 }
 @media (prefers-reduced-transparency: reduce) {
