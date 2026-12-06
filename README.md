@@ -68,3 +68,7 @@ La Biblioteca può ripristinare file di corso compatibili con il backup Quality 
 - Importato nell'Academy privata il corso con 9 moduli, 28 lezioni, 76 domande, 7 tabelle di laboratorio e 5 gruppi di risorse. Verificata la presenza delle domande nell'esportazione da Firestore.
 - Corretto il rendering del form del quiz. Verificati in locale il collegamento del form, le opzioni e il riscontro di un tentativo con risposta errata.
 - Il trasferimento dei progressi storici richiede un backup della vecchia app. Il corso importato conserva lo stato iniziale a zero lezioni completate.
+
+## Stile comune ControlRoom
+
+Quality Library usa il bordeaux `#80334B`, la maschera delle onde del CSS ControlRoom (`f9cfae8`) e il trattamento Liquid Glass per pannelli, barra dei comandi, finestre e pulsanti. Le superfici di lettura restano più opache per il contrasto. Il tema segue la preferenza di sistema, e i browser senza gli effetti usano superfici piene. Layout, funzioni e dati sono invariati. Punto di ripristino precedente allo stile: `c493ee3`.
