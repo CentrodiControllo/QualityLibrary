@@ -2,16 +2,18 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quality Library</title><meta name="theme-color" content="#790929"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=liquid-glass-2">
+<title>Quality Library</title><meta name="theme-color" content="#790929"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=preferences-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
 </head>
 <body>
 <aside class="sidebar">
-  <a class="brand" href="#home">▤ Quality<br>Library</a>
-  <nav aria-label="Navigazione"><a href="#home">Scrivania</a><a href="#catalog">Biblioteca</a><a href="#cards">Schede rapide</a><a href="#collections">Raccolte</a><a href="#courses">Academy</a><a href="#data-tools">Backup e cestino</a></nav>
+  <a class="brand" href="#home" aria-label="Quality Library"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5c3-.9 6-.4 9 2 3-2.4 6-2.9 9-2v13c-3-.9-6-.4-9 2-3-2.4-6-2.9-9-2z"/><path d="M12 6.5v13m-6-11c1.2-.1 2.4.2 3.5.8m-3.5 2c1.2-.1 2.4.2 3.5.8m5-2.8c1.1-.6 2.3-.9 3.5-.8m-3.5 3.6c1.1-.6 2.3-.9 3.5-.8"/></svg><span><span>Quality</span><span>Library</span></span></a>
+  <nav aria-label="Navigazione"><a href="#home"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v11h14V9M9 20v-6h6v6"/></svg><span data-nav-label="home">Scrivania</span></a><a href="#catalog"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h4v16H3zm6 0h4v16H9zm6.5 1 3.5-.9L23 19l-3.5.9zM3 8h4m2 8h4"/></svg><span data-nav-label="catalog">Biblioteca</span></a><a href="#cards"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/></svg><span data-nav-label="cards">Schede rapide</span></a><a href="#collections"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span data-nav-label="collections">Raccolte</span></a><a href="#courses"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5m4-2v7"/></svg><span data-nav-label="courses">Academy</span></a><a href="#data-tools"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 1-3-5.8L20 8m0-5v5h-5m-3 1v4l3 2"/></svg><span data-nav-label="data-tools">Backup e cestino</span></a></nav>
   <a class="test" href="./collaudo.html">Pagina di collaudo</a>
 </aside>
 <main id="home">
   <header class="toolbar">
+    <a class="toolbar-link" href="https://centrodicontrollo.github.io/ControlRoom/" target="_blank" rel="noopener noreferrer"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Control Room</span></a>
+    <button id="appearance-open" type="button"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="var(--control-surface)"/><circle cx="16" cy="12" r="2" fill="var(--control-surface)"/><circle cx="10" cy="18" r="2" fill="var(--control-surface)"/></svg><span>Personalizza</span></button>
     <input id="search" type="search" aria-label="Cerca nella biblioteca" placeholder="Cerca titoli, categorie e appunti" disabled>
     <button id="manage" disabled>Collega Drive</button>
     <button id="add" class="primary" disabled>＋ Aggiungi documento</button>
@@ -29,10 +31,10 @@
     </section></div>
   <p id="library-status" role="status"></p>
   <div class="dashboard">
-    <section class="panel wine"><h2>Continua a leggere</h2><div id="resume" class="body">Accedi per ritrovare i tuoi documenti.</div></section>
-    <section class="panel wine"><h2>Appunti recenti</h2><div id="recent-notes" class="body">Gli appunti dei documenti appariranno qui.</div></section>
-    <section class="panel"><div class="head"><h2>Documenti recenti</h2><a href="#catalog">Vedi tutti</a></div><div id="recent" class="body">La biblioteca è privata.</div></section>
-    <section id="academy" class="panel academy"><div class="head"><h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Academy</h2></div><div class="body"><p id="academy-summary">Accedi per ritrovare i tuoi corsi.</p><a href="#courses">Vedi i corsi</a></div></section>
+    <section class="panel wine" data-home-panel="resume"><h2>Continua a leggere</h2><div id="resume" class="body">Accedi per ritrovare i tuoi documenti.</div></section>
+    <section class="panel wine" data-home-panel="notes"><h2>Appunti recenti</h2><div id="recent-notes" class="body">Gli appunti dei documenti appariranno qui.</div></section>
+    <section class="panel" data-home-panel="recent"><div class="head"><h2>Documenti recenti</h2><a href="#catalog">Vedi tutti</a></div><div id="recent" class="body">La biblioteca è privata.</div></section>
+    <section id="academy" class="panel academy" data-home-panel="academy"><div class="head"><h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Academy</h2></div><div class="body"><p id="academy-summary">Accedi per ritrovare i tuoi corsi.</p><a href="#courses">Vedi i corsi</a></div></section>
   </div>
   <section id="catalog" class="panel catalog"><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div class="body row"><label class="inline">Categoria <select id="category-filter" disabled><option value="">Tutte</option></select></label><button id="view-toggle" aria-pressed="false" disabled>Copertine</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
   <section id="cards" class="panel catalog"><div class="head"><h2>Schede rapide</h2><button id="new-card" class="primary" disabled>Nuova scheda</button></div><div id="cards-list" class="body">Accedi per consultare le schede.</div></section>
@@ -46,6 +48,37 @@
       <p id="backup-status" role="status"></p><h3>Cestino</h3><div id="trash-list">Accedi per consultare il cestino.</div>
     </div>
   </section>
+  <dialog id="appearance-dialog" aria-labelledby="appearance-heading">
+    <div class="head"><h2 id="appearance-heading">Personalizza</h2><button id="appearance-cancel" type="button">Annulla</button></div>
+    <form class="body appearance-form" id="appearance-form">
+      <fieldset>
+        <legend>Aspetto</legend>
+        <label>Tema <select name="theme"><option value="system">Come il dispositivo</option><option value="light">Chiaro</option><option value="dark">Scuro</option></select></label>
+        <label class="inline">Colore dell’app <input type="color" name="color" value="#80334b"></label>
+        <label>Trasparenza <output for="appearance-glass" id="appearance-glass-value"></output>
+          <input id="appearance-glass" type="range" name="glass" min="0" max="100" step="1"></label>
+        <label>Dimensione del testo <output for="appearance-font" id="appearance-font-value"></output>
+          <input id="appearance-font" type="range" name="font" min="14" max="20" step="1"></label>
+        <label>Arrotondamento <output for="appearance-radius" id="appearance-radius-value"></output>
+          <input id="appearance-radius" type="range" name="radius" min="12" max="32" step="1"></label>
+        <label class="inline"><input name="waves" type="checkbox" checked> Mostra le onde</label>
+      </fieldset>
+      <fieldset>
+        <legend>Riquadri della Scrivania</legend>
+        <label class="inline"><input name="resume" type="checkbox" checked> Continua a leggere</label>
+        <label class="inline"><input name="notes" type="checkbox" checked> Appunti recenti</label>
+        <label class="inline"><input name="recent" type="checkbox" checked> Documenti recenti</label>
+        <label class="inline"><input name="academy" type="checkbox" checked> Academy</label>
+      </fieldset>
+      <fieldset>
+        <legend>Nomi nel menu laterale</legend>
+        <label>Scrivania<input name="label-home" maxlength="30" value="Scrivania"></label><label>Biblioteca<input name="label-catalog" maxlength="30" value="Biblioteca"></label><label>Schede rapide<input name="label-cards" maxlength="30" value="Schede rapide"></label><label>Raccolte<input name="label-collections" maxlength="30" value="Raccolte"></label><label>Academy<input name="label-courses" maxlength="30" value="Academy"></label><label>Backup e cestino<input name="label-data-tools" maxlength="30" value="Backup e cestino"></label>
+      </fieldset>
+      <p class="appearance-help">Le preferenze vengono salvate in questo browser.</p>
+      <p id="appearance-status" role="status"></p>
+      <div class="row"><button id="appearance-reset" type="button">Ripristina impostazioni iniziali</button><button class="primary" type="submit">Salva impostazioni</button></div>
+    </form>
+  </dialog>
   <dialog id="workspace-dialog" aria-labelledby="workspace-heading"><div class="head"><h2 id="workspace-heading"></h2><button type="button" data-close="workspace-dialog">Chiudi</button></div><div id="workspace-body" class="body"></div></dialog>
   <dialog id="drive-dialog" aria-label="Google Drive">
     <div class="head"><h2>Google Drive</h2><button data-close="drive-dialog">Chiudi</button></div>
@@ -108,5 +141,5 @@
       </div>
       <p id="firestore-status" role="status"></p>
     </section></div>
-</main><script type="module" src="./library.mjs?v=academy-3"></script>
+</main><script type="module" src="./appearance.mjs?v=preferences-1"></script><script type="module" src="./library.mjs?v=academy-3"></script>
 </body></html>

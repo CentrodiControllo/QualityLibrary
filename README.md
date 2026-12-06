@@ -76,3 +76,7 @@ Quality Library usa il bordeaux `#80334B`, la maschera delle onde del CSS Contro
 Verificato nel browser il caricamento del foglio di stile aggiornato, della maschera delle onde e della sfocatura, oltre alla navigazione verso Academy. A 1265 px disponibili e con viewport simulati da 768 e 360 px non è comparso scorrimento orizzontale. Il tema scuro e la resa su tablet e Fold fisici richiedono ancora un controllo visivo dedicato.
 
 La seconda revisione riprende le tre onde, i riflessi a 119° e la sfocatura a 7 px del riferimento visivo ProblemSolvingApp (`de38089`), ricolorati in bordeaux. Le superfici principali lasciano visibile lo sfondo attraverso il vetro e le finestre mantengono maggiore opacità. Punto di ripristino precedente alla revisione: `8191c58`.
+
+## Personalizzazione dell’interfaccia
+
+**Personalizza** permette di cambiare colore, tema, trasparenza, dimensione del testo, arrotondamento, visibilità delle onde, riquadri della Scrivania e nomi del menu. Le modifiche sono visibili in anteprima e si salvano nel browser. **Ripristina impostazioni iniziali** ripropone il bordeaux e i valori originali, da confermare con **Salva impostazioni**. Il collegamento a Control Room apre una scheda separata.

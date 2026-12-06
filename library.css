@@ -2,6 +2,9 @@
   color-scheme: light;
   --app-color: #80334B;
   --transparency: .5;
+  --font-size: 16px;
+  --glass-radius: 23px;
+  --accessible-app: #80334B;
   --wine: #6d2540;
   --deep: #402333;
   --pale: #f0e5e9;
@@ -12,7 +15,7 @@
   --control-surface: #fff;
   --control-ink: #5a243b;
   --wave-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201600%201000%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%0A%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22a%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23fcfafb%22%20stop-opacity%3D%22.8%22%2F%3E%3Cstop%20offset%3D%22.58%22%20stop-color%3D%22%23dbc6cd%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239e6476%22%20stop-opacity%3D%22.31%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22b%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23853b52%22%20stop-opacity%3D%22.38%22%2F%3E%3Cstop%20offset%3D%22.52%22%20stop-color%3D%22%23b38593%22%20stop-opacity%3D%22.21%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f2ebed%22%20stop-opacity%3D%22.78%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3Cpath%20d%3D%22M-120%20345%20C240%20594%20562%2071%20920%20208%20S1414%20491%201740%20207%20L1740%20481%20C1370%20721%201110%20418%20799%20338%20S211%20769%20-120%20511%20Z%22%20fill%3D%22url(%23a)%22%2F%3E%0A%3Cpath%20d%3D%22M-120%20473%20C248%20730%20540%20310%20869%20400%20S1415%20713%201740%20374%20L1740%20679%20C1412%20914%201059%20696%20816%20625%20S228%20962%20-120%20744%20Z%22%20fill%3D%22url(%23b)%22%2F%3E%0A%3Cpath%20d%3D%22M-110%20622%20C266%20880%20575%20500%20882%20565%20S1397%20843%201720%20574%20L1720%201080%20H-110%20Z%22%20fill%3D%22url(%23a)%22%2F%3E%0A%3Cpath%20d%3D%22M-120%20345%20C240%20594%20562%2071%20920%20208%20S1414%20491%201740%20207%20M-120%20473%20C248%20730%20540%20310%20869%20400%20S1415%20713%201740%20374%20M-110%20622%20C266%20880%20575%20500%20882%20565%20S1397%20843%201720%20574%22%20fill%3D%22none%22%20stroke%3D%22%23fcfafb%22%20stroke-opacity%3D%22.48%22%20stroke-width%3D%222%22%2F%3E%0A%3C%2Fsvg%3E");
-  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+  font: var(--font-size)/1.5 "Segoe UI", system-ui, sans-serif;
 }
 * {box-sizing:border-box}
 body {
@@ -60,10 +63,24 @@ button.primary {background:var(--wine);color:white;border-color:var(--wine);font
 :focus-visible {outline:3px solid #ad5270;outline-offset:3px}
 .sidebar {position:fixed;inset:0 auto 0 0;width:15rem;display:flex;flex-direction:column;gap:1.55rem;background:var(--wine);color:white;padding:1.5rem 1rem;overflow:auto}
 .sidebar a {color:inherit;text-decoration:none}
-.brand {font:700 1.8rem/1.1 Georgia,serif}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:.65rem;
+  padding:.65rem .55rem;
+  border:1px solid #ffffff95;
+  border-radius:var(--glass-radius);
+  background:linear-gradient(119deg,#ffffff35,#ffffff0f 32%,#ffffff0b 64%,#ffffff24);
+  box-shadow:inset 0 1px 1px #ffffff90,inset 0 -1px 2px #ffffff45,0 6px 16px #28151b36;
+  font:700 1.65rem/1.03 Georgia,serif;
+}
+.brand > span {display:grid;justify-items:start}
+.ui-icon {width:1.2em;height:1.2em;flex:none}
+.brand .ui-icon {width:1.35em;height:1.35em}
+.sidebar nav a {display:flex;align-items:center;gap:.55rem}
 .sidebar nav {display:grid;gap:.35rem}
 .sidebar nav a {padding:.55rem .7rem;border-radius:.4rem}
-.sidebar nav a:first-child,.sidebar nav a:hover {background:#ffffff2e}
+.sidebar nav a[aria-current="location"],.sidebar nav a:hover {background:#ffffff2e}
 .test {margin-top:auto;font-size:.86rem}
 main {max-width:110rem;margin-left:15rem;padding:1.3rem clamp(1rem,2.1vw,2.25rem) 2rem}
 .toolbar,.row,.head {display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
@@ -152,7 +169,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
 @supports (color: light-dark(black, white)) {
   :root {
     color-scheme: light dark;
-    --wine: color-mix(in srgb, var(--app-color) 85%, #301524);
+    --wine: color-mix(in srgb, var(--accessible-app) 85%, #301524);
     --deep: color-mix(in srgb, var(--app-color) 40%, #21101a);
     --pale: color-mix(in srgb, var(--app-color) 10%, white);
     --ink: light-dark(#301623, #fff4f8);
@@ -163,7 +180,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     --control-ink: light-dark(#562238, #fff4f8);
     --glass-edge: light-dark(#ffffffcf, #ffffff50);
     --glass-fill: light-dark(
-      color-mix(in srgb, var(--pale) calc(17% + 20% * var(--transparency)), transparent),
+      color-mix(in srgb, var(--pale) calc(37% - 20% * var(--transparency)), transparent),
       rgb(33 24 31 / calc(.8 - .3 * var(--transparency)))
     );
     --glass-glint: light-dark(
@@ -188,7 +205,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
   body::after { opacity: light-dark(1,.18); }
   .panel:not(.academy), .session, .toolbar, dialog {
     border: 2px solid var(--glass-edge);
-    border-radius: 23px;
+    border-radius: var(--glass-radius);
     background: var(--glass-glint), var(--glass-fill);
     box-shadow: var(--glass-shadow);
     backdrop-filter: blur(7px) saturate(140%);
@@ -200,7 +217,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     box-shadow: inset 0 1px 1px #ffffff65, inset 0 -1px 2px #ffffff35;
   }
   .sidebar { border-inline-end: 1px solid #ffffff85; }
-  .sidebar nav a:first-child,.sidebar nav a:hover {
+  .sidebar nav a[aria-current="location"],.sidebar nav a:hover {
     background: linear-gradient(115deg,#ffffff3d,#ffffff12 38%,#ffffff28 100%);
     box-shadow: inset 0 1px 1px #ffffff55,0 3px 9px #28151b30;
     border-radius: 999px;
@@ -215,10 +232,10 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
   }
   button.primary {
     background: linear-gradient(125deg,
-      color-mix(in srgb,var(--app-color) 84%,white),var(--wine) 50%,var(--app-color));
+      color-mix(in srgb,var(--accessible-app) 98%,white),var(--wine) 50%,var(--accessible-app));
     box-shadow: inset 0 1px 1px #ffffffac,inset 0 -1px 2px #ffffff5c,0 4px 11px #52223855;
   }
-  .academy { border: 2px solid var(--glass-edge);border-radius:23px;box-shadow:var(--glass-shadow); }
+  .academy { border: 2px solid var(--glass-edge);border-radius:var(--glass-radius);box-shadow:var(--glass-shadow); }
   .reader-layout canvas { background: white; }
 }
 @media (prefers-reduced-transparency: reduce) {
@@ -228,3 +245,31 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     backdrop-filter: none;
   }
 }
+
+.toolbar-link,#appearance-open {display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.toolbar-link {
+  min-height:40px;padding:7px 12px;border:1px solid #ffffffbe;border-radius:999px;
+  color:var(--control-ink);text-decoration:none;
+  background:linear-gradient(115deg,#ffffffb5,#ffffff24 38%,#ffffff39 67%,#fff5fb96);
+  box-shadow:inset 0 1px 1px #fff,inset 0 -1px 2px #ffffffa3,0 3px 9px #52223838;
+}
+@supports (color: light-dark(black,white)) {
+  .toolbar-link {background:light-dark(
+    linear-gradient(115deg,#ffffffb5,#ffffff24 38%,#ffffff39 67%,#fff5fb96),
+    linear-gradient(115deg,#ffffff27,#ffffff17 38%,#ffffff23 67%,#ffffff30)
+  ),light-dark(rgb(255 239 248 / .34),var(--deep));}
+}
+.appearance-form fieldset {border:1px solid var(--line);border-radius:.7rem;padding:.7rem;margin:0 0 .75rem;min-width:0}
+.appearance-form legend {font-weight:650}
+.appearance-form label {margin:.3rem 0}
+.appearance-form input[type="checkbox"],.appearance-form input[type="color"] {width:auto}
+.appearance-form input[type="color"] {height:2.1rem;padding:.12rem}
+.appearance-form input[type="range"] {display:block;width:100%;padding:0;accent-color:var(--app-color)}
+.appearance-form output {margin-inline-start:.35rem;color:var(--muted)}
+.appearance-help {font-size:.875rem;color:var(--muted)}
+:root[data-waves="off"] body::before,:root[data-waves="off"] .academy::before {display:none}
+@media (max-width:800px) {.brand{width:max-content;max-width:100%}}
+
+.sidebar nav a span {min-width:0;overflow-wrap:anywhere}
+.brand {backdrop-filter:blur(7px) saturate(140%)}
+@media (prefers-reduced-transparency: reduce) {.brand{backdrop-filter:none}}
