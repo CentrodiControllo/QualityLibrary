@@ -49,3 +49,11 @@ Accedi e configura le due cartelle Drive per la sessione. Aggiungi un PDF esiste
 ### Attività separate
 
 La migrazione dei corsi della vecchia Academy, il lettore nativo di Word, Excel e video, il backup pianificato e il collaudo sui dispositivi reali restano da completare. I materiali non PDF possono essere collegati in Academy come URL. Il ripristino protegge i dati già presenti e non sovrascrive una versione più recente.
+
+## Collaudo autenticato della versione estesa
+
+- Verificata la presenza del PDF e dell'appunto già salvati nel catalogo precedente.
+- Creati un corso, un modulo e una lezione di prova. Il riepilogo di Academy ha mostrato una lezione completata su una.
+- Creata una scheda con contenuto formattato e una raccolta collegata al PDF sintetico del collaudo.
+- Spostata la raccolta nel cestino e poi ripristinata. Esportato il backup JSON e reimportato lo stesso file con i record già presenti. L'app ha confermato zero nuovi inserimenti.
+- Restano da verificare separatamente il ripristino di elementi mancanti, i nuovi controlli del lettore PDF, la riconnessione alle cartelle salvate e l'installabilità su dispositivi reali.
