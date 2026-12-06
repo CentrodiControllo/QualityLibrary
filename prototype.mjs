@@ -33,6 +33,7 @@ let pickerReady = false;
 let tokenClient;
 let pdf;
 let pageNumber = 1;
+let libraryHooks;
 
 function updateControls() {
   const loggedIn = Boolean(auth.currentUser);
@@ -281,23 +282,49 @@ el('select-documents').onclick = () => run('folder-status', async () => {
 el('pick').onclick = () => run('picker-status', async () => {
   const item = await chooseDriveItem({ parent: documentsFolder });
   if (!item) return 'Selezione annullata.';
+  const info = await validatePdf(item);
+  if (libraryHooks) {
+    libraryHooks.onFile({ ...item, name: info.name });
+    return 'PDF pronto per essere aggiunto alla Biblioteca.';
+  }
+  await downloadPdf(item);
+  show('pdf-status', 'PDF da Drive aperto.');
+  return 'PDF privato selezionato e scaricato con OAuth.';
+});
+
+async function validatePdf(item) {
+  if (!documentsFolder) throw new Error('Seleziona prima la cartella Documenti.');
   const info = await metadata(item);
   if (info.trashed || info.mimeType !== 'application/pdf' || !info.parents?.includes(documentsFolder.id)) {
     throw new Error('Scegli un PDF presente direttamente in Quality Library → Documenti.');
   }
+  return info;
+}
+
+async function downloadPdf(item, page = 1) {
   const response = await driveRequest(driveFiles + encodeURIComponent(item.id) + '?alt=media', {
     headers: resourceHeaders(item)
   });
-  await openPdf(await response.arrayBuffer());
-  show('pdf-status', 'PDF da Drive aperto.');
-  return 'PDF privato selezionato e scaricato con OAuth.';
-});
+  await openPdf(await response.arrayBuffer(), page);
+}
+
+export async function openCatalogPdf(item, page) {
+  await run('pdf-status', async () => {
+    await validatePdf(item);
+    await downloadPdf(item, page);
+    return 'PDF da Drive aperto.';
+  });
+}
+
+export function registerLibrary(hooks) { libraryHooks = hooks; }
+export { auth, db, clearPdf };
 
 el('upload-file').onchange = updateControls;
 el('upload').onclick = () => run('upload-status', async () => {
   const file = el('upload-file').files[0];
   if (!documentsFolder) throw new Error('Seleziona prima la cartella Documenti.');
   const destination = documentsFolder;
+  if (libraryHooks && file?.type !== 'application/pdf') throw new Error('Scegli un file PDF.');
   if (!file || !file.size || file.size > 5 * 1024 * 1024) {
     throw new Error('Scegli un file non vuoto di massimo 5 MiB.');
   }
@@ -319,6 +346,7 @@ el('upload').onclick = () => run('upload-status', async () => {
     }
   );
   const created = await response.json();
+  libraryHooks?.onFile({ id: created.id, name: created.name });
   el('upload-file').value = '';
   return 'File creato in Quality Library → Documenti: ' + created.name;
 });
@@ -344,16 +372,17 @@ async function renderPage(number) {
   pageNumber = number;
   canvas.hidden = false;
   show('pdf-page', 'Pagina ' + pageNumber + ' di ' + pdf.numPages);
+  libraryHooks?.onPage(pageNumber);
 }
 
-async function openPdf(bytes) {
+async function openPdf(bytes, startPage = 1) {
   await clearPdf();
   const library = await import(pdfBase + '/pdf.min.mjs');
   library.GlobalWorkerOptions.workerSrc = pdfBase + '/pdf.worker.min.mjs';
   const documentTask = library.getDocument({ data: bytes, isEvalSupported: false });
   try {
     pdf = await documentTask.promise;
-    await renderPage(1);
+    await renderPage(Math.max(1, Math.min(startPage, pdf.numPages)));
   } catch {
     if (pdf) await clearPdf();
     else await documentTask.destroy();

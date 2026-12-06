@@ -1,30 +1,23 @@
 <!doctype html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quality Library | Collaudo tecnico</title>
-  <style>
-    body { font: 1rem/1.5 system-ui, sans-serif; background: #f3f5f4; color: #172923; margin: 0; }
-    main { max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
-    section { background: white; border: 1px solid #d6e0db; border-radius: .75rem; padding: 1rem 1.25rem; margin-block: 1rem; }
-    h2 { margin-top: 0; font-size: 1.2rem; }
-    .row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
-    label { display: block; margin-block: .6rem; }
-    input { max-width: 100%; }
-    input, button { font: inherit; }
-    button { padding: .35rem .7rem; border: 1px solid #436756; border-radius: .35rem; background: #e5f1eb; color: inherit; }
-    button:disabled { opacity: .55; }
-    [role=status] { overflow-wrap: anywhere; }
-    [role=status]:empty { margin: 0; }
-    canvas { max-width: 100%; height: auto; margin-block: 1rem; }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quality Library</title><link rel="stylesheet" href="./library.css">
 </head>
 <body>
-  <main>
-    <h1>Quality Library</h1>
-    <p>Collaudo tecnico di Firebase, Google Drive e PDF.js.</p>
-    <section>
+<aside class="sidebar">
+  <a class="brand" href="#home">▤ Quality<br>Library</a>
+  <nav aria-label="Navigazione"><a href="#home">Scrivania</a><a href="#catalog">Biblioteca</a><a href="#academy">Academy</a></nav>
+  <a class="test" href="./collaudo.html">Pagina di collaudo</a>
+</aside>
+<main id="home">
+  <header class="toolbar">
+    <input id="search" type="search" aria-label="Cerca nella biblioteca" placeholder="Cerca titoli, categorie e appunti" disabled>
+    <button id="manage" disabled>Collega Drive</button>
+    <button id="add" class="primary" disabled>＋ Aggiungi documento</button>
+  </header>
+  <h1 class="sr">Quality Library</h1>
+  <div class="session">    <section>
       <h2>Accesso Firebase</h2>
       <form id="guest">
         <label>Email <input id="email" type="email" autocomplete="username" required></label>
@@ -33,36 +26,47 @@
       </form>
       <div id="account" hidden><button id="logout" disabled>Esci</button></div>
       <p id="auth-status" role="status">Caricamento di Firebase…</p>
-    </section>
-    <section>
-      <h2>Firestore</h2>
-      <div class="row">
-        <button id="write" disabled>Scrivi dato di prova</button>
-        <button id="read" disabled>Leggi dal server</button>
-      </div>
-      <p id="firestore-status" role="status"></p>
-    </section>
-    <section>
-      <h2>Google Drive</h2>
+    </section></div>
+  <p id="library-status" role="status"></p>
+  <div class="dashboard">
+    <section class="panel wine"><h2>Continua a leggere</h2><div id="resume" class="body">Accedi per ritrovare i tuoi documenti.</div></section>
+    <section class="panel wine"><h2>Appunti recenti</h2><div id="recent-notes" class="body">Gli appunti dei documenti appariranno qui.</div></section>
+    <section class="panel"><div class="head"><h2>Documenti recenti</h2><a href="#catalog">Vedi tutti</a></div><div id="recent" class="body">La biblioteca è privata.</div></section>
+    <section id="academy" class="panel academy"><div class="head"><h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Academy</h2></div><div class="body">I corsi saranno disponibili in una prossima versione.</div></section>
+  </div>
+  <section id="catalog" class="panel catalog"><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
+  <dialog id="drive-dialog" aria-label="Google Drive">
+    <div class="head"><h2>Google Drive</h2><button data-close="drive-dialog">Chiudi</button></div>
+    <div class="body">    <section>
+
       <div class="row">
         <button id="connect" disabled>Collega Drive</button>
         <button id="select-library" disabled>Scegli Quality Library</button>
         <button id="select-documents" disabled>Scegli Documenti</button>
-        <button id="pick" disabled>Seleziona PDF privato</button>
+        <button id="pick" disabled>Scegli un PDF già su Drive</button>
       </div>
       <p id="drive-status" role="status"></p>
       <p id="folder-status" role="status"></p>
       <p id="picker-status" role="status"></p>
       <label>File da caricare in Quality Library → Documenti (max 5 MiB)
-        <input id="upload-file" type="file">
+        <input id="upload-file" type="file" accept=".pdf,application/pdf">
       </label>
       <button id="upload" disabled>Carica su Drive</button>
       <p id="upload-status" role="status"></p>
     </section>
-    <section>
-      <h2>Lettore PDF</h2>
-      <label>PDF dal dispositivo <input id="local-file" type="file" accept=".pdf,application/pdf"></label>
-      <button id="local-open" disabled>Apri PDF locale</button>
+    <p id="chosen" role="status"></p>
+    <form id="document-form" hidden>
+      <label>Titolo <input id="document-title" maxlength="160" required></label>
+      <label>Categoria <input id="document-category" maxlength="80"></label>
+      <button class="primary">Salva in Biblioteca</button>
+    </form>
+    <p id="document-status" role="status"></p></div>
+  </dialog>
+  <dialog id="reader-dialog" aria-label="Lettore PDF e appunti">
+    <div class="head"><h2 id="reader-title">Lettore PDF</h2><button data-close="reader-dialog">Chiudi</button></div>
+    <div class="reader-layout">
+          <section>
+      <div hidden><input id="local-file" type="file"><button id="local-open" disabled>Apri PDF locale</button></div>
       <p id="pdf-status" role="status"></p>
       <div class="row">
         <button id="previous" disabled>Precedente</button>
@@ -71,7 +75,20 @@
       </div>
       <canvas id="pdf-canvas" hidden aria-label="Pagina del PDF"></canvas>
     </section>
-  </main>
-  <script type="module" src="./prototype.mjs"></script>
-</body>
-</html>
+      <form id="notes-form"><label>Appunti <textarea id="notes" rows="8" maxlength="12000"></textarea></label><button class="primary">Salva appunti</button><p id="notes-status" role="status"></p></form>
+    </div>
+  </dialog>
+  <dialog id="edit-dialog" aria-label="Modifica documento">
+    <div class="head"><h2>Modifica documento</h2><button data-close="edit-dialog">Annulla</button></div>
+    <form id="edit-form" class="body"><label>Titolo <input id="edit-title" maxlength="160" required></label><label>Categoria <input id="edit-category" maxlength="80"></label><button class="primary">Salva modifiche</button><p id="edit-status" role="status"></p></form>
+  </dialog>
+  <div hidden>    <section>
+      <h2>Firestore</h2>
+      <div class="row">
+        <button id="write" disabled>Scrivi dato di prova</button>
+        <button id="read" disabled>Leggi dal server</button>
+      </div>
+      <p id="firestore-status" role="status"></p>
+    </section></div>
+</main><script type="module" src="./library.mjs"></script>
+</body></html>

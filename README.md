@@ -1,6 +1,6 @@
 # Quality Library
 
-Prototipo tecnico statico. Apri la [pagina di collaudo su GitHub Pages](https://centrodicontrollo.github.io/QualityLibrary/). L'origine prevista è `https://centrodicontrollo.github.io`.
+Apri la [Biblioteca su GitHub Pages](https://centrodicontrollo.github.io/QualityLibrary/). La [pagina di collaudo](https://centrodicontrollo.github.io/QualityLibrary/collaudo.html) resta disponibile. L'origine prevista è `https://centrodicontrollo.github.io`.
 
 ## Collaudo
 
@@ -31,3 +31,7 @@ Il prototipo conserva le due scelte di cartella in memoria e le azzera al nuovo 
 - Il collaudo ha usato l'account Firebase autorizzato. Il rifiuto delle richieste di altri utenti e le impostazioni di condivisione del file caricato non sono stati verificati separatamente nella console.
 
 [Riferimento Firebase Authentication](https://firebase.google.com/docs/auth/web/password-auth) · [Guida Google Picker](https://developers.google.com/workspace/drive/picker/guides/web-picker) · [Upload Drive](https://developers.google.com/workspace/drive/api/guides/manage-uploads) · [Esempi PDF.js](https://mozilla.github.io/pdf.js/examples/)
+
+## Biblioteca iniziale
+
+Accedi e configura le due cartelle Drive per la sessione. Aggiungi un PDF esistente o caricane uno in Documenti, poi salva titolo e categoria nel catalogo. Il catalogo è memorizzato in `libraries/{uid}/documents/{driveFileId}`. La Biblioteca include ricerca, preferiti, appunti, modifica dei metadati e ripresa della lettura. Academy ha una scheda in anteprima. I risultati di collaudo sopra riguardano il prototipo tecnico.

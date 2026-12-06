@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quality Library | Collaudo tecnico</title>
+  <style>
+    body { font: 1rem/1.5 system-ui, sans-serif; background: #f3f5f4; color: #172923; margin: 0; }
+    main { max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
+    section { background: white; border: 1px solid #d6e0db; border-radius: .75rem; padding: 1rem 1.25rem; margin-block: 1rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+    label { display: block; margin-block: .6rem; }
+    input { max-width: 100%; }
+    input, button { font: inherit; }
+    button { padding: .35rem .7rem; border: 1px solid #436756; border-radius: .35rem; background: #e5f1eb; color: inherit; }
+    button:disabled { opacity: .55; }
+    [role=status] { overflow-wrap: anywhere; }
+    [role=status]:empty { margin: 0; }
+    canvas { max-width: 100%; height: auto; margin-block: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Quality Library</h1>
+    <p>Collaudo tecnico di Firebase, Google Drive e PDF.js.</p>
+    <section>
+      <h2>Accesso Firebase</h2>
+      <form id="guest">
+        <label>Email <input id="email" type="email" autocomplete="username" required></label>
+        <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+        <button id="login" disabled>Accedi</button>
+      </form>
+      <div id="account" hidden><button id="logout" disabled>Esci</button></div>
+      <p id="auth-status" role="status">Caricamento di Firebase…</p>
+    </section>
+    <section>
+      <h2>Firestore</h2>
+      <div class="row">
+        <button id="write" disabled>Scrivi dato di prova</button>
+        <button id="read" disabled>Leggi dal server</button>
+      </div>
+      <p id="firestore-status" role="status"></p>
+    </section>
+    <section>
+      <h2>Google Drive</h2>
+      <div class="row">
+        <button id="connect" disabled>Collega Drive</button>
+        <button id="select-library" disabled>Scegli Quality Library</button>
+        <button id="select-documents" disabled>Scegli Documenti</button>
+        <button id="pick" disabled>Seleziona PDF privato</button>
+      </div>
+      <p id="drive-status" role="status"></p>
+      <p id="folder-status" role="status"></p>
+      <p id="picker-status" role="status"></p>
+      <label>File da caricare in Quality Library → Documenti (max 5 MiB)
+        <input id="upload-file" type="file">
+      </label>
+      <button id="upload" disabled>Carica su Drive</button>
+      <p id="upload-status" role="status"></p>
+    </section>
+    <section>
+      <h2>Lettore PDF</h2>
+      <label>PDF dal dispositivo <input id="local-file" type="file" accept=".pdf,application/pdf"></label>
+      <button id="local-open" disabled>Apri PDF locale</button>
+      <p id="pdf-status" role="status"></p>
+      <div class="row">
+        <button id="previous" disabled>Precedente</button>
+        <span id="pdf-page" aria-live="polite"></span>
+        <button id="next" disabled>Successiva</button>
+      </div>
+      <canvas id="pdf-canvas" hidden aria-label="Pagina del PDF"></canvas>
+    </section>
+  </main>
+  <script type="module" src="./prototype.mjs"></script>
+</body>
+</html>
