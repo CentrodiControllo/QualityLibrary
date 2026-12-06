@@ -380,3 +380,22 @@ details[open] > :is(.academy-course-summary,.academy-module-summary,.academy-les
 [data-page]:not([data-page="scrivania"]) {margin-top:0}
 body:not([data-view="scrivania"]):not([data-view="biblioteca"]) :is(#manage,#add) {display:none}
 body[data-view="backup"] #search {display:none}
+
+.catalog-group {margin:.35rem 0 1.15rem}
+.catalog-group + .catalog-group {border-top:1px solid var(--line);padding-top:.85rem}
+.catalog-group h3 {margin:.1rem 0 .45rem;font-size:1.1rem}
+.category-empty {margin:.25rem 0;color:var(--muted)}
+.catalog-group .cover-grid {grid-template-columns:repeat(auto-fill,minmax(min(11rem,100%),1fr))}
+.catalog-group .cover-grid li {
+  background:color-mix(in srgb,var(--surface) 66%,transparent);
+  box-shadow:inset 0 1px 1px #ffffff50,0 6px 16px -12px var(--deep);
+}
+.cover-grid .doc-open {width:100%;min-width:0}
+.catalog-group .cover-grid :is(.cover,.cover-image) {width:100%;height:auto;aspect-ratio:3/4}
+.catalog-group .cover-grid .cover-image {object-fit:contain;background:#fff}
+.cover {display:flex;flex-direction:column;justify-content:space-between;gap:.45rem}
+.cover-format {align-self:flex-start;border-radius:.2rem;background:#fff8;padding:.15rem .3rem;font:600 .72rem/1.25 system-ui,sans-serif}
+.cover strong {overflow-wrap:anywhere}
+.catalog-group .cover-grid .actions {display:flex;flex-wrap:wrap}
+#html-preview iframe {display:block;width:100%;min-height:36vh;height:53vh;background:white;border:1px solid var(--line);border-radius:.5rem}
+.reader-layout.only-notes {grid-template-columns:1fr}

@@ -1,8 +1,8 @@
 import {
   auth, db, registerLibrary, openCatalogPdf, clearPdf, restoreFolders,
-  navigatePdf, zoomPdf, findPdfPages
-} from './prototype.mjs';
-import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs?v=academy-study-1';
+  navigatePdf, zoomPdf, findPdfPages, makeCoverFromPdf, downloadCatalogHtml
+} from './prototype.mjs?v=library-covers-1';
+import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs?v=library-covers-1';
 import { onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js';
 import {
   collection, doc, getDocFromServer, onSnapshot, runTransaction, updateDoc, setDoc, serverTimestamp
@@ -17,6 +17,8 @@ let items = [];
 let unsubscribe;
 let userId;
 let chosen;
+const baseCategories = ['Auditor','Problem Solving','Corsi'];
+const newCategory = '__new_category__';
 let active;
 let editing;
 let replacing;
@@ -50,12 +52,12 @@ function ref(id) {
 }
 
 function list(target, records, empty, controls = false) {
-  const container = el(target);
+  const container = typeof target === 'string' ? el(target) : target;
   if (!records.length) {
     container.textContent = empty;
     return;
   }
-  const covers = target === 'documents' && el('view-toggle').getAttribute('aria-pressed') === 'true';
+  const covers = controls && el('view-toggle').getAttribute('aria-pressed') === 'true';
   const ul = node('ul', '', covers ? 'list cover-grid' : 'list');
   for (const item of records) {
     const row = node('li');
@@ -76,24 +78,103 @@ function list(target, records, empty, controls = false) {
   container.replaceChildren(ul);
 }
 
+function isCover(value) {
+  return typeof value === 'string' && value.length <= 420000 &&
+    /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(value);
+}
+function documentKind(item) {
+  return item.mimeType === 'text/html' || /\.html?$/i.test(item.fileName || '') ? 'HTML' : 'PDF';
+}
 function cover(item) {
-  if (typeof item.cover === 'string' && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(item.cover)) {
+  if (isCover(item.cover)) {
     const image = node('img', '', 'cover-image');
+    image.loading = 'lazy';
     image.src = item.cover;
     image.alt = '';
     return image;
   }
-  const fallback = node('div', item.title, 'cover');
+  const fallback = node('div', '', 'cover');
+  fallback.append(node('span',documentKind(item),'cover-format'),node('strong',item.title));
   fallback.setAttribute('aria-hidden', 'true');
   return fallback;
+}
+
+function categoryKey(value) {
+  return (value || '').trim().toLocaleLowerCase('it');
+}
+
+function categoryNames() {
+  const values = new Map();
+  for (const name of [...baseCategories,...items.map(item => item.category)].filter(Boolean)) {
+    const key = categoryKey(name);
+    if (key && !values.has(key)) values.set(key,name.trim());
+  }
+  return [...values.values()];
+}
+
+function categoryInputs(prefix, selected = '') {
+  const control = el(prefix + '-category');
+  const field = el(prefix + '-category-new');
+  const names = categoryNames();
+  const match = names.find(name => categoryKey(name) === categoryKey(selected));
+  control.replaceChildren(new Option('Senza categoria',''),...names.map(name => new Option(name,name)),
+    new Option('＋ Nuova categoria…',newCategory));
+  control.value = match || (selected ? newCategory : '');
+  field.value = match ? '' : selected;
+  categoryField(prefix);
+}
+
+function categoryField(prefix) {
+  const creates = el(prefix + '-category').value === newCategory;
+  el(prefix + '-category-new-label').hidden = !creates;
+  el(prefix + '-category-new').required = creates;
+}
+
+function readCategory(prefix) {
+  const selected = el(prefix + '-category').value;
+  if (selected !== newCategory) return selected;
+  const name = el(prefix + '-category-new').value.trim().replace(/\s+/g,' ');
+  if (!name || name === newCategory) throw new Error('Scrivi il nome della nuova categoria.');
+  return categoryNames().find(category => categoryKey(category) === categoryKey(name)) || name;
+}
+
+for (const prefix of ['document','edit']) {
+  el(prefix + '-category').onchange = () => {
+    categoryField(prefix);
+    if (el(prefix + '-category').value === newCategory) el(prefix + '-category-new').focus();
+  };
+}
+
+function renderCatalog(records, names) {
+  const target = el('documents');
+  if (!userId) {
+    target.textContent = 'Accedi per visualizzare il catalogo.';
+    return;
+  }
+  const query = el('search').value.trim();
+  const selection = el('category-filter').value;
+  const favoriteOnly = el('favorites').getAttribute('aria-pressed') === 'true';
+  const sections = selection ? [selection] : [...names,''];
+  target.replaceChildren();
+  for (const category of sections) {
+    const group = records.filter(record => categoryKey(record.category) === categoryKey(category));
+    if (!group.length && (!category || query || favoriteOnly)) continue;
+    const section = node('section','','catalog-group');
+    const heading = node('h3', category || 'Senza categoria');
+    const content = node('div');
+    section.append(heading,content);
+    target.append(section);
+    if (group.length) list(content,group,'',true);
+    else content.append(node('p','Nessun documento in questa categoria.','category-empty'));
+  }
+  if (!target.childElementCount) target.textContent = 'Nessun documento da visualizzare.';
 }
 
 function render() {
   const activeItems = items.filter(item => !item.trashedAt);
   const categoryFilter = el('category-filter');
   const currentCategory = categoryFilter.value;
-  const categories = [...new Set(activeItems.map(item => item.category).filter(Boolean))]
-    .sort((a,b) => a.localeCompare(b, 'it'));
+  const categories = categoryNames();
   categoryFilter.replaceChildren(new Option('Tutte', ''), ...categories.map(name => new Option(name, name)));
   if (categories.includes(currentCategory)) categoryFilter.value = currentCategory;
   const term = el('search').value.trim().toLocaleLowerCase('it');
@@ -103,10 +184,10 @@ function render() {
     (timestamp(a, 'openedAt') || timestamp(a, 'createdAt')));
   const filtered = recent.filter((item) =>
     (!favorites || item.favorite) &&
-    (!categoryFilter.value || item.category === categoryFilter.value) &&
+    (!categoryFilter.value || categoryKey(item.category) === categoryKey(categoryFilter.value)) &&
     [item.title, item.category, item.subcategory, item.description, item.tags, item.notes].some((value) => (value ?? '').toLocaleLowerCase('it').includes(term)));
   list('recent', recent.slice(0, 4), userId ? 'I documenti aggiunti appariranno qui.' : 'La biblioteca è privata.');
-  list('documents', filtered, userId ? 'Nessun documento da visualizzare.' : 'Accedi per visualizzare il catalogo.', true);
+  renderCatalog(filtered,categories);
 
   const last = recent.find((item) => timestamp(item, 'openedAt'));
   if (!last) {
@@ -115,7 +196,7 @@ function render() {
     const wrap = node('div', '', 'resume');
     const thumbnail = cover(last);
     const info = node('div');
-    info.append(node('h3', last.title), node('p', 'Ultima pagina: ' + (last.page || 1)),
+    info.append(node('h3', last.title), node('p', documentKind(last) === 'HTML' ? 'Documento HTML' : 'Ultima pagina: ' + (last.page || 1)),
       button('Riprendi lettura', () => read(last), 'primary'));
     wrap.append(thumbnail, info);
     el('resume').replaceChildren(wrap);
@@ -151,10 +232,10 @@ function resetSelection() {
 registerLibrary({
   onFile(item) {
     chosen = item;
-    el('document-title').value = replacing?.title || item.name.replace(/\.pdf$/i, '').slice(0, 160);
-    el('document-category').value = replacing?.category || '';
+    el('document-title').value = replacing?.title || item.name.replace(/\.(pdf|html?)$/i, '').slice(0,160);
+    categoryInputs('document',replacing?.category || '');
     el('document-form').hidden = false;
-    show('chosen', replacing ? 'PDF pronto per sostituire il file di ' + replacing.title + '.' : 'PDF selezionato. Salvalo per aggiungerlo al catalogo.');
+    show('chosen', replacing ? 'Documento pronto per sostituire il file di ' + replacing.title + '.' : 'Documento selezionato. Salvalo per aggiungerlo al catalogo.');
     show('document-status', '');
   },
   async onConnect() {
@@ -237,7 +318,7 @@ el('category-filter').onchange = render;
 el('view-toggle').onclick = () => {
   const covers = el('view-toggle').getAttribute('aria-pressed') === 'true';
   el('view-toggle').setAttribute('aria-pressed', String(!covers));
-  show('view-toggle', covers ? 'Copertine' : 'Elenco');
+  show('view-toggle', covers ? 'Vista copertine' : 'Vista elenco');
   render();
 };
 el('favorites').onclick = () => {
@@ -257,7 +338,7 @@ el('replace-pdf').onclick = () => {
   editDialog.close();
   showDrive();
   show('save-document', 'Conferma sostituzione');
-  show('chosen', 'Scegli o carica il PDF per sostituire il file di ' + replacing.title + '.');
+  show('chosen', 'Scegli o carica il documento per sostituire il file di ' + replacing.title + '.');
 };
 for (const control of document.querySelectorAll('[data-close]')) {
   control.onclick = () => el(control.dataset.close).close();
@@ -274,34 +355,84 @@ el('document-form').onsubmit = async (event) => {
   try {
     const replacingItem = replacing;
     const documentRef = ref(replacingItem?.id || item.id);
-    const category = el('document-category').value.trim();
+    const category = readCategory('document');
+    const mimeType = item.mimeType || 'application/pdf';
+    let generated = '';
+    if (mimeType === 'application/pdf' && (!replacingItem?.cover || replacingItem.coverSource === 'pdf')) {
+      show('document-status', 'Preparazione della copertina…');
+      try { generated = await makeCoverFromPdf(item); }
+      catch { /* Il documento resta catalogabile con la copertina generica. */ }
+    }
+    const coverData = isCover(generated) ? { cover:generated, coverSource:'pdf' } :
+      replacingItem?.coverSource === 'pdf' ? { cover:'', coverSource:'' } : {};
+    if (userId !== currentUser || chosen !== item) return;
     const added = await runTransaction(db, async (transaction) => {
       const existing = await transaction.get(documentRef);
       if (replacingItem) {
         if (!existing.exists() || existing.get('trashedAt')) throw new Error('Documento non disponibile.');
         transaction.update(documentRef, {
-          title, category, driveFileId: item.id, fileName: item.name, resourceKey: item.key || '',
+          title, category, driveFileId: item.id, fileName: item.name, mimeType, resourceKey: item.key || '', ...coverData,
           page: 1, openedAt: null, bookmarks: []
         });
         return true;
       }
       if (existing.exists()) return false;
       transaction.set(documentRef, {
-        title, category, fileName: item.name, resourceKey: item.key || '',
+        title, category, fileName: item.name, mimeType, resourceKey: item.key || '', ...coverData,
         favorite: false, notes: '', page: 1, createdAt: serverTimestamp()
       });
       return true;
     });
     if (userId !== currentUser) return;
     if (chosen === item) { replacing = undefined; resetSelection(); }
-    show('document-status', replacingItem ? 'PDF sostituito. Il file originale resta su Drive.' :
-      added ? 'Documento aggiunto alla Biblioteca.' : 'Questo PDF è già nella Biblioteca.');
+    show('document-status', replacingItem ? 'Documento sostituito. Il file originale resta su Drive.' :
+      added ? 'Documento aggiunto alla Biblioteca.' : 'Questo documento è già nella Biblioteca.');
   } catch {
     if (userId === currentUser) show('document-status', 'Salvataggio non riuscito. Riprova senza ricaricare il file.');
   } finally {
     formButton.disabled = false;
   }
 };
+
+function htmlFrame(source, title) {
+  const template = document.createElement('template');
+  template.innerHTML = source;
+  const allowed = new Set(('article aside blockquote br caption code col colgroup dd div dl dt em figcaption figure footer h1 h2 h3 h4 h5 h6 header hr img kbd li main ol p pre section small span strong sub sup table tbody td tfoot th thead tr u ul').split(' '));
+  const drop = new Set(['script','style','iframe','object','embed','link','meta','base','svg','math','template','noscript']);
+  const parsed = [...template.content.querySelectorAll('*')];
+  for (const element of parsed) {
+    if (!template.content.contains(element)) continue;
+    const tag = element.localName;
+    if (drop.has(tag)) { element.remove(); continue; }
+    if (!allowed.has(tag)) { element.replaceWith(...element.childNodes); continue; }
+    for (const attr of [...element.attributes]) {
+      const layout = ['colspan','rowspan','scope','start','alt','width','height'].includes(attr.name);
+      const dataImage = tag === 'img' && attr.name === 'src' &&
+        /^data:image\/(?:jpeg|png|webp|gif);base64,[A-Za-z0-9+/=]+$/i.test(attr.value);
+      if (!layout && !dataImage) element.removeAttribute(attr.name);
+    }
+    if (tag === 'img' && !element.hasAttribute('src')) element.remove();
+  }
+  const frame = node('iframe');
+  frame.title = 'Anteprima HTML di ' + title;
+  frame.setAttribute('sandbox','');
+  frame.referrerPolicy = 'no-referrer';
+  const csp = "default-src 'none'; img-src data:; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'";
+  frame.srcdoc = '<!doctype html><html lang="it"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="' +
+    csp + '"><style>body{font:16px/1.55 system-ui;margin:1.25rem;color:#261c21;background:white;overflow-wrap:anywhere}table{border-collapse:collapse;max-width:100%}td,th{border:1px solid #d5c9d0;padding:.3rem}.no{display:none}img{max-width:100%;height:auto}pre{white-space:pre-wrap}</style><body>' +
+    template.innerHTML + '</body></html>';
+  return frame;
+}
+
+function clearHtml() {
+  el('html-preview').replaceChildren();
+  el('html-preview').hidden = true;
+  el('html-status').hidden = true;
+  show('html-status','');
+  reader.querySelector('.reader-tools').hidden = false;
+  reader.querySelector('.reader-layout > section').hidden = false;
+  reader.querySelector('.reader-layout').classList.remove('only-notes');
+}
 
 async function read(item) {
   if (!userId || reader.open || loadingReader) return;
@@ -317,8 +448,29 @@ async function read(item) {
   try {
     await clearPdf();
     if (!userId || active !== item) return;
+    clearHtml();
+    const file = { id:item.driveFileId || item.id, key:item.resourceKey };
+    const html = documentKind(item) === 'HTML';
     reader.showModal();
-    await openCatalogPdf({ id: item.driveFileId || item.id, key: item.resourceKey }, item.page || 1);
+    if (!html) {
+      await openCatalogPdf(file,item.page || 1);
+      return;
+    }
+    reader.querySelector('.reader-tools').hidden = true;
+    reader.querySelector('.reader-layout > section').hidden = true;
+    reader.querySelector('.reader-layout').classList.add('only-notes');
+    el('html-status').hidden = false;
+    show('html-status','Apertura del documento…');
+    try {
+      const content = await downloadCatalogHtml(file);
+      if (!reader.open || active !== item) return;
+      el('html-preview').replaceChildren(htmlFrame(content,item.title));
+      el('html-preview').hidden = false;
+      show('html-status','Anteprima HTML in sola lettura.');
+      await updateDoc(ref(item.id), { openedAt:serverTimestamp() });
+    } catch (error) {
+      if (reader.open && active === item) show('html-status',error.message || 'Impossibile aprire il documento.');
+    }
   } finally {
     loadingReader = false;
   }
@@ -326,6 +478,7 @@ async function read(item) {
 
 reader.addEventListener('close', () => {
   active = undefined;
+  clearHtml();
   el('notes').value = '';
 });
 
@@ -358,12 +511,14 @@ async function toggleFavorite(item) {
 function edit(item) {
   editing = item;
   el('edit-title').value = item.title;
-  el('edit-category').value = item.category || '';
+  categoryInputs('edit',item.category || '');
   el('edit-subcategory').value = item.subcategory || '';
   el('edit-description').value = item.description || '';
   el('edit-tags').value = item.tags || '';
   el('edit-cover').value = '';
   el('remove-cover').checked = false;
+  el('generate-cover').checked = false;
+  el('generate-cover-label').hidden = documentKind(item) !== 'PDF';
   show('edit-status', '');
   editDialog.showModal();
 }
@@ -376,13 +531,25 @@ el('edit-form').onsubmit = async (event) => {
   const currentUser = userId;
   try {
     const values = {
-      title, category: el('edit-category').value.trim(), subcategory: el('edit-subcategory').value.trim(),
+      title, category: readCategory('edit'), subcategory: el('edit-subcategory').value.trim(),
       description: el('edit-description').value.trim(), tags: el('edit-tags').value.trim()
     };
     const file = el('edit-cover').files[0];
     const target = ref(current.id);
-    if (file) values.cover = await smallImage(file);
-    else if (el('remove-cover').checked) values.cover = '';
+    if (file) {
+      values.cover = await smallImage(file);
+      values.coverSource = 'image';
+    }
+    else if (el('generate-cover').checked && documentKind(current) === 'PDF') {
+      show('edit-status','Preparazione della copertina…');
+      const generated = await makeCoverFromPdf({ id:current.driveFileId || current.id, key:current.resourceKey });
+      if (!isCover(generated)) throw new Error('Anteprima non disponibile per questo PDF.');
+      values.cover = generated;
+      values.coverSource = 'pdf';
+    } else if (el('remove-cover').checked) {
+      values.cover = '';
+      values.coverSource = '';
+    }
     if (editing !== current || userId !== currentUser) return;
     await updateDoc(target, values);
     if (editing === current && userId === currentUser) editDialog.close();

@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=sections-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
+<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=library-covers-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
 </head>
 <body data-view="scrivania">
 <aside class="sidebar">
@@ -36,7 +36,7 @@
     <section class="panel" data-home-panel="recent"><div class="head"><h2>Documenti recenti</h2><a href="?vista=biblioteca" data-route="biblioteca">Vedi tutti</a></div><div id="recent" class="body">La biblioteca è privata.</div></section>
     <section id="academy" class="panel academy" data-home-panel="academy"><div class="head"><h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Academy</h2></div><div class="body"><p id="academy-summary">Accedi per ritrovare i tuoi corsi.</p><a href="?vista=academy" data-route="academy">Vedi i corsi</a></div></section>
   </div>
-  <section id="catalog" class="panel catalog" data-page="biblioteca" hidden><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div class="body row"><label class="inline">Categoria <select id="category-filter" disabled><option value="">Tutte</option></select></label><button id="view-toggle" aria-pressed="false" disabled>Copertine</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
+  <section id="catalog" class="panel catalog" data-page="biblioteca" hidden><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div class="body row"><label class="inline">Categoria <select id="category-filter" disabled><option value="">Tutte</option></select></label><button id="view-toggle" aria-pressed="true" disabled>Vista elenco</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
   <section id="cards" class="panel catalog" data-page="schede-rapide" hidden><div class="head"><h2>Schede rapide</h2><button id="new-card" class="primary" disabled>Nuova scheda</button></div><div id="cards-list" class="body">Accedi per consultare le schede.</div></section>
   <section id="collections" class="panel catalog" data-page="raccolte" hidden><div class="head"><h2>Raccolte</h2><button id="new-collection" class="primary" disabled>Nuova raccolta</button></div><div id="collections-list" class="body">Accedi per consultare le raccolte.</div></section>
   <section id="courses" class="panel catalog" data-page="academy" hidden><div class="head"><h2>Academy</h2><button id="new-course" class="primary" disabled>Nuovo corso</button></div><div id="courses-list" class="body">Accedi per consultare i corsi.</div></section>
@@ -88,13 +88,13 @@
         <button id="connect" disabled>Collega Drive</button>
         <button id="select-library" disabled>Scegli Quality Library</button>
         <button id="select-documents" disabled>Scegli Documenti</button>
-        <button id="pick" disabled>Scegli un PDF già su Drive</button>
+        <button id="pick" disabled>Scegli un documento già su Drive</button>
       </div>
       <p id="drive-status" role="status"></p>
       <p id="folder-status" role="status"></p>
       <p id="picker-status" role="status"></p>
-      <label>File da caricare in Quality Library → Documenti (max 5 MiB)
-        <input id="upload-file" type="file" accept=".pdf,application/pdf">
+      <label>PDF o HTML da caricare in Quality Library → Documenti (max 5 MiB)
+        <input id="upload-file" type="file" accept=".pdf,.htm,.html,application/pdf,text/html">
       </label>
       <button id="upload" disabled>Carica su Drive</button>
       <p id="upload-status" role="status"></p>
@@ -102,13 +102,16 @@
     <p id="chosen" role="status"></p>
     <form id="document-form" hidden>
       <label>Titolo <input id="document-title" maxlength="160" required></label>
-      <label>Categoria <input id="document-category" maxlength="80"></label>
+      <label>Categoria <select id="document-category"></select></label>
+      <label id="document-category-new-label" hidden>Nome della nuova categoria <input id="document-category-new" maxlength="80"></label>
       <button id="save-document" class="primary">Salva in Biblioteca</button>
     </form>
     <p id="document-status" role="status"></p></div>
   </dialog>
-  <dialog id="reader-dialog" aria-label="Lettore PDF e appunti">
-    <div class="head"><h2 id="reader-title">Lettore PDF</h2><button data-close="reader-dialog">Chiudi</button></div>
+  <dialog id="reader-dialog" aria-label="Lettore e appunti">
+    <div class="head"><h2 id="reader-title">Lettore</h2><button data-close="reader-dialog">Chiudi</button></div>
+    <p id="html-status" class="body" role="status" hidden></p>
+    <div id="html-preview" class="body" hidden></div>
     <div class="body row reader-tools">
     <button id="zoom-out" disabled aria-label="Riduci zoom">−</button><span id="zoom-level">100%</span><button id="zoom-in" disabled aria-label="Aumenta zoom">＋</button>
     <button id="reader-fullscreen">Schermo intero</button>
@@ -131,7 +134,7 @@
   </dialog>
   <dialog id="edit-dialog" aria-label="Modifica documento">
     <div class="head"><h2>Modifica documento</h2><button data-close="edit-dialog">Annulla</button></div>
-    <form id="edit-form" class="body"><label>Titolo <input id="edit-title" maxlength="160" required></label><label>Categoria <input id="edit-category" maxlength="80"></label><label>Sottocategoria <input id="edit-subcategory" maxlength="80"></label><label>Descrizione <textarea id="edit-description" rows="3" maxlength="4000"></textarea></label><label>Tag <input id="edit-tags" maxlength="300" placeholder="Audit, ISO, processi"></label><label>Copertina (immagine JPEG, PNG o WebP)<input id="edit-cover" type="file" accept="image/jpeg,image/png,image/webp"></label><label class="inline"><input id="remove-cover" type="checkbox"> Rimuovi copertina</label><div class="row"><button class="primary">Salva modifiche</button><button type="button" id="replace-pdf">Sostituisci PDF</button></div><p id="edit-status" role="status"></p></form>
+    <form id="edit-form" class="body"><label>Titolo <input id="edit-title" maxlength="160" required></label><label>Categoria <select id="edit-category"></select></label><label id="edit-category-new-label" hidden>Nome della nuova categoria <input id="edit-category-new" maxlength="80"></label><label>Sottocategoria <input id="edit-subcategory" maxlength="80"></label><label>Descrizione <textarea id="edit-description" rows="3" maxlength="4000"></textarea></label><label>Tag <input id="edit-tags" maxlength="300" placeholder="Audit, ISO, processi"></label><label>Copertina (immagine JPEG, PNG o WebP)<input id="edit-cover" type="file" accept="image/jpeg,image/png,image/webp"></label><label class="inline"><input id="remove-cover" type="checkbox"> Rimuovi copertina</label><label id="generate-cover-label" class="inline"><input id="generate-cover" type="checkbox"> Usa la prima pagina del PDF come copertina</label><div class="row"><button class="primary">Salva modifiche</button><button type="button" id="replace-pdf">Sostituisci PDF</button></div><p id="edit-status" role="status"></p></form>
   </dialog>
   <div hidden>    <section>
       <h2>Firestore</h2>
@@ -141,5 +144,5 @@
       </div>
       <p id="firestore-status" role="status"></p>
     </section></div>
-</main><script type="module" src="./appearance.mjs?v=preferences-3"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=sections-1"></script>
+</main><script type="module" src="./appearance.mjs?v=preferences-3"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=library-covers-1"></script>
 </body></html>

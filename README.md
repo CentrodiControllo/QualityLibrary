@@ -88,3 +88,7 @@ Academy raggruppa i comandi secondari in **Gestisci modulo** e **Gestisci lezion
 **Academy** apre una vista dedicata con indice dei moduli, lezione selezionata e appunti salvabili per lezione. **Inizia il corso** e **Riprendi** aprono direttamente il modulo e la lezione di destinazione. Su schermi stretti le colonne sono disposte in verticale.
 
 Il menu apre una vista per volta. Scrivania, Biblioteca, Schede rapide, Raccolte, Academy e Backup e cestino hanno indirizzi separati. I vecchi collegamenti con `#catalog`, `#cards`, `#collections` e `#courses` restano utilizzabili.
+
+### Copertine e categorie
+
+La Biblioteca si apre a copertine e raggruppa i documenti per categoria. Le categorie di partenza sono Auditor, Problem Solving e Corsi. In aggiunta e modifica si può scegliere un nome esistente o crearne uno. Per i PDF appena catalogati la copertina viene ricavata dalla prima pagina quando disponibile. Si può usare il comando **Modifica** per generarla su un precedente PDF o per usare un'immagine propria. I documenti HTML singoli hanno un'anteprima isolata in sola lettura, con contenuto statico e immagini incorporate. I corsi che dipendono da script o file esterni possono usare il collegamento esterno in Academy.

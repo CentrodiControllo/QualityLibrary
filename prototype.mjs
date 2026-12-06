@@ -218,7 +218,7 @@ const driveFiles = 'https://www.googleapis.com/drive/v3/files/';
 function chooseDriveItem({ folder = false, parent } = {}) {
   const api = google.picker;
   const view = new api.DocsView(folder ? api.ViewId.FOLDERS : api.ViewId.DOCS)
-    .setMimeTypes(folder ? folderMime : 'application/pdf')
+    .setMimeTypes(folder ? folderMime : libraryHooks ? 'application/pdf,text/html' : 'application/pdf')
     .setMode(api.DocsViewMode.LIST);
   if (folder) view.setIncludeFolders(true).setSelectFolderEnabled(true);
   if (parent) view.setParent(parent.id);
@@ -285,21 +285,22 @@ el('select-documents').onclick = () => run('folder-status', async () => {
 el('pick').onclick = () => run('picker-status', async () => {
   const item = await chooseDriveItem({ parent: documentsFolder });
   if (!item) return 'Selezione annullata.';
-  const info = await validatePdf(item);
+  const info = await validateDocument(item, Boolean(libraryHooks));
   if (libraryHooks) {
-    libraryHooks.onFile({ ...item, name: info.name });
-    return 'PDF pronto per essere aggiunto alla Biblioteca.';
+    libraryHooks.onFile({ ...item, name: info.name, mimeType: info.mimeType });
+    return 'Documento pronto per essere aggiunto alla Biblioteca.';
   }
   await downloadPdf(item);
   show('pdf-status', 'PDF da Drive aperto.');
   return 'PDF privato selezionato e scaricato con OAuth.';
 });
 
-async function validatePdf(item) {
+async function validateDocument(item, htmlAllowed = false) {
   if (!documentsFolder) throw new Error('Seleziona prima la cartella Documenti.');
   const info = await metadata(item);
-  if (info.trashed || info.mimeType !== 'application/pdf' || !info.parents?.includes(documentsFolder.id)) {
-    throw new Error('Scegli un PDF presente direttamente in Quality Library → Documenti.');
+  const supported = info.mimeType === 'application/pdf' || htmlAllowed && info.mimeType === 'text/html';
+  if (info.trashed || !supported || !info.parents?.includes(documentsFolder.id)) {
+    throw new Error((htmlAllowed ? 'Scegli un PDF o HTML' : 'Scegli un PDF') + ' presente direttamente in Quality Library → Documenti.');
   }
   return info;
 }
@@ -313,7 +314,7 @@ async function downloadPdf(item, page = 1) {
 
 export async function openCatalogPdf(item, page) {
   await run('pdf-status', async () => {
-    await validatePdf(item);
+    await validateDocument(item);
     await downloadPdf(item, page);
     return 'PDF da Drive aperto.';
   });
@@ -333,6 +334,38 @@ export async function restoreFolders(settings) {
   documentsFolder = settings.documents;
   show('folder-status', 'Cartella attiva: Quality Library → Documenti.');
   updateControls();
+}
+
+export async function makeCoverFromPdf(item) {
+  await validateDocument(item);
+  const response = await driveRequest(driveFiles + encodeURIComponent(item.id) + '?alt=media', {
+    headers: resourceHeaders(item)
+  });
+  const library = await import(pdfBase + '/pdf.min.mjs');
+  library.GlobalWorkerOptions.workerSrc = pdfBase + '/pdf.worker.min.mjs';
+  const task = library.getDocument({data: await response.arrayBuffer(),isEvalSupported:false});
+  try {
+    const document = await task.promise;
+    const page = await document.getPage(1);
+    const original = page.getViewport({scale:1});
+    const viewport = page.getViewport({scale:Math.min(288/original.width,370/original.height)});
+    const canvas = window.document.createElement('canvas');
+    canvas.width = Math.ceil(viewport.width);
+    canvas.height = Math.ceil(viewport.height);
+    await page.render({canvasContext:canvas.getContext('2d'),viewport}).promise;
+    return canvas.toDataURL('image/webp',.78);
+  } finally { await task.destroy(); }
+}
+
+export async function downloadCatalogHtml(item) {
+  const info = await validateDocument(item,true);
+  if (info.mimeType !== 'text/html') throw new Error('Il documento non è un file HTML.');
+  const result = await driveRequest(driveFiles + encodeURIComponent(item.id) + '?alt=media',{
+    headers:resourceHeaders(item)
+  });
+  const blob = await result.blob();
+  if (blob.size > 5 * 1024 * 1024) throw new Error('Per l’anteprima scegli un HTML fino a 5 MiB.');
+  return blob.text();
 }
 
 export function registerLibrary(hooks) { libraryHooks = hooks; }
@@ -370,12 +403,13 @@ el('upload').onclick = () => run('upload-status', async () => {
   const file = el('upload-file').files[0];
   if (!documentsFolder) throw new Error('Seleziona prima la cartella Documenti.');
   const destination = documentsFolder;
-  if (libraryHooks && file?.type !== 'application/pdf') throw new Error('Scegli un file PDF.');
   if (!file || !file.size || file.size > 5 * 1024 * 1024) {
     throw new Error('Scegli un file non vuoto di massimo 5 MiB.');
   }
   const boundary = 'quality_library_' + crypto.randomUUID();
-  const mime = file.type || 'application/octet-stream';
+  const mime = libraryHooks && /\.pdf$/i.test(file.name) ? 'application/pdf' :
+    libraryHooks && /\.html?$/i.test(file.name) ? 'text/html' : file.type || 'application/octet-stream';
+  if (libraryHooks && !['application/pdf','text/html'].includes(mime)) throw new Error('Scegli un PDF o un file HTML.');
   const body = new Blob([
     '--' + boundary + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n',
     JSON.stringify({ name: file.name, mimeType: mime, parents: [destination.id] }),
@@ -392,7 +426,7 @@ el('upload').onclick = () => run('upload-status', async () => {
     }
   );
   const created = await response.json();
-  libraryHooks?.onFile({ id: created.id, name: created.name });
+  libraryHooks?.onFile({ id: created.id, name: created.name, mimeType: mime });
   el('upload-file').value = '';
   return 'File creato in Quality Library → Documenti: ' + created.name;
 });

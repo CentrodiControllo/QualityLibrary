@@ -752,8 +752,8 @@ function cleanRecord(group, raw) {
   }
   if (group === 'documents') return {
     ...cleaned, category: string(raw.category, 80), subcategory: string(raw.subcategory, 80),
-    description: string(raw.description, 4000), tags: string(raw.tags, 300), cover: storedImage(raw.cover),
-    driveFileId: ids([raw.driveFileId])[0] || '', fileName: string(raw.fileName, 500), resourceKey: string(raw.resourceKey, 200),
+    description: string(raw.description, 4000), tags: string(raw.tags, 300), cover: storedImage(raw.cover), coverSource: ['pdf','image'].includes(raw.coverSource) ? raw.coverSource : '',
+    driveFileId: ids([raw.driveFileId])[0] || '', mimeType: raw.mimeType === 'text/html' ? 'text/html' : '', fileName: string(raw.fileName, 500), resourceKey: string(raw.resourceKey, 200),
     notes: string(raw.notes, 12000), page: Number.isSafeInteger(raw.page) && raw.page > 0 ? raw.page : 1,
     bookmarks: Array.isArray(raw.bookmarks) ? raw.bookmarks.filter(page => Number.isSafeInteger(page) && page > 0).slice(0, 100) : [],
     favorite: raw.favorite === true
