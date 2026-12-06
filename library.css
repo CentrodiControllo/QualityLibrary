@@ -95,7 +95,7 @@ button.primary {background:var(--pale);color:var(--control-ink);border-color:var
 .sidebar nav a {display:flex;align-items:center;gap:.55rem}
 .sidebar nav {display:grid;gap:.35rem}
 .sidebar nav a {padding:.55rem .7rem;border-radius:.4rem}
-.sidebar nav a[aria-current="location"],.sidebar nav a:hover {background:var(--pale)}
+.sidebar nav a[aria-current="page"],.sidebar nav a:hover {background:var(--pale)}
 .test {padding-inline:.7rem;font-size:.86rem}
 main {max-width:110rem;margin-left:15rem;padding:1.3rem clamp(1rem,2.1vw,2.25rem) 2rem}
 .toolbar,.row,.head {display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
@@ -234,7 +234,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     box-shadow: var(--glass-shadow);
     backdrop-filter: blur(7px) saturate(140%);
   }
-  .sidebar nav a[aria-current="location"],.sidebar nav a:hover {
+  .sidebar nav a[aria-current="page"],.sidebar nav a:hover {
     background: light-dark(
       linear-gradient(115deg,#ffffff80,#ffffff30 38%,#ffffff55 100%),
       linear-gradient(115deg,#ffffff24,#ffffff10 38%,#ffffff20 100%)
@@ -352,8 +352,6 @@ details[open] > :is(.academy-course-summary,.academy-module-summary,.academy-les
 .academy-reference {font-size:.875rem;color:var(--muted);margin:0 0 .5rem}
 .academy-content > p:first-child {margin-top:.2rem}
 
-body[data-view="library"] #courses,body[data-view="academy"] :is(.dashboard,#catalog,#cards,#collections,#data-tools,#manage,#add) {display:none}
-body[data-view="academy"] #courses {margin-top:0}
 .academy-study {display:grid;grid-template-columns:minmax(12rem,.85fr) minmax(0,1.65fr) minmax(12rem,.9fr);gap:.8rem;align-items:start;margin:.8rem 0 1rem}
 .academy-study > * {min-width:0;overflow-wrap:anywhere}
 .academy-study .academy-outline {margin:0}
@@ -378,3 +376,7 @@ body[data-view="academy"] #courses {margin-top:0}
   .academy-study {grid-template-columns:1fr}
   .academy-module-summary .academy-title {min-width:min(10rem,100%)}
 }
+
+[data-page]:not([data-page="scrivania"]) {margin-top:0}
+body:not([data-view="scrivania"]):not([data-view="biblioteca"]) :is(#manage,#add) {display:none}
+body[data-view="backup"] #search {display:none}

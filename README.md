@@ -86,3 +86,5 @@ Academy raggruppa i comandi secondari in **Gestisci modulo** e **Gestisci lezion
 ### Indice di Academy
 
 **Academy** apre una vista dedicata con indice dei moduli, lezione selezionata e appunti salvabili per lezione. **Inizia il corso** e **Riprendi** aprono direttamente il modulo e la lezione di destinazione. Su schermi stretti le colonne sono disposte in verticale.
+
+Il menu apre una vista per volta. Scrivania, Biblioteca, Schede rapide, Raccolte, Academy e Backup e cestino hanno indirizzi separati. I vecchi collegamenti con `#catalog`, `#cards`, `#collections` e `#courses` restano utilizzabili.

@@ -240,9 +240,6 @@ el('view-toggle').onclick = () => {
   show('view-toggle', covers ? 'Copertine' : 'Elenco');
   render();
 };
-el('search').onkeydown = (event) => {
-  if (event.key === 'Enter') el('catalog').scrollIntoView();
-};
 el('favorites').onclick = () => {
   const pressed = el('favorites').getAttribute('aria-pressed') === 'true';
   el('favorites').setAttribute('aria-pressed', String(!pressed));
