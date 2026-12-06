@@ -26,6 +26,8 @@ const show = (id, message) => { el(id).textContent = message; };
 
 let busy = false;
 let driveAccess;
+let libraryFolder;
+let documentsFolder;
 let picker;
 let pickerReady = false;
 let tokenClient;
@@ -40,8 +42,12 @@ function updateControls() {
   el('login').disabled = busy || loggedIn;
   for (const id of ['logout', 'write', 'read']) el(id).disabled = busy || !loggedIn;
   el('connect').disabled = busy || !loggedIn || !tokenClient;
-  el('pick').disabled = busy || !loggedIn || !connected || !pickerReady;
-  el('upload').disabled = busy || !loggedIn || !connected || !el('upload-file').files.length;
+  const canPick = !busy && loggedIn && connected && pickerReady;
+  el('select-library').disabled = !canPick;
+  el('select-documents').disabled = !canPick || !libraryFolder;
+  el('pick').disabled = !canPick || !documentsFolder;
+  el('upload').disabled = busy || !loggedIn || !connected ||
+    !documentsFolder || !el('upload-file').files.length;
   el('local-open').disabled = busy || !el('local-file').files.length;
   el('previous').disabled = busy || !pdf || pageNumber <= 1;
   el('next').disabled = busy || !pdf || pageNumber >= pdf.numPages;
@@ -138,6 +144,7 @@ el('guest').onsubmit = (event) => {
 el('logout').onclick = () => run('auth-status', async () => {
   await signOut(auth);
   driveAccess = undefined;
+  clearFolders();
   picker?.setVisible(false);
   picker = undefined;
   el('guest').reset();
@@ -167,6 +174,7 @@ el('connect').onclick = () => {
   if (busy || !auth.currentUser || !tokenClient) return;
   busy = true;
   driveAccess = undefined;
+  clearFolders();
   show('drive-status', 'Attendo il consenso Google…');
   updateControls();
   try {
@@ -187,6 +195,7 @@ async function driveRequest(url, options = {}) {
   const response = await fetch(url, { ...options, headers, cache: 'no-store' });
   if (response.status === 401) {
     driveAccess = undefined;
+    clearFolders();
     show('drive-status', 'Autorizzazione scaduta o revocata. Ricollega Drive.');
     throw new Error('Ricollega Drive e riprova.');
   }
@@ -194,50 +203,101 @@ async function driveRequest(url, options = {}) {
   return response;
 }
 
-el('pick').onclick = () => run('picker-status', () => new Promise((resolve, reject) => {
-  if (!driveAccess || Date.now() >= driveAccess.expiresAt) {
-    reject(new Error('Ricollega Drive e riprova.'));
-    return;
-  }
+function clearFolders() {
+  libraryFolder = undefined;
+  documentsFolder = undefined;
+  show('folder-status', '');
+}
+
+const folderMime = 'application/vnd.google-apps.folder';
+const driveFiles = 'https://www.googleapis.com/drive/v3/files/';
+
+function chooseDriveItem({ folder = false, parent } = {}) {
   const api = google.picker;
-  const view = new api.DocsView(api.ViewId.DOCS)
-    .setMimeTypes('application/pdf')
+  const view = new api.DocsView(folder ? api.ViewId.FOLDERS : api.ViewId.DOCS)
+    .setMimeTypes(folder ? folderMime : 'application/pdf')
     .setMode(api.DocsViewMode.LIST);
-  picker = new api.PickerBuilder()
-    .addView(view)
-    .setAppId(firebaseConfig.messagingSenderId)
-    .setDeveloperKey(pickerKey)
-    .setOAuthToken(driveAccess.token)
-    .setOrigin(location.origin)
-    .setCallback(async (result) => {
-      if (result.action === api.Action.CANCEL) {
+  if (folder) view.setIncludeFolders(true).setSelectFolderEnabled(true);
+  if (parent) view.setParent(parent.id);
+
+  return new Promise((resolve) => {
+    picker = new api.PickerBuilder()
+      .addView(view)
+      .setAppId(firebaseConfig.messagingSenderId)
+      .setDeveloperKey(pickerKey)
+      .setOAuthToken(driveAccess.token)
+      .setOrigin(location.origin)
+      .setCallback((result) => {
+        if (result.action === api.Action.CANCEL) {
+          picker = undefined;
+          resolve(null);
+        }
+        if (result.action !== api.Action.PICKED) return;
         picker = undefined;
-        resolve('Selezione annullata.');
-      }
-      if (result.action !== api.Action.PICKED) return;
-      picker = undefined;
-      try {
-        const item = result[api.Response.DOCUMENTS][0];
-        const id = item[api.Document.ID];
-        const key = item.resourceKey;
-        const headers = key ? { 'X-Goog-Drive-Resource-Keys': id + '/' + key } : {};
-        const response = await driveRequest(
-          'https://www.googleapis.com/drive/v3/files/' + encodeURIComponent(id) + '?alt=media',
-          { headers }
-        );
-        await openPdf(await response.arrayBuffer());
-        show('pdf-status', 'PDF da Drive aperto.');
-        resolve('PDF privato selezionato e scaricato con OAuth.');
-      } catch (error) {
-        reject(error);
-      }
-    }).build();
-  picker.setVisible(true);
-}));
+        const item = result[api.Response.DOCUMENTS]?.[0];
+        resolve(item ? { id: item[api.Document.ID], key: item.resourceKey } : null);
+      }).build();
+    picker.setVisible(true);
+  });
+}
+
+function resourceHeaders(item) {
+  return item.key ? { 'X-Goog-Drive-Resource-Keys': item.id + '/' + item.key } : {};
+}
+
+async function metadata(item) {
+  const response = await driveRequest(
+    driveFiles + encodeURIComponent(item.id) + '?fields=name,mimeType,parents,trashed',
+    { headers: resourceHeaders(item) }
+  );
+  return response.json();
+}
+
+el('select-library').onclick = () => run('folder-status', async () => {
+  clearFolders();
+  const item = await chooseDriveItem({ folder: true });
+  if (!item) return 'Scelta annullata. Seleziona Quality Library per continuare.';
+  const info = await metadata(item);
+  if (info.trashed || info.mimeType !== folderMime || info.name !== 'Quality Library') {
+    throw new Error('Scegli una cartella chiamata Quality Library.');
+  }
+  libraryFolder = item;
+  return 'Quality Library impostata. Ora scegli la sottocartella Documenti.';
+});
+
+el('select-documents').onclick = () => run('folder-status', async () => {
+  documentsFolder = undefined;
+  const item = await chooseDriveItem({ folder: true, parent: libraryFolder });
+  if (!item) return 'Scelta annullata. Seleziona Documenti per continuare.';
+  const info = await metadata(item);
+  if (info.trashed || info.mimeType !== folderMime || info.name !== 'Documenti' ||
+      !info.parents?.includes(libraryFolder.id)) {
+    throw new Error('Scegli Documenti direttamente dentro Quality Library.');
+  }
+  documentsFolder = item;
+  return 'Cartella attiva: Quality Library → Documenti.';
+});
+
+el('pick').onclick = () => run('picker-status', async () => {
+  const item = await chooseDriveItem({ parent: documentsFolder });
+  if (!item) return 'Selezione annullata.';
+  const info = await metadata(item);
+  if (info.trashed || info.mimeType !== 'application/pdf' || !info.parents?.includes(documentsFolder.id)) {
+    throw new Error('Scegli un PDF presente direttamente in Quality Library → Documenti.');
+  }
+  const response = await driveRequest(driveFiles + encodeURIComponent(item.id) + '?alt=media', {
+    headers: resourceHeaders(item)
+  });
+  await openPdf(await response.arrayBuffer());
+  show('pdf-status', 'PDF da Drive aperto.');
+  return 'PDF privato selezionato e scaricato con OAuth.';
+});
 
 el('upload-file').onchange = updateControls;
 el('upload').onclick = () => run('upload-status', async () => {
   const file = el('upload-file').files[0];
+  if (!documentsFolder) throw new Error('Seleziona prima la cartella Documenti.');
+  const destination = documentsFolder;
   if (!file || !file.size || file.size > 5 * 1024 * 1024) {
     throw new Error('Scegli un file non vuoto di massimo 5 MiB.');
   }
@@ -245,7 +305,7 @@ el('upload').onclick = () => run('upload-status', async () => {
   const mime = file.type || 'application/octet-stream';
   const body = new Blob([
     '--' + boundary + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n',
-    JSON.stringify({ name: file.name, mimeType: mime }),
+    JSON.stringify({ name: file.name, mimeType: mime, parents: [destination.id] }),
     '\r\n--' + boundary + '\r\nContent-Type: ' + mime + '\r\n\r\n',
     file,
     '\r\n--' + boundary + '--\r\n'
@@ -254,13 +314,13 @@ el('upload').onclick = () => run('upload-status', async () => {
     'https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,name',
     {
       method: 'POST',
-      headers: { 'Content-Type': 'multipart/related; boundary=' + boundary },
+      headers: { ...resourceHeaders(destination), 'Content-Type': 'multipart/related; boundary=' + boundary },
       body
     }
   );
   const created = await response.json();
   el('upload-file').value = '';
-  return 'File creato in Il mio Drive: ' + created.name;
+  return 'File creato in Quality Library → Documenti: ' + created.name;
 });
 
 async function clearPdf() {

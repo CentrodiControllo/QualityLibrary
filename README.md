@@ -7,8 +7,8 @@ Prototipo tecnico statico. Apri la [pagina di collaudo su GitHub Pages](https://
 1. Apri un PDF di prova dal dispositivo e scorri le pagine. Il rendering avviene nel browser tramite PDF.js.
 2. Accedi con l'utente Firebase Email/Password già configurato.
 3. Scrivi il dato di prova e rileggilo dal server. Si usa il documento `prototypeChecks/{uid}`, contenente un valore fisso e un timestamp. Una nuova esecuzione aggiorna lo stesso documento.
-4. Collega l'account Google che contiene il PDF. Seleziona un PDF privato di prova con Picker e controlla la navigazione nel lettore.
-5. Carica un file di prova non vuoto di massimo 5 MiB. Verifica nome, contenuto e impostazioni di condivisione in Il mio Drive. Il prototipo crea il file nella radice di Il mio Drive, senza assegnare permessi di condivisione. Elimina manualmente il file di prova quando hai finito.
+4. Collega l'account Google dedicato. Premi **Scegli Quality Library**, poi **Scegli Documenti** e seleziona la sottocartella diretta. Seleziona un PDF di prova presente direttamente in Documenti e controlla la navigazione nel lettore.
+5. Carica un file di prova non vuoto di massimo 5 MiB. Verifica nome, contenuto e impostazioni di condivisione in Il mio Drive. Il prototipo crea il file in Quality Library → Documenti, senza assegnare permessi di condivisione. Elimina manualmente il file di prova quando hai finito.
 6. Esci e verifica che la pagina pulisca gli esiti e disabiliti i comandi Firestore e Drive. L'uscita scarta il token locale e non revoca il consenso Google.
 
 ## Configurazione e privacy
@@ -18,6 +18,8 @@ Prototipo tecnico statico. Apri la [pagina di collaudo su GitHub Pages](https://
 - Firebase e Google Drive hanno sessioni distinte. Drive usa esclusivamente lo scope `drive.file`. Il download privato usa il token OAuth nell'intestazione HTTP e passa i byte a PDF.js. Il prototipo conserva la sessione Firebase e il token Drive in memoria. I file e i loro riferimenti non vengono scritti in Firestore.
 - Pubblicare questa pagina rende visibili il codice e gli identificativi web pubblici. Password, token, UID dell'utente autorizzato e client secret sono assenti dal repository.
 
+Il prototipo conserva le due scelte di cartella in memoria e le azzera al nuovo collegamento. L'API di Google applica `drive.file` ai file selezionati o creati. Il prototipo verifica il percorso prima di aprire un PDF e invia l'ID della cartella Documenti come destinazione dell'upload.
+
 ## Verifiche effettuate
 
 - Controllata la sintassi del modulo con Node.js.
@@ -25,6 +27,7 @@ Prototipo tecnico statico. Apri la [pagina di collaudo su GitHub Pages](https://
 - Il 6 dicembre 2026 la pagina è stata aperta su GitHub Pages. Verificati nel browser il rendering di un PDF locale di due pagine e il passaggio dalla prima alla seconda.
 - Con sessione Firebase reale, verificati accesso, conferma di scrittura del dato di prova e rilettura dal server Firestore.
 - Con l'account Google autorizzato nel browser, verificati consenso OAuth con `drive.file`, upload di un PDF sintetico nella radice di Il mio Drive, selezione dello stesso PDF tramite Picker, download autenticato e apertura in PDF.js.
+- Il collaudo della variante con le due cartelle richiede una nuova sessione Drive. I risultati precedenti si riferiscono alla versione con upload nella radice.
 - Il collaudo ha usato l'account Firebase autorizzato. Il rifiuto delle richieste di altri utenti e le impostazioni di condivisione del file caricato non sono stati verificati separatamente nella console.
 
 [Riferimento Firebase Authentication](https://firebase.google.com/docs/auth/web/password-auth) · [Guida Google Picker](https://developers.google.com/workspace/drive/picker/guides/web-picker) · [Upload Drive](https://developers.google.com/workspace/drive/api/guides/manage-uploads) · [Esempi PDF.js](https://mozilla.github.io/pdf.js/examples/)
