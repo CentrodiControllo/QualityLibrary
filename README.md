@@ -48,7 +48,7 @@ Accedi e configura le due cartelle Drive per la sessione. Aggiungi un PDF esiste
 
 ### Attività separate
 
-La migrazione dei corsi della vecchia Academy, il lettore nativo di Word, Excel e video, il backup pianificato e il collaudo sui dispositivi reali restano da completare. I materiali non PDF possono essere collegati in Academy come URL. Il ripristino protegge i dati già presenti e non sovrascrive una versione più recente.
+Il lettore nativo di Word, Excel e video, il backup pianificato e il collaudo sui dispositivi reali restano da completare. I materiali non PDF possono essere collegati in Academy come URL. Il ripristino protegge i dati già presenti e non sovrascrive una versione più recente.
 
 ## Collaudo autenticato della versione estesa
 
@@ -58,3 +58,7 @@ La migrazione dei corsi della vecchia Academy, il lettore nativo di Word, Excel 
 - Spostata la raccolta nel cestino e poi ripristinata. Esportato il backup JSON e reimportato lo stesso file con i record già presenti. L'app ha confermato zero nuovi inserimenti.
 - Verificati la conferma di entrambe le cartelle in Google Picker, la ripresa del PDF sintetico dalla pagina 2, lo zoom al 125%, la ricerca nel testo e la navigazione a una pagina tramite segnalibro.
 - Restano da verificare separatamente il ripristino di elementi mancanti, lo schermo intero, la riconnessione alle cartelle salvate e l'installabilità su dispositivi reali.
+
+## Importazione dalla vecchia Academy
+
+La Biblioteca può ripristinare file di corso compatibili con il backup Quality Library, inclusi esempi, esercizi, soluzioni, verifiche, tabelle e risorse. I contenuti importati rimangono nel catalogo privato Firestore. Nel corso importato, **Importa progressi da ProblemSolvingApp** legge solo ultima lezione e completamenti da un backup della vecchia app e conserva i completamenti già registrati nella nuova Academy.
