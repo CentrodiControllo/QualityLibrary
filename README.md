@@ -1,1 +1,27 @@
-# QualityLibrary
+# Quality Library
+
+Prototipo tecnico statico. Apri la [pagina di collaudo su GitHub Pages](https://centrodicontrollo.github.io/QualityLibrary/). L'origine prevista è `https://centrodicontrollo.github.io`.
+
+## Collaudo
+
+1. Apri un PDF di prova dal dispositivo e scorri le pagine. Il rendering avviene nel browser tramite PDF.js.
+2. Accedi con l'utente Firebase Email/Password già configurato.
+3. Scrivi il dato di prova e rileggilo dal server. Si usa il documento `prototypeChecks/{uid}`, contenente un valore fisso e un timestamp. Una nuova esecuzione aggiorna lo stesso documento.
+4. Collega l'account Google che contiene il PDF. Seleziona un PDF privato di prova con Picker e controlla la navigazione nel lettore.
+5. Carica un file di prova non vuoto di massimo 5 MiB. Verifica nome, contenuto e impostazioni di condivisione in Il mio Drive. Il prototipo crea il file nella radice di Il mio Drive, senza assegnare permessi di condivisione. Elimina manualmente il file di prova quando hai finito.
+6. Esci e verifica che la pagina pulisca gli esiti e disabiliti i comandi Firestore e Drive. L'uscita scarta il token locale e non revoca il consenso Google.
+
+## Configurazione e privacy
+
+- Firebase richiede il provider Email/Password e le regole Firestore già predisposte per l'UID autorizzato. Il browser usa la configurazione web pubblica. Il controllo dei permessi sul database dipende dalle regole pubblicate in Firebase.
+- Il client OAuth web deve autorizzare l'origine GitHub Pages. Se il consenso è in modalità Test, l'account Google deve essere abilitato come utente di test. Servono Google Picker API, Drive API e la chiave browser con restrizioni appropriate per Picker.
+- Firebase e Google Drive hanno sessioni distinte. Drive usa esclusivamente lo scope `drive.file`. Il download privato usa il token OAuth nell'intestazione HTTP e passa i byte a PDF.js. Il prototipo conserva la sessione Firebase e il token Drive in memoria. I file e i loro riferimenti non vengono scritti in Firestore.
+- Pubblicare questa pagina rende visibili il codice e gli identificativi web pubblici. Password, token, UID dell'utente autorizzato e client secret sono assenti dal repository.
+
+## Verifiche effettuate
+
+- Controllata la sintassi del modulo con Node.js.
+- Simulati con servizi sostitutivi l'accesso e l'uscita, l'abilitazione dei comandi, la scrittura e la lettura Firestore, il consenso Drive, l'annullamento Picker, il corpo multipart dell'upload e la gestione HTTP 401.
+- Restano da collaudare con gli account reali Firebase Authentication, le regole Firestore pubblicate, OAuth, la selezione e il download privati e l'upload. Il rendering PDF.js effettivo non è coperto dalle simulazioni.
+
+[Riferimento Firebase Authentication](https://firebase.google.com/docs/auth/web/password-auth) · [Guida Google Picker](https://developers.google.com/workspace/drive/picker/guides/web-picker) · [Upload Drive](https://developers.google.com/workspace/drive/api/guides/manage-uploads) · [Esempi PDF.js](https://mozilla.github.io/pdf.js/examples/)
