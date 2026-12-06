@@ -447,8 +447,14 @@ async function clearPdf() {
 async function renderPage(number) {
   const page = await pdf.getPage(number);
   const original = page.getViewport({ scale: 1 });
-  const viewport = page.getViewport({ scale: Math.min(1.5, 1600 / Math.max(original.width, original.height)) * zoom });
   const canvas = el('pdf-canvas');
+  const sheet = canvas.closest('.reader-sheet');
+  const scale = sheet && sheet.clientWidth
+    ? Math.min(sheet.clientWidth / original.width * zoom * Math.min(devicePixelRatio || 1,2),
+      3000 / Math.max(original.width,original.height))
+    : Math.min(1.5,1600 / Math.max(original.width,original.height)) * zoom;
+  if (sheet) canvas.style.width = (zoom * 100) + '%';
+  const viewport = page.getViewport({ scale });
   canvas.width = Math.ceil(viewport.width);
   canvas.height = Math.ceil(viewport.height);
   await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;

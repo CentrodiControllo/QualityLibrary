@@ -1,7 +1,7 @@
 import {
   auth, db, registerLibrary, openCatalogPdf, clearPdf, restoreFolders,
   navigatePdf, zoomPdf, findPdfPages, makeCoverFromPdf, downloadCatalogHtml
-} from './prototype.mjs?v=library-covers-1';
+} from './prototype.mjs?v=reader-dock-1';
 import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs?v=library-covers-1';
 import { onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js';
 import {
@@ -292,6 +292,7 @@ registerLibrary({
     for (const id of ['zoom-out','zoom-in','bookmark','pdf-search-button','bookmark-list']) el(id).disabled = false;
     renderBookmarks();
     if (!changed) return;
+    el('reader-page-scroll').scrollTo(0,0);
     updateDoc(ref(active.id), { page, openedAt: serverTimestamp() }).catch(() => {
       if (reader.open) show('notes-status', 'Non è stato possibile aggiornare l’ultima pagina.');
     });
@@ -457,9 +458,8 @@ function clearHtml() {
   el('html-preview').hidden = true;
   el('html-status').hidden = true;
   show('html-status','');
-  reader.querySelector('.reader-tools').hidden = false;
-  reader.querySelector('.reader-layout > section').hidden = false;
-  reader.querySelector('.reader-layout').classList.remove('only-notes');
+  reader.dataset.format = 'pdf';
+  el('reader-page-scroll').scrollTo(0,0);
 }
 
 async function read(item) {
@@ -479,14 +479,13 @@ async function read(item) {
     clearHtml();
     const file = { id:item.driveFileId || item.id, key:item.resourceKey };
     const html = documentKind(item) === 'HTML';
+    reader.dataset.format = html ? 'html' : 'pdf';
+    if (matchMedia('(max-width:640px)').matches) el('reader-commands').open = false;
     reader.showModal();
     if (!html) {
       await openCatalogPdf(file,item.page || 1);
       return;
     }
-    reader.querySelector('.reader-tools').hidden = true;
-    reader.querySelector('.reader-layout > section').hidden = true;
-    reader.querySelector('.reader-layout').classList.add('only-notes');
     el('html-status').hidden = false;
     show('html-status','Apertura del documento…');
     try {

@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=category-columns-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
+<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=reader-dock-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
 </head>
 <body data-view="scrivania">
 <aside class="sidebar">
@@ -12,23 +12,24 @@
 </aside>
 <main id="home">
   <header class="toolbar">
+    <div class="toolbar-actions">
     <a class="toolbar-link" href="https://centrodicontrollo.github.io/ControlRoom/" target="_blank" rel="noopener noreferrer"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Control Room</span></a>
     <button id="appearance-open" type="button"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="var(--control-surface)"/><circle cx="16" cy="12" r="2" fill="var(--control-surface)"/><circle cx="10" cy="18" r="2" fill="var(--control-surface)"/></svg><span>Personalizza</span></button>
     <input id="search" type="search" aria-label="Cerca nella biblioteca" placeholder="Cerca titoli, categorie e appunti" disabled>
     <button id="manage" disabled>Collega Drive</button>
     <button id="add" class="primary" disabled>＋ Aggiungi documento</button>
-  </header>
-  <h1 class="sr">Quality Library</h1>
-  <div class="session">    <section>
-      <h2>Accesso Firebase</h2>
+      <div id="account" hidden><button id="logout" type="button" disabled>Esci</button></div>
+    </div>
+    <div class="toolbar-session">
       <form id="guest">
         <label>Email <input id="email" type="email" autocomplete="username" required></label>
         <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
         <button id="login" disabled>Accedi</button>
       </form>
-      <div id="account" hidden><button id="logout" disabled>Esci</button></div>
       <p id="auth-status" role="status">Caricamento di Firebase…</p>
-    </section></div>
+    </div>
+  </header>
+  <h1 class="sr">Quality Library</h1>
   <p id="library-status" role="status"></p>
   <div class="dashboard" data-page="scrivania">
     <section class="panel wine" data-home-panel="resume"><h2>Continua a leggere</h2><div id="resume" class="body">Accedi per ritrovare i tuoi documenti.</div></section>
@@ -118,27 +119,52 @@
     <p id="document-status" role="status"></p></div>
   </dialog>
   <dialog id="reader-dialog" aria-label="Lettore e appunti">
-    <div class="head"><h2 id="reader-title">Lettore</h2><button data-close="reader-dialog">Chiudi</button></div>
-    <p id="html-status" class="body" role="status" hidden></p>
-    <div id="html-preview" class="body" hidden></div>
-    <div class="body row reader-tools">
-    <button id="zoom-out" disabled aria-label="Riduci zoom">−</button><span id="zoom-level">100%</span><button id="zoom-in" disabled aria-label="Aumenta zoom">＋</button>
-    <button id="reader-fullscreen">Schermo intero</button>
-    <form id="pdf-search-form" class="row"><input id="pdf-search" type="search" aria-label="Cerca nel PDF" placeholder="Cerca nel PDF"><button id="pdf-search-button" disabled>Cerca</button></form>
-    <button id="bookmark" disabled>Salva segnalibro</button><select id="bookmark-list" aria-label="Segnalibri" disabled><option value="">Segnalibri</option></select>
-    <span id="pdf-search-status" role="status"></span>
-  </div><div class="reader-layout">
-          <section>
-      <div hidden><input id="local-file" type="file"><button id="local-open" disabled>Apri PDF locale</button></div>
-      <p id="pdf-status" role="status"></p>
-      <div class="row">
-        <button id="previous" disabled>Precedente</button>
+    <header class="reader-header">
+      <div class="reader-titlebar"><h2 id="reader-title">Lettore</h2><button type="button" data-close="reader-dialog">Chiudi</button></div>
+      <nav class="reader-pages" aria-label="Navigazione del documento" data-pdf-control>
+        <button id="previous" type="button" disabled><span aria-hidden="true">←</span> Precedente</button>
         <span id="pdf-page" aria-live="polite"></span>
-        <button id="next" disabled>Successiva</button>
-      </div>
-      <canvas id="pdf-canvas" hidden aria-label="Pagina del PDF"></canvas>
-    </section>
-      <form id="notes-form"><label>Appunti <textarea id="notes" rows="8" maxlength="12000"></textarea></label><button class="primary">Salva appunti</button><p id="notes-status" role="status"></p></form>
+        <button id="next" type="button" disabled>Successiva <span aria-hidden="true">→</span></button>
+      </nav>
+    </header>
+    <div class="reader-layout">
+      <aside class="reader-side" aria-label="Comandi e appunti">
+        <details id="reader-commands" class="reader-side-panel" open>
+          <summary>Comandi</summary>
+          <div class="reader-tools">
+            <div class="reader-zoom" data-pdf-control>
+              <button id="zoom-out" type="button" disabled aria-label="Riduci zoom">−</button>
+              <span id="zoom-level">100%</span>
+              <button id="zoom-in" type="button" disabled aria-label="Aumenta zoom">＋</button>
+            </div>
+            <button type="button" id="reader-fullscreen">Schermo intero</button>
+            <form id="pdf-search-form" data-pdf-control>
+              <input id="pdf-search" type="search" aria-label="Cerca nel PDF" placeholder="Cerca nel PDF">
+              <button id="pdf-search-button" disabled>Cerca</button>
+            </form>
+            <button id="bookmark" type="button" data-pdf-control disabled>Salva segnalibro</button>
+            <select id="bookmark-list" data-pdf-control aria-label="Segnalibri" disabled><option value="">Segnalibri</option></select>
+            <p id="pdf-search-status" role="status"></p>
+          </div>
+        </details>
+        <details id="reader-notes" class="reader-side-panel" open>
+          <summary>Appunti</summary>
+          <form id="notes-form">
+            <textarea id="notes" aria-label="Appunti del documento" rows="8" maxlength="12000"></textarea>
+            <button class="primary">Salva appunti</button>
+            <p id="notes-status" role="status"></p>
+          </form>
+        </details>
+      </aside>
+      <section id="reader-page-scroll" class="reader-page-scroll" tabindex="0" aria-label="Pagina del documento">
+        <div hidden><input id="local-file" type="file"><button id="local-open" disabled>Apri PDF locale</button></div>
+        <p id="pdf-status" role="status" data-pdf-control></p>
+        <p id="html-status" role="status" hidden></p>
+        <div class="reader-sheet" data-pdf-control>
+          <canvas id="pdf-canvas" hidden aria-label="Pagina del PDF"></canvas>
+        </div>
+        <div id="html-preview" hidden></div>
+      </section>
     </div>
   </dialog>
   <dialog id="edit-dialog" aria-label="Modifica documento">
@@ -153,5 +179,5 @@
       </div>
       <p id="firestore-status" role="status"></p>
     </section></div>
-</main><script type="module" src="./appearance.mjs?v=category-columns-1"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=category-columns-1"></script>
+</main><script type="module" src="./appearance.mjs?v=category-columns-1"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=reader-dock-1"></script>
 </body></html>

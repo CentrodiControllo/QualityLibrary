@@ -141,13 +141,10 @@ dialog {border:1px solid var(--line);border-radius:16px;padding:0;width:min(42re
 dialog::backdrop {background:#28151bb0}
 dialog form label {margin-bottom:.55rem}
 dialog form input {width:100%}
-#reader-dialog {width:min(86rem,calc(100% - 1.2rem));max-width:none}
-.reader-layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(15rem,1fr);gap:1rem;padding:1rem}
-.reader-layout canvas {display:block;max-width:100%;height:auto;margin:1rem auto 0;border:1px solid var(--line)}
 [role=status]:empty {display:none}
 .sr {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:1050px) {.sidebar{width:11.5rem}main{margin-left:12.5rem}}
-@media(max-width:800px) {.sidebar{width:auto;max-height:none;position:static;margin:1rem 1rem 0}.sidebar nav{display:flex;flex-wrap:wrap}main{margin-left:0}.dashboard,.reader-layout{grid-template-columns:1fr}}
+@media(max-width:800px) {.sidebar{width:auto;max-height:none;position:static;margin:1rem 1rem 0}.sidebar nav{display:flex;flex-wrap:wrap}main{margin-left:0}.dashboard{grid-template-columns:1fr}}
 @media(max-width:440px) {.toolbar input{flex-basis:100%}.list li{align-items:flex-start}.actions{flex-wrap:wrap;justify-content:end;max-width:6.25rem}}
 
 #drive-dialog[open] {position:fixed;inset:10vh 0 auto;z-index:5;box-shadow:0 12px 64px #28151b60}
@@ -170,9 +167,6 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
 .workspace-preview {margin-top:.65rem;padding:.65rem;border:1px solid var(--line);border-radius:.45rem}
 .workspace-help {font-size:.875rem;color:var(--muted)}
 #workspace-body label,#workspace-body fieldset {margin-bottom:.55rem}
-.reader-tools {border-bottom:1px solid var(--line)}
-.reader-layout>section {overflow:auto}
-.reader-layout canvas.zoomed {max-width:none}
 @media print {.sidebar,.toolbar,dialog {display:none!important}main {margin:0}}
 
 /* Superfici Liquid Glass e dettagli bordeaux di Quality Library. */
@@ -397,8 +391,6 @@ body[data-view="backup"] #search {display:none}
 .cover-format {align-self:flex-start;border-radius:.2rem;background:#fff8;padding:.15rem .3rem;font:600 .72rem/1.25 system-ui,sans-serif}
 .cover strong {overflow-wrap:anywhere}
 .catalog-group .cover-grid .actions {display:flex;flex-wrap:wrap}
-#html-preview iframe {display:block;width:100%;min-height:36vh;height:53vh;background:white;border:1px solid var(--line);border-radius:.5rem}
-.reader-layout.only-notes {grid-template-columns:1fr}
 
 #documents.category-columns {
   display:grid;
@@ -462,3 +454,73 @@ body[data-view="backup"] #search {display:none}
 :root[data-catalog-columns="1"] {--catalog-columns:1}
 :root[data-catalog-columns="2"] {--catalog-columns:2}
 :root[data-catalog-columns="3"] {--catalog-columns:3}
+
+/* Barra unica e lettore con scorrimento indipendente. */
+.toolbar {display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem}
+.toolbar-actions,.toolbar-session,.toolbar-session form {
+  display:flex;align-items:center;gap:.45rem .65rem;flex-wrap:wrap;min-width:0;
+}
+.toolbar-actions #search {flex:1}
+.toolbar-actions #account {margin-inline-start:auto}
+.toolbar-session {font-size:.875rem;align-items:end}
+.toolbar-session form {align-items:end}
+.toolbar-session form label {font-size:.78rem}
+.toolbar-session form input {font-size:.875rem;padding:.3rem .5rem;max-width:12rem}
+.toolbar-session form button {min-height:32px;padding:.3rem .65rem;font-size:.875rem}
+.toolbar-session p {margin:0;color:var(--muted);font-size:.78rem;align-self:center;overflow-wrap:anywhere}
+#reader-dialog {
+  width:calc(100% - 1rem);
+  height:calc(100dvh - 1rem);
+  max-width:none;
+  max-height:calc(100dvh - 1rem);
+  overflow:hidden;
+}
+#reader-dialog[open] {display:grid;grid-template-rows:auto minmax(0,1fr)}
+#reader-dialog:fullscreen {width:100%;height:100%;max-height:none;border-radius:0}
+.reader-header {
+  padding:.55rem .8rem;
+  display:flex;align-items:center;justify-content:space-between;gap:.4rem .8rem;flex-wrap:wrap;
+  border-bottom:1px solid var(--line);background:var(--surface);
+}
+.reader-titlebar,.reader-pages,.reader-zoom {display:flex;align-items:center;gap:.45rem}
+.reader-titlebar {min-width:0;flex:1;justify-content:space-between}
+.reader-titlebar h2 {margin:0;min-width:0;overflow-wrap:anywhere}
+.reader-titlebar button {flex:none}
+.reader-pages {justify-content:center;flex-wrap:wrap}
+.reader-pages button {min-height:36px}
+#pdf-page {min-width:7rem;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+.reader-layout {display:grid;grid-template-columns:minmax(13rem,18rem) minmax(0,1fr);min-height:0;min-width:0}
+.reader-side,.reader-page-scroll {min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain}
+.reader-side {padding:.6rem;border-inline-end:1px solid var(--line);background:var(--surface)}
+.reader-side-panel {border:1px solid var(--line);border-radius:.65rem;margin-bottom:.6rem;padding:.5rem}
+.reader-side-panel summary {font-weight:650;cursor:pointer}
+.reader-tools,#notes-form {display:grid;gap:.45rem;margin-top:.5rem;min-width:0}
+.reader-tools form {display:grid;gap:.35rem}
+.reader-tools input,.reader-tools select,#notes {width:100%;min-width:0}
+.reader-tools button {min-height:34px;padding:.32rem .55rem;white-space:normal;overflow-wrap:anywhere}
+.reader-zoom {justify-content:space-between}
+#notes {resize:vertical;min-height:6rem;width:100%}
+.reader-side [role="status"],.reader-page-scroll [role="status"] {margin:0;overflow-wrap:anywhere;font-size:.875rem}
+.reader-page-scroll {padding:.55rem;background:color-mix(in srgb,var(--surface) 72%,transparent)}
+.reader-page-scroll > [role="status"] {padding:.2rem .25rem .4rem}
+.reader-sheet {width:100%}
+.reader-sheet canvas {display:block;height:auto;max-width:100%;margin-inline:auto;background:#fff;border:1px solid var(--line)}
+.reader-sheet canvas.zoomed {max-width:none;margin-inline:0}
+#reader-dialog[data-format="html"] [data-pdf-control] {display:none!important}
+#reader-dialog[data-format="html"] .reader-page-scroll {display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+#html-preview {min-height:0}
+#html-preview iframe {width:100%;height:100%;display:block;background:white;border:1px solid var(--line);border-radius:.5rem}
+@media(max-width:850px) {
+  .reader-titlebar {flex-basis:100%}
+  .reader-pages {margin-inline:auto}
+  .reader-layout {grid-template-columns:minmax(10rem,13rem) minmax(0,1fr)}
+}
+@media(max-width:640px) {
+  #reader-dialog {width:100%;height:100dvh;max-height:100dvh;margin:0;border-radius:0}
+  .reader-layout {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) min(31dvh,15rem)}
+  .reader-side {grid-row:2;border-inline-end:0;border-top:1px solid var(--line);padding:.35rem .55rem}
+  .reader-page-scroll {grid-row:1;padding:.35rem}
+  #pdf-page {min-width:auto}
+  .reader-pages button {padding:.3rem .48rem}
+  .toolbar-actions #search {min-width:min(100%,13rem)}
+}
