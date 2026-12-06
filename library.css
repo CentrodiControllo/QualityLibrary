@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
-  --app-color: #80334B;
+  --app-color: #9F3655;
   --transparency: .5;
   --font-size: 16px;
   --glass-radius: 23px;
-  --accessible-app: #80334B;
+  --accessible-app: #9F3655;
   --wine: #6d2540;
   --deep: #402333;
   --pale: #f0e5e9;
@@ -24,7 +24,7 @@ body {
   position: relative;
   isolation: isolate;
   color: var(--ink);
-  background: linear-gradient(126deg, #c5849b, #f8e6ee 50%, #be728d 86%, #f5dbe6) fixed;
+  background: linear-gradient(126deg, #faf5f7, #f3e5eb 50%, #e9d8e0 86%, #faf4f7) fixed;
 }
 body::before, .academy::before {
   content: "";
@@ -59,18 +59,19 @@ button {
   cursor: pointer;
 }
 button:disabled {opacity:.55;cursor:default}
-button.primary {background:var(--wine);color:white;border-color:var(--wine);font-weight:650}
+button.primary {background:var(--pale);color:var(--control-ink);border-color:var(--line);font-weight:650}
 :focus-visible {outline:3px solid #ad5270;outline-offset:3px}
-.sidebar {position:fixed;inset:0 auto 0 0;width:15rem;display:flex;flex-direction:column;gap:1.55rem;background:var(--wine);color:white;padding:1.5rem 1rem;overflow:auto}
+.sidebar {position:fixed;inset:0 auto 0 0;width:15rem;display:flex;flex-direction:column;gap:1.55rem;background:var(--surface);color:var(--ink);padding:1.5rem 1rem;overflow:auto}
 .sidebar a {color:inherit;text-decoration:none}
-.brand {
+.sidebar .brand {
   display:flex;
   align-items:center;
   gap:.65rem;
   padding:.65rem .55rem;
   border:1px solid #ffffff95;
   border-radius:var(--glass-radius);
-  background:linear-gradient(119deg,#ffffff35,#ffffff0f 32%,#ffffff0b 64%,#ffffff24);
+  background:linear-gradient(119deg,#ffffff35,#ffffff0f 32%,#ffffff0b 64%,#ffffff24), var(--wine);
+  color:white;
   box-shadow:inset 0 1px 1px #ffffff90,inset 0 -1px 2px #ffffff45,0 6px 16px #28151b36;
   font:700 1.65rem/1.03 Georgia,serif;
 }
@@ -80,7 +81,7 @@ button.primary {background:var(--wine);color:white;border-color:var(--wine);font
 .sidebar nav a {display:flex;align-items:center;gap:.55rem}
 .sidebar nav {display:grid;gap:.35rem}
 .sidebar nav a {padding:.55rem .7rem;border-radius:.4rem}
-.sidebar nav a[aria-current="location"],.sidebar nav a:hover {background:#ffffff2e}
+.sidebar nav a[aria-current="location"],.sidebar nav a:hover {background:var(--pale)}
 .test {margin-top:auto;font-size:.86rem}
 main {max-width:110rem;margin-left:15rem;padding:1.3rem clamp(1rem,2.1vw,2.25rem) 2rem}
 .toolbar,.row,.head {display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
@@ -93,8 +94,7 @@ label {display:block}
 label input {display:block}
 .dashboard {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem}
 .panel {border:1px solid var(--line);border-radius:16px;background:var(--surface);min-width:0;overflow:hidden}
-.wine {border-color:var(--wine)}
-.wine>h2 {margin:0;padding:.65rem 1rem;color:white;background:var(--wine)}
+.wine>h2 {margin:0;padding:.65rem 1rem;border-bottom:1px solid var(--line)}
 h2 {font-size:1.22rem}
 .head {justify-content:space-between;padding:.7rem 1rem;border-bottom:1px solid var(--line)}
 .head h2 {margin:0;display:flex;align-items:center;gap:.45rem;overflow-wrap:anywhere}
@@ -102,16 +102,12 @@ h2 {font-size:1.22rem}
 .academy {
   position: relative;
   isolation: isolate;
-  color: white;
   min-height: 12rem;
-  background: linear-gradient(126deg, var(--wine), var(--deep));
-  box-shadow: inset 0 0 0 1px #ffffff42;
 }
 .academy::before {
   position: absolute;
-  opacity: .46;
+  opacity: .25;
 }
-.academy .head {border-color:#ffffff30;background:#ffffff13}
 .catalog {margin-top:1rem;scroll-margin-top:1rem}
 .list {list-style:none;padding:0;margin:0}
 .list li {display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-bottom:1px solid var(--line);padding:.55rem 0}
@@ -145,7 +141,7 @@ dialog form input {width:100%}
 select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45rem;background:var(--control-surface);color:var(--ink);max-width:100%}
 .inline {display:inline-flex;align-items:center;gap:.45rem}
 .inline input {width:auto}
-.academy a {display:inline-block;margin-top:.35rem;color:white}
+.academy a {display:inline-block;margin-top:.35rem}
 .cover-image {display:block;width:7.5rem;aspect-ratio:3/4;object-fit:cover;border-radius:.25rem}
 .cover-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.9rem}
 .cover-grid li {display:flex;flex-direction:column;align-items:stretch;border:1px solid var(--line);border-radius:.5rem;padding:.65rem}
@@ -165,7 +161,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
 .reader-layout canvas.zoomed {max-width:none}
 @media print {.sidebar,.toolbar,dialog {display:none!important}main {margin:0}}
 
-/* Onde e riflessi di ControlRoom nella palette bordeaux di Quality Library. */
+/* Superfici Liquid Glass e dettagli bordeaux di Quality Library. */
 @supports (color: light-dark(black, white)) {
   :root {
     color-scheme: light dark;
@@ -180,7 +176,7 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     --control-ink: light-dark(#562238, #fff4f8);
     --glass-edge: light-dark(#ffffffcf, #ffffff50);
     --glass-fill: light-dark(
-      rgb(255 242 249 / calc(.54 - .36 * var(--transparency))),
+      rgb(255 251 253 / calc(.80 - .40 * var(--transparency))),
       rgb(45 18 32 / calc(.80 - .30 * var(--transparency)))
     );
     --glass-glint: light-dark(
@@ -197,9 +193,9 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
   body {
     background: light-dark(
       linear-gradient(126deg,
-        color-mix(in srgb,var(--app-color) 72%,#d47799),
-        color-mix(in srgb,var(--app-color) 18%,#fff5fa) 50%,
-        color-mix(in srgb,var(--app-color) 60%,#da86a5) 86%,var(--pale)),
+        #fcf7fa,
+        color-mix(in srgb,var(--app-color) 10%,#fff9fc) 50%,
+        color-mix(in srgb,var(--app-color) 17%,#fff9fc) 86%,var(--pale)),
       linear-gradient(126deg,#673148,#24141e 60%,#632942)
     ) fixed;
   }
@@ -207,9 +203,9 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
   body::after {
     opacity: light-dark(.9,.48);
     background: radial-gradient(ellipse at 70% 8%, #fff8f8a6, transparent 57%),
-      radial-gradient(ellipse at 12% 90%, #6d25406b, transparent 48%);
+      radial-gradient(ellipse at 12% 90%, light-dark(#a9527020,#6d25406b), transparent 48%);
   }
-  .panel:not(.academy), .session, .toolbar, dialog {
+  .panel, .session, .toolbar, dialog {
     border: 2px solid var(--glass-edge);
     border-radius: var(--glass-radius);
     background: var(--glass-glint), var(--glass-rim), var(--glass-fill);
@@ -218,17 +214,20 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
   }
   .toolbar,.session { padding: .65rem .75rem; }
   dialog { background-color: light-dark(rgb(255 249 252 / .72),rgb(33 24 31 / .78)); }
-  .sidebar,.wine > h2 {
-    background: linear-gradient(119deg,#ffffff35,#ffffff0f 20%,transparent 54%,#ffffff20),var(--wine);
-    box-shadow: inset 0 1px 1px #ffffff65, inset 0 -1px 2px #ffffff35;
+  .sidebar {
+    background: var(--glass-glint), var(--glass-fill);
+    border-inline-end: 1px solid var(--glass-edge);
+    backdrop-filter: blur(7px) saturate(140%);
   }
-  .sidebar { border-inline-end: 1px solid #ffffff85; }
   .sidebar nav a[aria-current="location"],.sidebar nav a:hover {
-    background: linear-gradient(115deg,#ffffff3d,#ffffff12 38%,#ffffff28 100%);
+    background: light-dark(
+      linear-gradient(115deg,#ffffff80,#ffffff30 38%,#ffffff55 100%),
+      linear-gradient(115deg,#ffffff24,#ffffff10 38%,#ffffff20 100%)
+    ), light-dark(var(--pale),var(--surface));
     box-shadow: inset 0 1px 1px #ffffff55,0 3px 9px #28151b30;
     border-radius: 999px;
   }
-  button:not(.doc-open):not(.primary) {
+  button:not(.doc-open) {
     background: light-dark(
       linear-gradient(115deg,#ffffffb5,#ffffff24 38%,#ffffff39 67%,#fff5fb96),
       linear-gradient(115deg,#ffffff27,#ffffff17 38%,#ffffff23 67%,#ffffff30)
@@ -236,22 +235,11 @@ select {font:inherit;border:1px solid #aa9da4;border-radius:.45rem;padding:.45re
     border-color: var(--glass-edge);
     box-shadow: inset 0 1px 1px #fff,inset 0 -1px 2px #ffffffa3,0 3px 9px #52223838;
   }
-  button.primary {
-    background: linear-gradient(125deg,
-      color-mix(in srgb,var(--accessible-app) 98%,white),var(--wine) 50%,var(--accessible-app));
-    box-shadow: inset 0 1px 1px #ffffffac,inset 0 -1px 2px #ffffff5c,0 4px 11px #52223855;
-  }
-  .academy {
-    border: 2px solid var(--glass-edge);
-    border-radius: var(--glass-radius);
-    background: var(--glass-rim), linear-gradient(126deg,#833752e8,#3e172bdf);
-    box-shadow: var(--glass-shadow);
-  }
   .reader-layout canvas { background: white; }
 }
 @media (prefers-reduced-transparency: reduce) {
   body::before,body::after,.academy::before { display:none; }
-  .panel:not(.academy), .session, .toolbar, dialog {
+  .panel, .session, .toolbar, .sidebar, dialog {
     background: var(--surface);
     backdrop-filter: none;
   }

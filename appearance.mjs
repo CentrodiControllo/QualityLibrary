@@ -6,7 +6,7 @@ const storageKey = 'quality-library-appearance-v1';
 const labels = [...document.querySelectorAll('[data-nav-label]')];
 const panels = [...document.querySelectorAll('[data-home-panel]')];
 const defaults = {
-  color: '#80334b', theme: 'system', glass: 50, font: 16, radius: 23, waves: true,
+  color: '#9f3655', theme: 'system', glass: 50, font: 16, radius: 23, waves: true,
   panels: Object.fromEntries(panels.map(panel => [panel.dataset.homePanel, true])),
   labels: Object.fromEntries(labels.map(label => [label.dataset.navLabel, label.textContent]))
 };
