@@ -3830,5 +3830,485 @@
     "exampleEs": "Quiero la carne al punto.",
     "exampleIt": "Vorrei la carne a cottura media.",
     "week": 11
+  },
+  {
+    "id": "V504",
+    "es": "cansancio",
+    "it": "stanchezza",
+    "exampleEs": "El cansancio me impide concentrarme.",
+    "exampleIt": "La stanchezza mi impedisce di concentrarmi.",
+    "week": 2
+  },
+  {
+    "id": "V505",
+    "es": "bienestar",
+    "it": "benessere",
+    "exampleEs": "El descanso favorece el bienestar.",
+    "exampleIt": "Il riposo favorisce il benessere.",
+    "week": 2
+  },
+  {
+    "id": "V506",
+    "es": "sueño",
+    "it": "sonno; sogno",
+    "exampleEs": "Tengo mucho sueño.",
+    "exampleIt": "Ho molto sonno.",
+    "week": 2
+  },
+  {
+    "id": "V507",
+    "es": "insomnio",
+    "it": "insonnia",
+    "exampleEs": "Sufre de insomnio.",
+    "exampleIt": "Soffre di insonnia.",
+    "week": 2
+  },
+  {
+    "id": "V508",
+    "es": "dormirse",
+    "it": "addormentarsi",
+    "exampleEs": "Me dormí enseguida.",
+    "exampleIt": "Mi sono addormentato subito.",
+    "week": 2
+  },
+  {
+    "id": "V509",
+    "es": "pesadilla",
+    "it": "incubo",
+    "exampleEs": "Tuve una pesadilla.",
+    "exampleIt": "Ho avuto un incubo.",
+    "week": 2
+  },
+  {
+    "id": "V510",
+    "es": "agotado",
+    "it": "esausto",
+    "exampleEs": "Estoy agotado después del trabajo.",
+    "exampleIt": "Sono esausto dopo il lavoro.",
+    "week": 3
+  },
+  {
+    "id": "V511",
+    "es": "relajarse",
+    "it": "rilassarsi",
+    "exampleEs": "Necesito relajarme.",
+    "exampleIt": "Ho bisogno di rilassarmi.",
+    "week": 3
+  },
+  {
+    "id": "V512",
+    "es": "respirar",
+    "it": "respirare",
+    "exampleEs": "Respira despacio.",
+    "exampleIt": "Respira lentamente.",
+    "week": 3
+  },
+  {
+    "id": "V513",
+    "es": "respiración",
+    "it": "respirazione",
+    "exampleEs": "Controla tu respiración.",
+    "exampleIt": "Controlla la respirazione.",
+    "week": 3
+  },
+  {
+    "id": "V514",
+    "es": "dolor",
+    "it": "dolore",
+    "exampleEs": "Tengo dolor de espalda.",
+    "exampleIt": "Ho mal di schiena.",
+    "week": 3
+  },
+  {
+    "id": "V515",
+    "es": "espalda",
+    "it": "schiena",
+    "exampleEs": "Me duele la espalda.",
+    "exampleIt": "Mi fa male la schiena.",
+    "week": 3
+  },
+  {
+    "id": "V516",
+    "es": "cuello",
+    "it": "collo",
+    "exampleEs": "Me duele el cuello.",
+    "exampleIt": "Mi fa male il collo.",
+    "week": 4
+  },
+  {
+    "id": "V517",
+    "es": "hombro",
+    "it": "spalla",
+    "exampleEs": "Se lesionó el hombro.",
+    "exampleIt": "Si è fatto male alla spalla.",
+    "week": 4
+  },
+  {
+    "id": "V518",
+    "es": "codo",
+    "it": "gomito",
+    "exampleEs": "Me golpeé el codo.",
+    "exampleIt": "Ho battuto il gomito.",
+    "week": 4
+  },
+  {
+    "id": "V519",
+    "es": "muñeca",
+    "it": "polso; bambola",
+    "exampleEs": "Me duele la muñeca.",
+    "exampleIt": "Mi fa male il polso.",
+    "week": 4
+  },
+  {
+    "id": "V520",
+    "es": "rodilla",
+    "it": "ginocchio",
+    "exampleEs": "Tiene dolor de rodilla.",
+    "exampleIt": "Ha dolore al ginocchio.",
+    "week": 4
+  },
+  {
+    "id": "V521",
+    "es": "tobillo",
+    "it": "caviglia",
+    "exampleEs": "Se torció el tobillo.",
+    "exampleIt": "Si è storto la caviglia.",
+    "week": 4
+  },
+  {
+    "id": "V522",
+    "es": "garganta",
+    "it": "gola",
+    "exampleEs": "Me duele la garganta.",
+    "exampleIt": "Mi fa male la gola.",
+    "week": 5
+  },
+  {
+    "id": "V523",
+    "es": "pecho",
+    "it": "petto",
+    "exampleEs": "Siente dolor en el pecho.",
+    "exampleIt": "Sente dolore al petto.",
+    "week": 5
+  },
+  {
+    "id": "V524",
+    "es": "estómago",
+    "it": "stomaco",
+    "exampleEs": "Me duele el estómago.",
+    "exampleIt": "Mi fa male lo stomaco.",
+    "week": 5
+  },
+  {
+    "id": "V525",
+    "es": "piel",
+    "it": "pelle",
+    "exampleEs": "Tiene la piel seca.",
+    "exampleIt": "Ha la pelle secca.",
+    "week": 5
+  },
+  {
+    "id": "V526",
+    "es": "hueso",
+    "it": "osso",
+    "exampleEs": "Se rompió un hueso.",
+    "exampleIt": "Si è rotto un osso.",
+    "week": 5
+  },
+  {
+    "id": "V527",
+    "es": "músculo",
+    "it": "muscolo",
+    "exampleEs": "Este ejercicio fortalece los músculos.",
+    "exampleIt": "Questo esercizio rafforza i muscoli.",
+    "week": 5
+  },
+  {
+    "id": "V528",
+    "es": "hinchazón",
+    "it": "gonfiore",
+    "exampleEs": "La hinchazón ha disminuido.",
+    "exampleIt": "Il gonfiore è diminuito.",
+    "week": 6
+  },
+  {
+    "id": "V529",
+    "es": "picor",
+    "it": "prurito",
+    "exampleEs": "Tengo picor en los brazos.",
+    "exampleIt": "Ho prurito alle braccia.",
+    "week": 6
+  },
+  {
+    "id": "V530",
+    "es": "estornudar",
+    "it": "starnutire",
+    "exampleEs": "No paro de estornudar.",
+    "exampleIt": "Non smetto di starnutire.",
+    "week": 6
+  },
+  {
+    "id": "V531",
+    "es": "resfriado",
+    "it": "raffreddore",
+    "exampleEs": "Tengo un resfriado.",
+    "exampleIt": "Ho il raffreddore.",
+    "week": 6
+  },
+  {
+    "id": "V532",
+    "es": "gripe",
+    "it": "influenza",
+    "exampleEs": "Se quedó en casa por la gripe.",
+    "exampleIt": "È rimasto a casa per l'influenza.",
+    "week": 6
+  },
+  {
+    "id": "V533",
+    "es": "síntoma",
+    "it": "sintomo",
+    "exampleEs": "Describe tus síntomas al médico.",
+    "exampleIt": "Descrivi i tuoi sintomi al medico.",
+    "week": 6
+  },
+  {
+    "id": "V534",
+    "es": "tratamiento",
+    "it": "trattamento; terapia",
+    "exampleEs": "El médico explicó el tratamiento.",
+    "exampleIt": "Il medico ha spiegato la terapia.",
+    "week": 7
+  },
+  {
+    "id": "V535",
+    "es": "pastilla",
+    "it": "compressa; pastiglia",
+    "exampleEs": "El médico me recetó unas pastillas.",
+    "exampleIt": "Il medico mi ha prescritto delle compresse.",
+    "week": 7
+  },
+  {
+    "id": "V536",
+    "es": "análisis",
+    "it": "analisi",
+    "exampleEs": "Me hicieron un análisis de sangre.",
+    "exampleIt": "Mi hanno fatto un'analisi del sangue.",
+    "week": 7
+  },
+  {
+    "id": "V537",
+    "es": "enfermero",
+    "it": "infermiere",
+    "exampleEs": "El enfermero me atendió.",
+    "exampleIt": "L'infermiere mi ha assistito.",
+    "week": 7
+  },
+  {
+    "id": "V538",
+    "es": "consulta",
+    "it": "visita; consultazione",
+    "exampleEs": "Tengo una consulta mañana.",
+    "exampleIt": "Ho una visita domani.",
+    "week": 7
+  },
+  {
+    "id": "V539",
+    "es": "revisión",
+    "it": "controllo; revisione",
+    "exampleEs": "Tengo una revisión médica.",
+    "exampleIt": "Ho un controllo medico.",
+    "week": 7
+  },
+  {
+    "id": "V540",
+    "es": "recuperarse",
+    "it": "riprendersi",
+    "exampleEs": "Se está recuperando bien.",
+    "exampleIt": "Si sta riprendendo bene.",
+    "week": 8
+  },
+  {
+    "id": "V541",
+    "es": "lesión",
+    "it": "lesione; infortunio",
+    "exampleEs": "Tuvo una lesión durante el partido.",
+    "exampleIt": "Ha avuto un infortunio durante la partita.",
+    "week": 8
+  },
+  {
+    "id": "V542",
+    "es": "vendaje",
+    "it": "bendaggio",
+    "exampleEs": "El enfermero cambió el vendaje.",
+    "exampleIt": "L'infermiere ha cambiato il bendaggio.",
+    "week": 8
+  },
+  {
+    "id": "V543",
+    "es": "ambulancia",
+    "it": "ambulanza",
+    "exampleEs": "Llegó una ambulancia.",
+    "exampleIt": "È arrivata un'ambulanza.",
+    "week": 8
+  },
+  {
+    "id": "V544",
+    "es": "amable",
+    "it": "gentile",
+    "exampleEs": "Es una persona muy amable.",
+    "exampleIt": "È una persona molto gentile.",
+    "week": 8
+  },
+  {
+    "id": "V545",
+    "es": "generoso",
+    "it": "generoso",
+    "exampleEs": "Siempre ha sido generoso.",
+    "exampleIt": "È sempre stato generoso.",
+    "week": 8
+  },
+  {
+    "id": "V546",
+    "es": "tímido",
+    "it": "timido",
+    "exampleEs": "Era muy tímido de pequeño.",
+    "exampleIt": "Era molto timido da piccolo.",
+    "week": 9
+  },
+  {
+    "id": "V547",
+    "es": "atrevido",
+    "it": "audace; sfacciato",
+    "exampleEs": "Fue una decisión atrevida.",
+    "exampleIt": "È stata una decisione audace.",
+    "week": 9
+  },
+  {
+    "id": "V548",
+    "es": "sincero",
+    "it": "sincero",
+    "exampleEs": "Quiero que seas sincero.",
+    "exampleIt": "Voglio che tu sia sincero.",
+    "week": 9
+  },
+  {
+    "id": "V549",
+    "es": "prudente",
+    "it": "prudente",
+    "exampleEs": "Es mejor ser prudente.",
+    "exampleIt": "È meglio essere prudenti.",
+    "week": 9
+  },
+  {
+    "id": "V550",
+    "es": "terco",
+    "it": "testardo",
+    "exampleEs": "A veces es demasiado terco.",
+    "exampleIt": "A volte è troppo testardo.",
+    "week": 9
+  },
+  {
+    "id": "V551",
+    "es": "despistado",
+    "it": "distratto",
+    "exampleEs": "Soy un poco despistado.",
+    "exampleIt": "Sono un po' distratto.",
+    "week": 9
+  },
+  {
+    "id": "V552",
+    "es": "puntual",
+    "it": "puntuale",
+    "exampleEs": "Siempre es puntual.",
+    "exampleIt": "È sempre puntuale.",
+    "week": 10
+  },
+  {
+    "id": "V553",
+    "es": "fiable",
+    "it": "affidabile",
+    "exampleEs": "Es un compañero fiable.",
+    "exampleIt": "È un collega affidabile.",
+    "week": 10
+  },
+  {
+    "id": "V554",
+    "es": "cariñoso",
+    "it": "affettuoso",
+    "exampleEs": "Es muy cariñoso con sus hijos.",
+    "exampleIt": "È molto affettuoso con i figli.",
+    "week": 10
+  },
+  {
+    "id": "V555",
+    "es": "educado",
+    "it": "educato; cortese",
+    "exampleEs": "El chico fue muy educado.",
+    "exampleIt": "Il ragazzo è stato molto educato.",
+    "week": 10
+  },
+  {
+    "id": "V556",
+    "es": "grosero",
+    "it": "maleducato; volgare",
+    "exampleEs": "No seas grosero.",
+    "exampleIt": "Non essere maleducato.",
+    "week": 10
+  },
+  {
+    "id": "V557",
+    "es": "inquieto",
+    "it": "irrequieto; inquieto",
+    "exampleEs": "El niño está inquieto.",
+    "exampleIt": "Il bambino è irrequieto.",
+    "week": 10
+  },
+  {
+    "id": "V558",
+    "es": "tranquilo",
+    "it": "tranquillo",
+    "exampleEs": "Ahora estoy más tranquilo.",
+    "exampleIt": "Ora sono più tranquillo.",
+    "week": 11
+  },
+  {
+    "id": "V559",
+    "es": "optimista",
+    "it": "ottimista",
+    "exampleEs": "Soy optimista respecto al futuro.",
+    "exampleIt": "Sono ottimista riguardo al futuro.",
+    "week": 11
+  },
+  {
+    "id": "V560",
+    "es": "pesimista",
+    "it": "pessimista",
+    "exampleEs": "No seas tan pesimista.",
+    "exampleIt": "Non essere così pessimista.",
+    "week": 11
+  },
+  {
+    "id": "V561",
+    "es": "valiente",
+    "it": "coraggioso",
+    "exampleEs": "Fue muy valiente.",
+    "exampleIt": "È stato molto coraggioso.",
+    "week": 11
+  },
+  {
+    "id": "V562",
+    "es": "humilde",
+    "it": "umile",
+    "exampleEs": "Es una persona humilde.",
+    "exampleIt": "È una persona umile.",
+    "week": 11
+  },
+  {
+    "id": "V563",
+    "es": "madurez",
+    "it": "maturità",
+    "exampleEs": "Actuó con madurez.",
+    "exampleIt": "Ha agito con maturità.",
+    "week": 11
   }
 ]
