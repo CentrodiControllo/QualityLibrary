@@ -3,7 +3,9 @@
     "id": "V001",
     "es": "levantarse",
     "it": "alzarsi",
-    "week": 1
+    "week": 1,
+    "exampleEs": "Me levanto a las seis.",
+    "exampleIt": "Mi alzo alle sei."
   },
   {
     "id": "V002",
@@ -18,7 +20,9 @@
     "id": "V003",
     "es": "carpeta",
     "it": "cartella",
-    "week": 1
+    "week": 1,
+    "exampleEs": "El informe está en la carpeta.",
+    "exampleIt": "Il rapporto è nella cartella."
   },
   {
     "id": "V004",
@@ -42,55 +46,73 @@
     "id": "V006",
     "es": "turno",
     "it": "turno",
-    "week": 1
+    "week": 1,
+    "exampleEs": "Hoy trabajo en el turno de mañana.",
+    "exampleIt": "Oggi lavoro nel turno di mattina."
   },
   {
     "id": "V007",
     "es": "montaje",
     "it": "montaggio",
-    "week": 1
+    "week": 1,
+    "exampleEs": "El montaje dura diez minutos.",
+    "exampleIt": "Il montaggio dura dieci minuti."
   },
   {
     "id": "V008",
     "es": "pieza",
     "it": "pezzo",
-    "week": 1
+    "week": 1,
+    "exampleEs": "Esta pieza es de acero.",
+    "exampleIt": "Questo pezzo è di acciaio."
   },
   {
     "id": "V009",
     "es": "desde hace",
     "it": "da (tempo)",
-    "week": 1
+    "week": 1,
+    "exampleEs": "Vivo aquí desde hace tres años.",
+    "exampleIt": "Vivo qui da tre anni."
   },
   {
     "id": "V010",
     "es": "junto a",
     "it": "accanto a",
-    "week": 1
+    "week": 1,
+    "exampleEs": "La silla está junto a la ventana.",
+    "exampleIt": "La sedia è accanto alla finestra."
   },
   {
     "id": "V011",
     "es": "almacén",
     "it": "magazzino",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Las cajas están en el almacén.",
+    "exampleIt": "Le scatole sono in magazzino."
   },
   {
     "id": "V012",
     "es": "caja",
     "it": "scatola",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Abre la caja con cuidado.",
+    "exampleIt": "Apri la scatola con attenzione."
   },
   {
     "id": "V013",
     "es": "archivo",
     "it": "archivio",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Consultamos el archivo digital.",
+    "exampleIt": "Consultiamo l'archivio digitale."
   },
   {
     "id": "V014",
     "es": "herramienta",
     "it": "attrezzo",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Necesito una herramienta adecuada.",
+    "exampleIt": "Mi serve un attrezzo adatto."
   },
   {
     "id": "V015",
@@ -105,37 +127,49 @@
     "id": "V016",
     "es": "destornillador",
     "it": "cacciavite",
-    "week": 2
+    "week": 2,
+    "exampleEs": "¿Dónde está el destornillador?",
+    "exampleIt": "Dov'è il cacciavite?"
   },
   {
     "id": "V017",
     "es": "apretar",
     "it": "stringere",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Hay que apretar el tornillo.",
+    "exampleIt": "Bisogna stringere la vite."
   },
   {
     "id": "V018",
     "es": "aflojar",
     "it": "allentare",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Puedes aflojar la tuerca.",
+    "exampleIt": "Puoi allentare il dado."
   },
   {
     "id": "V019",
     "es": "ya",
     "it": "già",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Ya he terminado.",
+    "exampleIt": "Ho già finito."
   },
   {
     "id": "V020",
     "es": "todavía",
     "it": "ancora",
-    "week": 2
+    "week": 2,
+    "exampleEs": "Todavía no he comido.",
+    "exampleIt": "Non ho ancora mangiato."
   },
   {
     "id": "V021",
     "es": "estantería",
     "it": "scaffale",
-    "week": 3
+    "week": 3,
+    "exampleEs": "El libro está en la estantería.",
+    "exampleIt": "Il libro è sullo scaffale."
   },
   {
     "id": "V022",
@@ -150,85 +184,113 @@
     "id": "V023",
     "es": "alarma",
     "it": "allarme",
-    "week": 3
+    "week": 3,
+    "exampleEs": "Sonó la alarma.",
+    "exampleIt": "È suonato l'allarme."
   },
   {
     "id": "V024",
     "es": "taller",
     "it": "officina",
-    "week": 3
+    "week": 3,
+    "exampleEs": "Mi hermano trabaja en un taller.",
+    "exampleIt": "Mio fratello lavora in un'officina."
   },
   {
     "id": "V025",
     "es": "avería",
     "it": "guasto",
-    "week": 3
+    "week": 3,
+    "exampleEs": "La máquina tiene una avería.",
+    "exampleIt": "La macchina ha un guasto."
   },
   {
     "id": "V026",
     "es": "reparar",
     "it": "riparare",
-    "week": 3
+    "week": 3,
+    "exampleEs": "Van a reparar el coche.",
+    "exampleIt": "Ripareranno l'auto."
   },
   {
     "id": "V027",
     "es": "sensor",
     "it": "sensore",
-    "week": 3
+    "week": 3,
+    "exampleEs": "El sensor mide la temperatura.",
+    "exampleIt": "Il sensore misura la temperatura."
   },
   {
     "id": "V028",
     "es": "de repente",
     "it": "all’improvviso",
-    "week": 3
+    "week": 3,
+    "exampleEs": "De repente empezó a llover.",
+    "exampleIt": "All'improvviso ha iniziato a piovere."
   },
   {
     "id": "V029",
     "es": "volver",
     "it": "tornare",
-    "week": 3
+    "week": 3,
+    "exampleEs": "Quiero volver a casa.",
+    "exampleIt": "Voglio tornare a casa."
   },
   {
     "id": "V030",
     "es": "ayer",
     "it": "ieri",
-    "week": 3
+    "week": 3,
+    "exampleEs": "Ayer fui al cine.",
+    "exampleIt": "Ieri sono andato al cinema."
   },
   {
     "id": "V031",
     "es": "libreta",
     "it": "taccuino",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Escribo las ideas en una libreta.",
+    "exampleIt": "Scrivo le idee in un taccuino."
   },
   {
     "id": "V032",
     "es": "guardar",
     "it": "conservare",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Debemos guardar los documentos.",
+    "exampleIt": "Dobbiamo conservare i documenti."
   },
   {
     "id": "V033",
     "es": "informe",
     "it": "rapporto",
-    "week": 4
+    "week": 4,
+    "exampleEs": "He leído el informe.",
+    "exampleIt": "Ho letto il rapporto."
   },
   {
     "id": "V034",
     "es": "desconocido",
     "it": "sconosciuto",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Me llamó un número desconocido.",
+    "exampleIt": "Mi ha chiamato un numero sconosciuto."
   },
   {
     "id": "V035",
     "es": "broma",
     "it": "scherzo",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Solo era una broma.",
+    "exampleIt": "Era solo uno scherzo."
   },
   {
     "id": "V036",
     "es": "reconocer",
     "it": "riconoscere",
-    "week": 4
+    "week": 4,
+    "exampleEs": "No pude reconocer su voz.",
+    "exampleIt": "Non sono riuscito a riconoscere la sua voce."
   },
   {
     "id": "V037",
@@ -243,49 +305,65 @@
     "id": "V038",
     "es": "antes",
     "it": "prima",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Antes vivía en Madrid.",
+    "exampleIt": "Prima vivevo a Madrid."
   },
   {
     "id": "V039",
     "es": "mientras",
     "it": "mentre",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Escucho música mientras cocino.",
+    "exampleIt": "Ascolto musica mentre cucino."
   },
   {
     "id": "V040",
     "es": "siempre",
     "it": "sempre",
-    "week": 4
+    "week": 4,
+    "exampleEs": "Siempre llego temprano.",
+    "exampleIt": "Arrivo sempre presto."
   },
   {
     "id": "V041",
     "es": "medida",
     "it": "misura",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Comprueba la medida de la pieza.",
+    "exampleIt": "Controlla la misura del pezzo."
   },
   {
     "id": "V042",
     "es": "impresora",
     "it": "stampante",
-    "week": 5
+    "week": 5,
+    "exampleEs": "La impresora no funciona.",
+    "exampleIt": "La stampante non funziona."
   },
   {
     "id": "V043",
     "es": "copia",
     "it": "copia",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Necesito una copia del contrato.",
+    "exampleIt": "Mi serve una copia del contratto."
   },
   {
     "id": "V044",
     "es": "serie",
     "it": "serie",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Anota el número de serie.",
+    "exampleIt": "Annota il numero di serie."
   },
   {
     "id": "V045",
     "es": "holgura",
     "it": "gioco meccanico",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Hay demasiada holgura entre las piezas.",
+    "exampleIt": "C'è troppo gioco tra i pezzi."
   },
   {
     "id": "V046",
@@ -300,37 +378,49 @@
     "id": "V047",
     "es": "sin embargo",
     "it": "tuttavia",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Era difícil; sin embargo, lo conseguimos.",
+    "exampleIt": "Era difficile; tuttavia, ci siamo riusciti."
   },
   {
     "id": "V048",
     "es": "por fin",
     "it": "finalmente",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Por fin hemos llegado.",
+    "exampleIt": "Finalmente siamo arrivati."
   },
   {
     "id": "V049",
     "es": "comparar",
     "it": "confrontare",
-    "week": 5
+    "week": 5,
+    "exampleEs": "Vamos a comparar los resultados.",
+    "exampleIt": "Confronteremo i risultati."
   },
   {
     "id": "V050",
     "es": "debajo de",
     "it": "sotto",
-    "week": 5
+    "week": 5,
+    "exampleEs": "El gato está debajo de la mesa.",
+    "exampleIt": "Il gatto è sotto il tavolo."
   },
   {
     "id": "V051",
     "es": "defecto",
     "it": "difetto",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Hemos encontrado un defecto.",
+    "exampleIt": "Abbiamo trovato un difetto."
   },
   {
     "id": "V052",
     "es": "sustituir",
     "it": "sostituire",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Hay que sustituir el sensor.",
+    "exampleIt": "Bisogna sostituire il sensore."
   },
   {
     "id": "V053",
@@ -345,13 +435,17 @@
     "id": "V054",
     "es": "armario",
     "it": "armadio",
-    "week": 6
+    "week": 6,
+    "exampleEs": "La ropa está en el armario.",
+    "exampleIt": "I vestiti sono nell'armadio."
   },
   {
     "id": "V055",
     "es": "coincidir",
     "it": "coincidere",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Los números deben coincidir.",
+    "exampleIt": "I numeri devono coincidere."
   },
   {
     "id": "V056",
@@ -366,43 +460,57 @@
     "id": "V057",
     "es": "causa",
     "it": "causa",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Buscamos la causa del problema.",
+    "exampleIt": "Cerchiamo la causa del problema."
   },
   {
     "id": "V058",
     "es": "entonces",
     "it": "allora",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Entonces decidimos esperar.",
+    "exampleIt": "Allora abbiamo deciso di aspettare."
   },
   {
     "id": "V059",
     "es": "antes de",
     "it": "prima di",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Lávate las manos antes de comer.",
+    "exampleIt": "Lavati le mani prima di mangiare."
   },
   {
     "id": "V060",
     "es": "diseñar",
     "it": "progettare",
-    "week": 6
+    "week": 6,
+    "exampleEs": "Queremos diseñar una nueva aplicación.",
+    "exampleIt": "Vogliamo progettare una nuova applicazione."
   },
   {
     "id": "V061",
     "es": "viaje",
     "it": "viaggio",
-    "week": 7
+    "week": 7,
+    "exampleEs": "El viaje duró dos horas.",
+    "exampleIt": "Il viaggio è durato due ore."
   },
   {
     "id": "V062",
     "es": "estación",
     "it": "stazione",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Te espero en la estación.",
+    "exampleIt": "Ti aspetto alla stazione."
   },
   {
     "id": "V063",
     "es": "permiso",
     "it": "permesso",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Necesitas permiso para entrar.",
+    "exampleIt": "Ti serve il permesso per entrare."
   },
   {
     "id": "V064",
@@ -417,49 +525,65 @@
     "id": "V065",
     "es": "entrega",
     "it": "consegna",
-    "week": 7
+    "week": 7,
+    "exampleEs": "La entrega está prevista para el lunes.",
+    "exampleIt": "La consegna è prevista per lunedì."
   },
   {
     "id": "V066",
     "es": "prever",
     "it": "prevedere",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Es difícil prever todos los cambios.",
+    "exampleIt": "È difficile prevedere tutti i cambiamenti."
   },
   {
     "id": "V067",
     "es": "planificar",
     "it": "pianificare",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Tenemos que planificar el trabajo.",
+    "exampleIt": "Dobbiamo pianificare il lavoro."
   },
   {
     "id": "V068",
     "es": "próximo",
     "it": "prossimo",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Nos vemos el próximo martes.",
+    "exampleIt": "Ci vediamo martedì prossimo."
   },
   {
     "id": "V069",
     "es": "al llegar",
     "it": "all’arrivo",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Llámame al llegar.",
+    "exampleIt": "Chiamami all'arrivo."
   },
   {
     "id": "V070",
     "es": "aunque",
     "it": "anche se",
-    "week": 7
+    "week": 7,
+    "exampleEs": "Aunque estoy cansado, voy a estudiar.",
+    "exampleIt": "Anche se sono stanco, studierò."
   },
   {
     "id": "V071",
     "es": "aconsejar",
     "it": "consigliare",
-    "week": 8
+    "week": 8,
+    "exampleEs": "¿Qué me puedes aconsejar?",
+    "exampleIt": "Che cosa mi puoi consigliare?"
   },
   {
     "id": "V072",
     "es": "acusar",
     "it": "accusare",
-    "week": 8
+    "week": 8,
+    "exampleEs": "No debemos acusar a nadie sin pruebas.",
+    "exampleIt": "Non dobbiamo accusare nessuno senza prove."
   },
   {
     "id": "V073",
@@ -474,25 +598,33 @@
     "id": "V074",
     "es": "gestión",
     "it": "gestione",
-    "week": 8
+    "week": 8,
+    "exampleEs": "La gestión de documentos es importante.",
+    "exampleIt": "La gestione dei documenti è importante."
   },
   {
     "id": "V075",
     "es": "intencionado",
     "it": "intenzionale",
-    "week": 8
+    "week": 8,
+    "exampleEs": "El daño no fue intencionado.",
+    "exampleIt": "Il danno non è stato intenzionale."
   },
   {
     "id": "V076",
     "es": "preferir",
     "it": "preferire",
-    "week": 8
+    "week": 8,
+    "exampleEs": "Prefiero viajar en tren.",
+    "exampleIt": "Preferisco viaggiare in treno."
   },
   {
     "id": "V077",
     "es": "en lugar de",
     "it": "invece di",
-    "week": 8
+    "week": 8,
+    "exampleEs": "Tomé té en lugar de café.",
+    "exampleIt": "Ho preso il tè invece del caffè."
   },
   {
     "id": "V078",
@@ -507,61 +639,81 @@
     "id": "V079",
     "es": "cerrado",
     "it": "chiuso",
-    "week": 8
+    "week": 8,
+    "exampleEs": "El museo está cerrado.",
+    "exampleIt": "Il museo è chiuso."
   },
   {
     "id": "V080",
     "es": "error",
     "it": "errore",
-    "week": 8
+    "week": 8,
+    "exampleEs": "Todos podemos cometer un error.",
+    "exampleIt": "Tutti possiamo commettere un errore."
   },
   {
     "id": "V081",
     "es": "convocar",
     "it": "convocare",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Van a convocar una reunión.",
+    "exampleIt": "Convocheranno una riunione."
   },
   {
     "id": "V082",
     "es": "culpar",
     "it": "incolpare",
-    "week": 9
+    "week": 9,
+    "exampleEs": "No quiero culpar a mis compañeros.",
+    "exampleIt": "Non voglio incolpare i miei colleghi."
   },
   {
     "id": "V083",
     "es": "castigar",
     "it": "punire",
-    "week": 9
+    "week": 9,
+    "exampleEs": "No se trata de castigar a nadie.",
+    "exampleIt": "Non si tratta di punire nessuno."
   },
   {
     "id": "V084",
     "es": "aprobación",
     "it": "approvazione",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Esperamos la aprobación del proyecto.",
+    "exampleIt": "Aspettiamo l'approvazione del progetto."
   },
   {
     "id": "V085",
     "es": "versión",
     "it": "versione",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Utiliza la última versión.",
+    "exampleIt": "Usa l'ultima versione."
   },
   {
     "id": "V086",
     "es": "asegurar",
     "it": "assicurare",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Te puedo asegurar que es verdad.",
+    "exampleIt": "Ti posso assicurare che è vero."
   },
   {
     "id": "V087",
     "es": "duda",
     "it": "dubbio",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Tengo una duda sobre este ejercicio.",
+    "exampleIt": "Ho un dubbio su questo esercizio."
   },
   {
     "id": "V088",
     "es": "para que",
     "it": "affinché",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Te lo explico para que lo entiendas.",
+    "exampleIt": "Te lo spiego affinché tu lo capisca."
   },
   {
     "id": "V089",
@@ -576,115 +728,153 @@
     "id": "V090",
     "es": "mejora",
     "it": "miglioramento",
-    "week": 9
+    "week": 9,
+    "exampleEs": "Hemos observado una mejora.",
+    "exampleIt": "Abbiamo osservato un miglioramento."
   },
   {
     "id": "V091",
     "es": "registro",
     "it": "registro",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Consulta el registro de incidencias.",
+    "exampleIt": "Consulta il registro delle anomalie."
   },
   {
     "id": "V092",
     "es": "hecho",
     "it": "fatto",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Debemos distinguir los hechos de las opiniones.",
+    "exampleIt": "Dobbiamo distinguere i fatti dalle opinioni."
   },
   {
     "id": "V093",
     "es": "conclusión",
     "it": "conclusione",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Todavía no podemos sacar una conclusión.",
+    "exampleIt": "Non possiamo ancora trarre una conclusione."
   },
   {
     "id": "V094",
     "es": "confesar",
     "it": "confessare",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Decidió confesar su error.",
+    "exampleIt": "Decise di confessare il suo errore."
   },
   {
     "id": "V095",
     "es": "investigar",
     "it": "indagare",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Vamos a investigar lo ocurrido.",
+    "exampleIt": "Indagheremo sull'accaduto."
   },
   {
     "id": "V096",
     "es": "evitar",
     "it": "evitare",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Intentamos evitar los retrasos.",
+    "exampleIt": "Cerchiamo di evitare i ritardi."
   },
   {
     "id": "V097",
     "es": "ocurrir",
     "it": "accadere",
-    "week": 10
+    "week": 10,
+    "exampleEs": "¿Qué puede ocurrir?",
+    "exampleIt": "Che cosa può accadere?"
   },
   {
     "id": "V098",
     "es": "pausa",
     "it": "pausa",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Hacemos una pausa de diez minutos.",
+    "exampleIt": "Facciamo una pausa di dieci minuti."
   },
   {
     "id": "V099",
     "es": "intención",
     "it": "intenzione",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Mi intención es ayudarte.",
+    "exampleIt": "La mia intenzione è aiutarti."
   },
   {
     "id": "V100",
     "es": "proponer",
     "it": "proporre",
-    "week": 10
+    "week": 10,
+    "exampleEs": "Quiero proponer una solución.",
+    "exampleIt": "Voglio proporre una soluzione."
   },
   {
     "id": "V101",
     "es": "implantar",
     "it": "implementare",
-    "week": 11
+    "week": 11,
+    "exampleEs": "La empresa quiere implantar un nuevo sistema.",
+    "exampleIt": "L'azienda vuole implementare un nuovo sistema."
   },
   {
     "id": "V102",
     "es": "responsable",
     "it": "responsabile",
-    "week": 11
+    "week": 11,
+    "exampleEs": "Ella es la responsable del proyecto.",
+    "exampleIt": "Lei è la responsabile del progetto."
   },
   {
     "id": "V103",
     "es": "aliviado",
     "it": "sollevato",
-    "week": 11
+    "week": 11,
+    "exampleEs": "Me siento aliviado después del examen.",
+    "exampleIt": "Mi sento sollevato dopo l'esame."
   },
   {
     "id": "V104",
     "es": "quizá",
     "it": "forse",
-    "week": 11
+    "week": 11,
+    "exampleEs": "Quizá llegue un poco tarde.",
+    "exampleIt": "Forse arriverò un po' tardi."
   },
   {
     "id": "V105",
     "es": "trazabilidad",
     "it": "tracciabilità",
-    "week": 11
+    "week": 11,
+    "exampleEs": "El código permite garantizar la trazabilidad.",
+    "exampleIt": "Il codice permette di garantire la tracciabilità."
   },
   {
     "id": "V106",
     "es": "acción correctiva",
     "it": "azione correttiva",
-    "week": 11
+    "week": 11,
+    "exampleEs": "Evaluamos la eficacia de la acción correctiva.",
+    "exampleIt": "Valutiamo l'efficacia dell'azione correttiva."
   },
   {
     "id": "V107",
     "es": "riesgo",
     "it": "rischio",
-    "week": 11
+    "week": 11,
+    "exampleEs": "Debemos evaluar el riesgo.",
+    "exampleIt": "Dobbiamo valutare il rischio."
   },
   {
     "id": "V108",
     "es": "requisito",
     "it": "requisito",
-    "week": 11
+    "week": 11,
+    "exampleEs": "Este requisito es obligatorio.",
+    "exampleIt": "Questo requisito è obbligatorio."
   },
   {
     "id": "V109",
@@ -699,7 +889,9 @@
     "id": "V110",
     "es": "detectar",
     "it": "rilevare",
-    "week": 11
+    "week": 11,
+    "exampleEs": "El sistema permite detectar errores.",
+    "exampleIt": "Il sistema permette di rilevare errori."
   },
   {
     "id": "V111",
@@ -714,37 +906,49 @@
     "id": "V112",
     "es": "satisfecho",
     "it": "soddisfatto",
-    "week": 12
+    "week": 12,
+    "exampleEs": "Estoy satisfecho con el resultado.",
+    "exampleIt": "Sono soddisfatto del risultato."
   },
   {
     "id": "V113",
     "es": "delito",
     "it": "reato",
-    "week": 12
+    "week": 12,
+    "exampleEs": "Robar es un delito.",
+    "exampleIt": "Rubare è un reato."
   },
   {
     "id": "V114",
     "es": "resultado",
     "it": "risultato",
-    "week": 12
+    "week": 12,
+    "exampleEs": "El resultado ha sido positivo.",
+    "exampleIt": "Il risultato è stato positivo."
   },
   {
     "id": "V115",
     "es": "seguimiento",
     "it": "monitoraggio",
-    "week": 12
+    "week": 12,
+    "exampleEs": "Hacemos un seguimiento de las acciones.",
+    "exampleIt": "Monitoriamo le azioni."
   },
   {
     "id": "V116",
     "es": "auditoría",
     "it": "audit",
-    "week": 12
+    "week": 12,
+    "exampleEs": "Mañana tenemos una auditoría interna.",
+    "exampleIt": "Domani abbiamo un audit interno."
   },
   {
     "id": "V117",
     "es": "hallazgo",
     "it": "rilievo",
-    "week": 12
+    "week": 12,
+    "exampleEs": "El auditor documentó el hallazgo.",
+    "exampleIt": "L'auditor ha documentato il rilievo."
   },
   {
     "id": "V118",
@@ -759,13 +963,17 @@
     "id": "V119",
     "es": "por lo tanto",
     "it": "pertanto",
-    "week": 12
+    "week": 12,
+    "exampleEs": "No hay trenes; por lo tanto, iremos en autobús.",
+    "exampleIt": "Non ci sono treni; pertanto, andremo in autobus."
   },
   {
     "id": "V120",
     "es": "de hecho",
     "it": "infatti",
-    "week": 12
+    "week": 12,
+    "exampleEs": "Me gusta leer; de hecho, leo todos los días.",
+    "exampleIt": "Mi piace leggere; infatti, leggo tutti i giorni."
   },
   {
     "id": "V121",
