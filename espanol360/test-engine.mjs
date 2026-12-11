@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {grade,recordAttempt,dueReviews,validateCourse,progressStore} from './engine.mjs';
-import {validatePackage,installPackage} from './import.mjs';
+import {validatePackage,installPackage,readImported,readBackup,restoreBackup} from './import.mjs';
 const names=['lezioni','esercizi','vocaboli','grammatica','romanzo','verbos'];
 const data=Object.fromEntries(await Promise.all(names.map(async n=>[n,JSON.parse(await readFile(new URL(n+'.json',import.meta.url),'utf8'))])));
 validateCourse(data);validatePackage({schemaVersion:1,content:data});
@@ -20,3 +20,13 @@ assert.equal(m.size,1);
 installPackage('a',{schemaVersion:1,content:data},data,storage);
 assert.equal(m.size,3);
 console.log('Spanish engine and package checks passed');
+
+const changed=JSON.parse(JSON.stringify(data));changed.lezioni[0].title+=' (test)';
+installPackage('a',{schemaVersion:1,content:changed},data,storage);
+assert.equal(readImported('a',storage).lezioni[0].title,changed.lezioni[0].title);
+assert.equal(readBackup('a',storage).lezioni[0].title,data.lezioni[0].title);
+assert.equal(restoreBackup('a',changed,storage).lezioni[0].title,data.lezioni[0].title);
+assert.equal(readBackup('a',storage).lezioni[0].title,changed.lezioni[0].title);
+assert.equal(progressStore('a',storage).read().lessons.L1,true);
+assert.throws(()=>restoreBackup('b',data,storage));
+console.log('Backup restoration checks passed');
