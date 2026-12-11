@@ -17,7 +17,7 @@ export function recordAttempt(previous={}, outcome, helpUsed=false, now=Date.now
   const old=Number.isInteger(previous.stage)?Math.max(-1,Math.min(4,previous.stage)):-1;
   const stage=success&&!helpUsed?Math.min(old+1,4):0;
   const date=new Date(now);date.setDate(date.getDate()+reviewIntervals[stage]);
-  return {stage,due:date.getTime(),attempts:(previous.attempts||0)+1,errors:(previous.errors||0)+(success?0:1),helps:(previous.helps||0)+(helpUsed?1:0),lastOutcome:outcome};
+  return {stage,due:date.getTime(),attempts:(previous.attempts||0)+1,errors:(previous.errors||0)+(success?0:1),helps:(previous.helps||0)+(helpUsed?1:0),lastOutcome:outcome,updatedAt:now};
 }
 export function dueReviews(progress,now=Date.now()) {
   return Object.entries(progress||{}).filter(([,v])=>v.due<=now).sort((a,b)=>(b[1].errors||0)-(a[1].errors||0)||a[1].due-b[1].due).map(([id])=>id);
