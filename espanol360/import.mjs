@@ -25,3 +25,6 @@ export function installPackage(uid,pkg,previous,storage=localStorage){
  return data;
 }
 export function downloadPackage(data){const url=URL.createObjectURL(new Blob([JSON.stringify(exportPackage(data),null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='espanol360-contenuti.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+
+export function readBackup(uid,storage=localStorage){const raw=storage.getItem(key(uid)+'.backup');return raw?validatePackage(JSON.parse(raw)):null;}
+export function restoreBackup(uid,current,storage=localStorage){const backup=readBackup(uid,storage);if(!backup)throw Error('Nessuna copia disponibile.');const previous=JSON.stringify(exportPackage(current));storage.setItem(key(uid),JSON.stringify(exportPackage(backup)));try{storage.setItem(key(uid)+'.backup',previous);}catch{}return backup;}
