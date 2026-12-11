@@ -25,6 +25,13 @@ try{
  await page.getByRole('textbox',{name:'¿Cuándo empieza el nuevo horario?'}).fill('En abril.');
  await page.getByRole('button',{name:'Mostra modello e autovaluta'}).first().click();
  await page.getByText('¿Cuándo empieza el nuevo horario? — En abril.',{exact:true}).waitFor();
+ await page.context().setOffline(true);
+ if(width<=760)await page.getByRole('button',{name:'Menu corso',exact:true}).click();
+ await page.getByRole('button',{name:'Romanzo',exact:true}).click();
+ await page.getByRole('heading',{name:'Romanzo bilingue'}).waitFor();
+ await page.getByRole('button',{name:'Salva segnalibro',exact:true}).click();
+ await page.getByRole('button',{name:'Segnalibro salvato',exact:true}).waitFor();
+ assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('qualitylibrary.espanol360.v1.'+encodeURIComponent('synthetic-test'))||'{}').bookmark||null).catch(()=>null)===null,false);
  await page.close();
  }
 }finally{await browser.close();}
