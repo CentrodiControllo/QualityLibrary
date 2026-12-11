@@ -3489,10 +3489,10 @@
   },
   {
     "id": "V435",
-    "es": "turno de espera",
-    "it": "turno di attesa",
-    "exampleEs": "Espera a que llegue tu turno de espera.",
-    "exampleIt": "Aspetta che arrivi il tuo turno.",
+    "es": "esperar el turno",
+    "it": "aspettare il proprio turno",
+    "exampleEs": "Hay que esperar el turno.",
+    "exampleIt": "Bisogna aspettare il proprio turno.",
     "week": 4
   },
   {
@@ -4722,7 +4722,7 @@
   {
     "id": "V589",
     "es": "siquiera",
-    "it": "almeno; neppure in frasi negative",
+    "it": "almeno; perfino (ni siquiera: neppure)",
     "exampleEs": "Ni siquiera me llamó.",
     "exampleIt": "Non mi ha neppure chiamato.",
     "week": 8
@@ -5938,7 +5938,7 @@
   {
     "id": "V741",
     "es": "avergonzado",
-    "it": "imbarazzato; vergognoso",
+    "it": "imbarazzato; che si vergogna",
     "exampleEs": "Se sintió avergonzado por su error.",
     "exampleIt": "Si è sentito in imbarazzo per il suo errore.",
     "week": 7
@@ -5946,7 +5946,7 @@
   {
     "id": "V742",
     "es": "constipado",
-    "it": "raffreddato",
+    "it": "raffreddato (uso comune in Spagna)",
     "exampleEs": "Estoy constipado desde ayer.",
     "exampleIt": "Sono raffreddato da ieri.",
     "week": 7
@@ -5954,9 +5954,9 @@
   {
     "id": "V743",
     "es": "éxito rotundo",
-    "it": "successo completo",
+    "it": "successo clamoroso; pieno successo",
     "exampleEs": "La iniciativa fue un éxito rotundo.",
-    "exampleIt": "L'iniziativa è stata un successo completo.",
+    "exampleIt": "L'iniziativa è stata un pieno successo.",
     "week": 7
   },
   {
