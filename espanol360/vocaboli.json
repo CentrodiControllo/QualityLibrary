@@ -2686,5 +2686,485 @@
     "exampleEs": "Nunca me aburro leyendo.",
     "exampleIt": "Non mi annoio mai leggendo.",
     "week": 12
+  },
+  {
+    "id": "V361",
+    "es": "ayuntamiento",
+    "it": "municipio",
+    "exampleEs": "El ayuntamiento está cerca.",
+    "exampleIt": "Il municipio è vicino.",
+    "week": 3
+  },
+  {
+    "id": "V362",
+    "es": "comisaría",
+    "it": "commissariato",
+    "exampleEs": "Fuimos a la comisaría.",
+    "exampleIt": "Siamo andati al commissariato.",
+    "week": 3
+  },
+  {
+    "id": "V363",
+    "es": "embajada",
+    "it": "ambasciata",
+    "exampleEs": "Llamé a la embajada.",
+    "exampleIt": "Ho chiamato l'ambasciata.",
+    "week": 3
+  },
+  {
+    "id": "V364",
+    "es": "consulado",
+    "it": "consolato",
+    "exampleEs": "Tengo cita en el consulado.",
+    "exampleIt": "Ho un appuntamento al consolato.",
+    "week": 3
+  },
+  {
+    "id": "V365",
+    "es": "trámite",
+    "it": "pratica burocratica",
+    "exampleEs": "El trámite es sencillo.",
+    "exampleIt": "La pratica è semplice.",
+    "week": 3
+  },
+  {
+    "id": "V366",
+    "es": "solicitud",
+    "it": "domanda; richiesta",
+    "exampleEs": "Rellena la solicitud.",
+    "exampleIt": "Compila la domanda.",
+    "week": 3
+  },
+  {
+    "id": "V367",
+    "es": "formulario",
+    "it": "modulo",
+    "exampleEs": "Firma el formulario.",
+    "exampleIt": "Firma il modulo.",
+    "week": 4
+  },
+  {
+    "id": "V368",
+    "es": "rellenar",
+    "it": "compilare; riempire",
+    "exampleEs": "Hay que rellenar este impreso.",
+    "exampleIt": "Bisogna compilare questo modulo.",
+    "week": 4
+  },
+  {
+    "id": "V369",
+    "es": "firma",
+    "it": "firma",
+    "exampleEs": "Falta tu firma.",
+    "exampleIt": "Manca la tua firma.",
+    "week": 4
+  },
+  {
+    "id": "V370",
+    "es": "sello",
+    "it": "timbro; francobollo",
+    "exampleEs": "El documento lleva un sello.",
+    "exampleIt": "Il documento ha un timbro.",
+    "week": 4
+  },
+  {
+    "id": "V371",
+    "es": "vigente",
+    "it": "in vigore; valido",
+    "exampleEs": "El permiso sigue vigente.",
+    "exampleIt": "Il permesso è ancora valido.",
+    "week": 4
+  },
+  {
+    "id": "V372",
+    "es": "caducar",
+    "it": "scadere",
+    "exampleEs": "Mi pasaporte caduca en junio.",
+    "exampleIt": "Il mio passaporto scade a giugno.",
+    "week": 4
+  },
+  {
+    "id": "V373",
+    "es": "renovar",
+    "it": "rinnovare",
+    "exampleEs": "Tengo que renovar el permiso.",
+    "exampleIt": "Devo rinnovare il permesso.",
+    "week": 5
+  },
+  {
+    "id": "V374",
+    "es": "certificado",
+    "it": "certificato",
+    "exampleEs": "Necesito un certificado.",
+    "exampleIt": "Mi serve un certificato.",
+    "week": 5
+  },
+  {
+    "id": "V375",
+    "es": "justificante",
+    "it": "giustificativo; attestazione",
+    "exampleEs": "Pide un justificante de pago.",
+    "exampleIt": "Chiedi un'attestazione di pagamento.",
+    "week": 5
+  },
+  {
+    "id": "V376",
+    "es": "denuncia",
+    "it": "denuncia",
+    "exampleEs": "Presentó una denuncia.",
+    "exampleIt": "Ha presentato una denuncia.",
+    "week": 5
+  },
+  {
+    "id": "V377",
+    "es": "reclamación",
+    "it": "reclamo",
+    "exampleEs": "Quiero presentar una reclamación.",
+    "exampleIt": "Voglio presentare un reclamo.",
+    "week": 5
+  },
+  {
+    "id": "V378",
+    "es": "queja",
+    "it": "lamentela",
+    "exampleEs": "Recibimos una queja.",
+    "exampleIt": "Abbiamo ricevuto una lamentela.",
+    "week": 5
+  },
+  {
+    "id": "V379",
+    "es": "atención al cliente",
+    "it": "assistenza clienti",
+    "exampleEs": "Llama a atención al cliente.",
+    "exampleIt": "Chiama l'assistenza clienti.",
+    "week": 6
+  },
+  {
+    "id": "V380",
+    "es": "averiado",
+    "it": "guasto",
+    "exampleEs": "El ascensor está averiado.",
+    "exampleIt": "L'ascensore è guasto.",
+    "week": 6
+  },
+  {
+    "id": "V381",
+    "es": "alquiler",
+    "it": "affitto; noleggio",
+    "exampleEs": "El alquiler incluye los gastos.",
+    "exampleIt": "L'affitto include le spese.",
+    "week": 6
+  },
+  {
+    "id": "V382",
+    "es": "fianza",
+    "it": "deposito cauzionale",
+    "exampleEs": "Hay que pagar una fianza.",
+    "exampleIt": "Bisogna pagare una cauzione.",
+    "week": 6
+  },
+  {
+    "id": "V383",
+    "es": "inquilino",
+    "it": "inquilino",
+    "exampleEs": "El inquilino paga cada mes.",
+    "exampleIt": "L'inquilino paga ogni mese.",
+    "week": 6
+  },
+  {
+    "id": "V384",
+    "es": "propietario",
+    "it": "proprietario",
+    "exampleEs": "Habla con el propietario.",
+    "exampleIt": "Parla con il proprietario.",
+    "week": 6
+  },
+  {
+    "id": "V385",
+    "es": "mudanza",
+    "it": "trasloco",
+    "exampleEs": "La mudanza será el sábado.",
+    "exampleIt": "Il trasloco sarà sabato.",
+    "week": 7
+  },
+  {
+    "id": "V386",
+    "es": "barrio",
+    "it": "quartiere",
+    "exampleEs": "Conozco bien este barrio.",
+    "exampleIt": "Conosco bene questo quartiere.",
+    "week": 7
+  },
+  {
+    "id": "V387",
+    "es": "afueras",
+    "it": "periferia; dintorni",
+    "exampleEs": "Vive en las afueras.",
+    "exampleIt": "Vive in periferia.",
+    "week": 7
+  },
+  {
+    "id": "V388",
+    "es": "casco antiguo",
+    "it": "centro storico",
+    "exampleEs": "Visitamos el casco antiguo.",
+    "exampleIt": "Visitiamo il centro storico.",
+    "week": 7
+  },
+  {
+    "id": "V389",
+    "es": "peatón",
+    "it": "pedone",
+    "exampleEs": "Respeta a los peatones.",
+    "exampleIt": "Rispetta i pedoni.",
+    "week": 7
+  },
+  {
+    "id": "V390",
+    "es": "rotonda",
+    "it": "rotatoria",
+    "exampleEs": "Toma la segunda salida de la rotonda.",
+    "exampleIt": "Prendi la seconda uscita della rotatoria.",
+    "week": 7
+  },
+  {
+    "id": "V391",
+    "es": "autopista",
+    "it": "autostrada",
+    "exampleEs": "Vamos por la autopista.",
+    "exampleIt": "Andiamo per l'autostrada.",
+    "week": 8
+  },
+  {
+    "id": "V392",
+    "es": "peaje",
+    "it": "pedaggio",
+    "exampleEs": "Pagamos el peaje.",
+    "exampleIt": "Paghiamo il pedaggio.",
+    "week": 8
+  },
+  {
+    "id": "V393",
+    "es": "gasolinera",
+    "it": "distributore di carburante",
+    "exampleEs": "Busca una gasolinera.",
+    "exampleIt": "Cerca un distributore.",
+    "week": 8
+  },
+  {
+    "id": "V394",
+    "es": "aparcamiento",
+    "it": "parcheggio",
+    "exampleEs": "El aparcamiento está lleno.",
+    "exampleIt": "Il parcheggio è pieno.",
+    "week": 8
+  },
+  {
+    "id": "V395",
+    "es": "aparcar",
+    "it": "parcheggiare",
+    "exampleEs": "No se puede aparcar aquí.",
+    "exampleIt": "Non si può parcheggiare qui.",
+    "week": 8
+  },
+  {
+    "id": "V396",
+    "es": "carné de conducir",
+    "it": "patente di guida",
+    "exampleEs": "Lleva el carné de conducir.",
+    "exampleIt": "Porta la patente di guida.",
+    "week": 8
+  },
+  {
+    "id": "V397",
+    "es": "transbordo",
+    "it": "cambio di mezzo",
+    "exampleEs": "Hay que hacer un transbordo.",
+    "exampleIt": "Bisogna cambiare mezzo.",
+    "week": 9
+  },
+  {
+    "id": "V398",
+    "es": "ida y vuelta",
+    "it": "andata e ritorno",
+    "exampleEs": "Quiero un billete de ida y vuelta.",
+    "exampleIt": "Voglio un biglietto di andata e ritorno.",
+    "week": 9
+  },
+  {
+    "id": "V399",
+    "es": "destino",
+    "it": "destinazione; destino",
+    "exampleEs": "¿Cuál es tu destino?",
+    "exampleIt": "Qual è la tua destinazione?",
+    "week": 9
+  },
+  {
+    "id": "V400",
+    "es": "salida",
+    "it": "uscita; partenza",
+    "exampleEs": "La salida está a la izquierda.",
+    "exampleIt": "L'uscita è a sinistra.",
+    "week": 9
+  },
+  {
+    "id": "V401",
+    "es": "llegada",
+    "it": "arrivo",
+    "exampleEs": "La llegada está prevista a las diez.",
+    "exampleIt": "L'arrivo è previsto alle dieci.",
+    "week": 9
+  },
+  {
+    "id": "V402",
+    "es": "embarque",
+    "it": "imbarco",
+    "exampleEs": "El embarque empieza pronto.",
+    "exampleIt": "L'imbarco inizia tra poco.",
+    "week": 9
+  },
+  {
+    "id": "V403",
+    "es": "aduana",
+    "it": "dogana",
+    "exampleEs": "Pasamos por la aduana.",
+    "exampleIt": "Passiamo per la dogana.",
+    "week": 10
+  },
+  {
+    "id": "V404",
+    "es": "facturar",
+    "it": "imbarcare il bagaglio; fatturare",
+    "exampleEs": "Tengo que facturar la maleta.",
+    "exampleIt": "Devo imbarcare la valigia.",
+    "week": 10
+  },
+  {
+    "id": "V405",
+    "es": "maleta",
+    "it": "valigia",
+    "exampleEs": "Prepara la maleta.",
+    "exampleIt": "Prepara la valigia.",
+    "week": 10
+  },
+  {
+    "id": "V406",
+    "es": "mochila",
+    "it": "zaino",
+    "exampleEs": "Llevo agua en la mochila.",
+    "exampleIt": "Porto dell'acqua nello zaino.",
+    "week": 10
+  },
+  {
+    "id": "V407",
+    "es": "reserva",
+    "it": "prenotazione; riserva",
+    "exampleEs": "Tengo una reserva a mi nombre.",
+    "exampleIt": "Ho una prenotazione a mio nome.",
+    "week": 10
+  },
+  {
+    "id": "V408",
+    "es": "recepción",
+    "it": "reception; ricevimento",
+    "exampleEs": "Deja la llave en recepción.",
+    "exampleIt": "Lascia la chiave alla reception.",
+    "week": 10
+  },
+  {
+    "id": "V409",
+    "es": "habitación",
+    "it": "camera; stanza",
+    "exampleEs": "La habitación tiene vistas al mar.",
+    "exampleIt": "La camera ha vista sul mare.",
+    "week": 11
+  },
+  {
+    "id": "V410",
+    "es": "huésped",
+    "it": "ospite",
+    "exampleEs": "El hotel tiene muchos huéspedes.",
+    "exampleIt": "L'hotel ha molti ospiti.",
+    "week": 11
+  },
+  {
+    "id": "V411",
+    "es": "estancia",
+    "it": "soggiorno; permanenza",
+    "exampleEs": "Disfrutamos de nuestra estancia.",
+    "exampleIt": "Ci siamo goduti il soggiorno.",
+    "week": 11
+  },
+  {
+    "id": "V412",
+    "es": "cancelar",
+    "it": "annullare",
+    "exampleEs": "Necesito cancelar la reserva.",
+    "exampleIt": "Devo annullare la prenotazione.",
+    "week": 11
+  },
+  {
+    "id": "V413",
+    "es": "disponible",
+    "it": "disponibile",
+    "exampleEs": "¿Hay habitaciones disponibles?",
+    "exampleIt": "Ci sono camere disponibili?",
+    "week": 11
+  },
+  {
+    "id": "V414",
+    "es": "incluido",
+    "it": "incluso",
+    "exampleEs": "El desayuno está incluido.",
+    "exampleIt": "La colazione è inclusa.",
+    "week": 11
+  },
+  {
+    "id": "V415",
+    "es": "excursión",
+    "it": "escursione; gita",
+    "exampleEs": "Hicimos una excursión a Toledo.",
+    "exampleIt": "Abbiamo fatto una gita a Toledo.",
+    "week": 12
+  },
+  {
+    "id": "V416",
+    "es": "guía",
+    "it": "guida",
+    "exampleEs": "La guía nos explicó la historia.",
+    "exampleIt": "La guida ci ha spiegato la storia.",
+    "week": 12
+  },
+  {
+    "id": "V417",
+    "es": "folleto",
+    "it": "opuscolo",
+    "exampleEs": "Cogí un folleto turístico.",
+    "exampleIt": "Ho preso un opuscolo turistico.",
+    "week": 12
+  },
+  {
+    "id": "V418",
+    "es": "mapa",
+    "it": "mappa",
+    "exampleEs": "Consulta el mapa.",
+    "exampleIt": "Consulta la mappa.",
+    "week": 12
+  },
+  {
+    "id": "V419",
+    "es": "perderse",
+    "it": "perdersi",
+    "exampleEs": "Nos perdimos en el centro.",
+    "exampleIt": "Ci siamo persi in centro.",
+    "week": 12
+  },
+  {
+    "id": "V420",
+    "es": "cercano",
+    "it": "vicino",
+    "exampleEs": "Hay un pueblo cercano.",
+    "exampleIt": "C'è un paese vicino.",
+    "week": 12
   }
 ]
