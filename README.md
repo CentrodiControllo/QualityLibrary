@@ -96,3 +96,22 @@ La Biblioteca si apre a copertine e raggruppa i documenti per categoria. Le cate
 La vista iniziale della Biblioteca mostra le categorie affiancate, con i file e le copertine impilati verticalmente dentro ciascun riquadro. L'ordine iniziale parte da Auditor e HTML. In **Personalizza → Disposizione della Biblioteca** si possono riordinare i riquadri e scegliere il numero di colonne. Per ogni nuovo documento si deve selezionare una categoria esistente, crearne una o scegliere esplicitamente **Senza categoria**. La destinazione fisica dei file è Drive → Quality Library → Documenti.
 
 Il lettore ha i pulsanti Precedente e Successiva nella barra in alto e i pannelli Comandi e Appunti sul lato sinistro. Documento e barra laterale scorrono separatamente. Su telefoni stretti i pannelli sono fissati sotto il documento. La barra superiore della Biblioteca include l'accesso Firebase e il pulsante Esci.
+
+## Español 360° — integrazione Academy (sviluppo, 11 dicembre 2026)
+
+**Stato:** non pubblicato. Backup del codice: `backup-pre-espanol360-20261211`. Ramo di lavoro: `sviluppo-espanol360`.
+
+### Scheda tecnica
+Modulo integrato in Academy, accessibile con la sessione Quality Library. Contenuti statici separati dal motore nella cartella `espanol360/`: 72 lezioni, 1160 esercizi, 800 vocaboli, 12 unità grammaticali, 12 capitoli bilingui e 100 verbi con 13 tempi. Percorso A2–B1, senza garanzia di certificazione. Motore `engine.mjs`, interfaccia `ui.mjs`, importazione `import.mjs`, sincronizzazione `sync.mjs`. Progressi locali per UID; sincronizzazione predisposta su `libraries/{uid}/spanishProgress/espanol360`, soggetta alle regole Firestore effettive. I pacchetti importati e la posizione nella sessione sono locali al dispositivo.
+
+### Manuale utente
+Aprire Academy > Español 360°. Selezionare Lezione quotidiana, Allenamento rapido, Romanzo, Vocabolario, Grammatica, Coniugazioni o Progressi. Gli esercizi aperti prevedono autovalutazione. Il lettore offre traduzione, segnalibro, carattere, tema e velocità della voce; la voce dipende dal dispositivo. Su schermi stretti aprire Menu corso o Supporto. Per riprendere una sessione selezionare la stessa sequenza di esercizi.
+
+### Manuale amministratore
+Gestione contenuti permette di esportare un pacchetto JSON schemaVersion 1 e importarne uno completo dopo anteprima e conferma. Gli ID esistenti devono rimanere stabili. La copia precedente è salvata localmente; il ripristino da interfaccia non è ancora implementato. Conservare una copia esportata separata. Non pubblicare dati personali o riservati nel repository. Non cambiare le regole Firestore senza verifica dell'isolamento per UID.
+
+### Registro e collaudo
+- Contenuti originali conservati in `espanol360/originali/`; ampliamenti e correzioni linguistiche parziali nei file attivi.
+- Verificati conteggi, riferimenti, duplicati e campi obbligatori; nessuna anomalia rilevata nei controlli eseguiti.
+- GitHub Actions run 48832955900: test motore, sintassi e prova Chromium isolata a 1440, 720 e 390 px superati. Non equivale a collaudo integrale dell'app o a verifica su dispositivo fisico.
+- Da completare: verifica ultima revisione, integrazione Academy completa, Firebase reale e regole, ripristino importazione, revisione didattica indipendente, prova offline e Fold, autorizzazione alla pubblicazione.
