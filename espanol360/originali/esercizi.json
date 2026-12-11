@@ -1,0 +1,5382 @@
+[
+  {
+    "id": "E01-1-0001",
+    "type": "translation",
+    "prompt": "plano",
+    "answers": [
+      "disegno tecnico"
+    ],
+    "direction": "es-it",
+    "vocabId": "V004"
+  },
+  {
+    "id": "E01-1-0002",
+    "type": "translation",
+    "prompt": "buttare",
+    "answers": [
+      "tirar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V005"
+  },
+  {
+    "id": "E01-1-0003",
+    "type": "translation",
+    "prompt": "turno",
+    "answers": [
+      "turno"
+    ],
+    "direction": "es-it",
+    "vocabId": "V006"
+  },
+  {
+    "id": "E01-1-0004",
+    "type": "cloze",
+    "prompt": "Cada día yo ___ (ir) al trabajo.",
+    "answers": [
+      "voy"
+    ],
+    "explanationIt": "Ir è irregolare alla prima persona.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-1-0005",
+    "type": "cloze",
+    "prompt": "El acero ___ (ser) un material resistente.",
+    "answers": [
+      "es"
+    ],
+    "explanationIt": "Caratteristica.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-1-0006",
+    "type": "comprehension",
+    "prompt": "¿Qué encuentra Pablo en su mesa?",
+    "referenceAnswer": "Una carpeta gris con el número 47.",
+    "grading": "self",
+    "chapterId": "C01"
+  },
+  {
+    "id": "E01-2-0007",
+    "type": "translation",
+    "prompt": "montaggio",
+    "answers": [
+      "montaje"
+    ],
+    "direction": "it-es",
+    "vocabId": "V007"
+  },
+  {
+    "id": "E01-2-0008",
+    "type": "translation",
+    "prompt": "pieza",
+    "answers": [
+      "pezzo"
+    ],
+    "direction": "es-it",
+    "vocabId": "V008"
+  },
+  {
+    "id": "E01-2-0009",
+    "type": "translation",
+    "prompt": "da (tempo)",
+    "answers": [
+      "desde hace"
+    ],
+    "direction": "it-es",
+    "vocabId": "V009"
+  },
+  {
+    "id": "E01-2-0010",
+    "type": "cloze",
+    "prompt": "La máquina ___ (estar) apagada ahora.",
+    "answers": [
+      "está"
+    ],
+    "explanationIt": "Stato attuale.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-2-0011",
+    "type": "cloze",
+    "prompt": "Yo ___ (hacer) el control cada mañana.",
+    "answers": [
+      "hago"
+    ],
+    "explanationIt": "Prima persona irregolare.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-2-0012",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "resistente.",
+      "material",
+      "un",
+      "es",
+      "acero",
+      "El"
+    ],
+    "answers": [
+      "El acero es un material resistente."
+    ],
+    "explanationIt": "Caratteristica."
+  },
+  {
+    "id": "E01-3-0013",
+    "type": "translation",
+    "prompt": "junto a",
+    "answers": [
+      "accanto a"
+    ],
+    "direction": "es-it",
+    "vocabId": "V010"
+  },
+  {
+    "id": "E01-3-0014",
+    "type": "translation",
+    "prompt": "alzarsi",
+    "answers": [
+      "levantarse"
+    ],
+    "direction": "it-es",
+    "vocabId": "V001"
+  },
+  {
+    "id": "E01-3-0015",
+    "type": "translation",
+    "prompt": "puesto",
+    "answers": [
+      "posto di lavoro"
+    ],
+    "direction": "es-it",
+    "vocabId": "V002"
+  },
+  {
+    "id": "E01-3-0016",
+    "type": "cloze",
+    "prompt": "Nosotros ___ (tener) dos turnos.",
+    "answers": [
+      "tenemos"
+    ],
+    "explanationIt": "Presente di tener.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-3-0017",
+    "type": "cloze",
+    "prompt": "Ellos ___ (conocer) el proceso.",
+    "answers": [
+      "conocen"
+    ],
+    "explanationIt": "Presente plurale.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-3-0018",
+    "type": "cloze",
+    "prompt": "Pablo está nervioso; ___, acepta el puesto.",
+    "answers": [
+      "sin embargo"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: sin embargo. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E01-4-0019",
+    "type": "translation",
+    "prompt": "cartella",
+    "answers": [
+      "carpeta"
+    ],
+    "direction": "it-es",
+    "vocabId": "V003"
+  },
+  {
+    "id": "E01-4-0020",
+    "type": "translation",
+    "prompt": "plano",
+    "answers": [
+      "disegno tecnico"
+    ],
+    "direction": "es-it",
+    "vocabId": "V004"
+  },
+  {
+    "id": "E01-4-0021",
+    "type": "translation",
+    "prompt": "buttare",
+    "answers": [
+      "tirar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V005"
+  },
+  {
+    "id": "E01-4-0022",
+    "type": "cloze",
+    "prompt": "El acero ___ (ser) un material resistente.",
+    "answers": [
+      "es"
+    ],
+    "explanationIt": "Caratteristica.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-4-0023",
+    "type": "cloze",
+    "prompt": "Cada día yo ___ (ir) al trabajo.",
+    "answers": [
+      "voy"
+    ],
+    "explanationIt": "Ir è irregolare alla prima persona.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-4-0024",
+    "type": "writing",
+    "prompt": "Explica cómo compruebas una pieza.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E01-5-0025",
+    "type": "translation",
+    "prompt": "turno",
+    "answers": [
+      "turno"
+    ],
+    "direction": "es-it",
+    "vocabId": "V006"
+  },
+  {
+    "id": "E01-5-0026",
+    "type": "translation",
+    "prompt": "montaggio",
+    "answers": [
+      "montaje"
+    ],
+    "direction": "it-es",
+    "vocabId": "V007"
+  },
+  {
+    "id": "E01-5-0027",
+    "type": "translation",
+    "prompt": "pieza",
+    "answers": [
+      "pezzo"
+    ],
+    "direction": "es-it",
+    "vocabId": "V008"
+  },
+  {
+    "id": "E01-5-0028",
+    "type": "cloze",
+    "prompt": "Yo ___ (hacer) el control cada mañana.",
+    "answers": [
+      "hago"
+    ],
+    "explanationIt": "Prima persona irregolare.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-5-0029",
+    "type": "cloze",
+    "prompt": "La máquina ___ (estar) apagada ahora.",
+    "answers": [
+      "está"
+    ],
+    "explanationIt": "Stato attuale.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-5-0030",
+    "type": "dictation",
+    "audioText": "Pablo trabaja en una fábrica desde hace veinte años.",
+    "answers": [
+      "Pablo trabaja en una fábrica desde hace veinte años."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E01-5-0031",
+    "type": "writing",
+    "prompt": "Describe tu rutina antes de ir al trabajo.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E01-6-0032",
+    "type": "translation",
+    "prompt": "da (tempo)",
+    "answers": [
+      "desde hace"
+    ],
+    "direction": "it-es",
+    "vocabId": "V009"
+  },
+  {
+    "id": "E01-6-0033",
+    "type": "translation",
+    "prompt": "junto a",
+    "answers": [
+      "accanto a"
+    ],
+    "direction": "es-it",
+    "vocabId": "V010"
+  },
+  {
+    "id": "E01-6-0034",
+    "type": "translation",
+    "prompt": "alzarsi",
+    "answers": [
+      "levantarse"
+    ],
+    "direction": "it-es",
+    "vocabId": "V001"
+  },
+  {
+    "id": "E01-6-0035",
+    "type": "cloze",
+    "prompt": "Ellos ___ (conocer) el proceso.",
+    "answers": [
+      "conocen"
+    ],
+    "explanationIt": "Presente plurale.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-6-0036",
+    "type": "cloze",
+    "prompt": "Nosotros ___ (tener) dos turnos.",
+    "answers": [
+      "tenemos"
+    ],
+    "explanationIt": "Presente di tener.",
+    "grammarId": "G01",
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+  },
+  {
+    "id": "E01-6-0037",
+    "type": "comprehension",
+    "prompt": "¿Qué encuentra Pablo en su mesa?",
+    "referenceAnswer": "Una carpeta gris con el número 47.",
+    "grading": "self",
+    "chapterId": "C01"
+  },
+  {
+    "id": "E01-6-0038",
+    "type": "writing",
+    "prompt": "Describe tu rutina antes de ir al trabajo.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E02-1-0039",
+    "type": "translation",
+    "prompt": "herramienta",
+    "answers": [
+      "attrezzo"
+    ],
+    "direction": "es-it",
+    "vocabId": "V014"
+  },
+  {
+    "id": "E02-1-0040",
+    "type": "translation",
+    "prompt": "chiave",
+    "answers": [
+      "llave"
+    ],
+    "direction": "it-es",
+    "vocabId": "V015"
+  },
+  {
+    "id": "E02-1-0041",
+    "type": "translation",
+    "prompt": "destornillador",
+    "answers": [
+      "cacciavite"
+    ],
+    "direction": "es-it",
+    "vocabId": "V016"
+  },
+  {
+    "id": "E02-1-0042",
+    "type": "cloze",
+    "prompt": "Hoy yo ___ (hacer) tres controles.",
+    "answers": [
+      "he hecho"
+    ],
+    "explanationIt": "Periodo aperto e participio irregolare.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-1-0043",
+    "type": "cloze",
+    "prompt": "Hoy ellos ___ (escribir) el informe.",
+    "answers": [
+      "han escrito"
+    ],
+    "explanationIt": "Participio irregolare.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-1-0044",
+    "type": "comprehension",
+    "prompt": "¿Qué les recomienda buscar Andrés?",
+    "referenceAnswer": "Una caja azul en el almacén.",
+    "grading": "self",
+    "chapterId": "C02"
+  },
+  {
+    "id": "E02-2-0045",
+    "type": "translation",
+    "prompt": "stringere",
+    "answers": [
+      "apretar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V017"
+  },
+  {
+    "id": "E02-2-0046",
+    "type": "translation",
+    "prompt": "aflojar",
+    "answers": [
+      "allentare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V018"
+  },
+  {
+    "id": "E02-2-0047",
+    "type": "translation",
+    "prompt": "già",
+    "answers": [
+      "ya"
+    ],
+    "direction": "it-es",
+    "vocabId": "V019"
+  },
+  {
+    "id": "E02-2-0048",
+    "type": "cloze",
+    "prompt": "Esta semana nosotros ___ (ver) dos fallos.",
+    "answers": [
+      "hemos visto"
+    ],
+    "explanationIt": "Haber + visto.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-2-0049",
+    "type": "cloze",
+    "prompt": "Esta mañana ella ___ (poner) la etiqueta.",
+    "answers": [
+      "ha puesto"
+    ],
+    "explanationIt": "Participio puesto.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-2-0050",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "informe.",
+      "el",
+      "escrito",
+      "han",
+      "ellos",
+      "Hoy"
+    ],
+    "answers": [
+      "Hoy ellos han escrito el informe."
+    ],
+    "explanationIt": "Participio irregolare."
+  },
+  {
+    "id": "E02-3-0051",
+    "type": "translation",
+    "prompt": "todavía",
+    "answers": [
+      "ancora"
+    ],
+    "direction": "es-it",
+    "vocabId": "V020"
+  },
+  {
+    "id": "E02-3-0052",
+    "type": "translation",
+    "prompt": "magazzino",
+    "answers": [
+      "almacén"
+    ],
+    "direction": "it-es",
+    "vocabId": "V011"
+  },
+  {
+    "id": "E02-3-0053",
+    "type": "translation",
+    "prompt": "caja",
+    "answers": [
+      "scatola"
+    ],
+    "direction": "es-it",
+    "vocabId": "V012"
+  },
+  {
+    "id": "E02-3-0054",
+    "type": "cloze",
+    "prompt": "¿Tú ___ (abrir) la caja hoy?",
+    "answers": [
+      "has abierto"
+    ],
+    "explanationIt": "Seconda persona.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-3-0055",
+    "type": "cloze",
+    "prompt": "Hoy el equipo ___ (resolver) el problema.",
+    "answers": [
+      "ha resuelto"
+    ],
+    "explanationIt": "Participio resuelto.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-3-0056",
+    "type": "cloze",
+    "prompt": "Han abierto el archivo, pero ___ no han resuelto el misterio.",
+    "answers": [
+      "todavía"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: todavía. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E02-4-0057",
+    "type": "translation",
+    "prompt": "archivio",
+    "answers": [
+      "archivo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V013"
+  },
+  {
+    "id": "E02-4-0058",
+    "type": "translation",
+    "prompt": "herramienta",
+    "answers": [
+      "attrezzo"
+    ],
+    "direction": "es-it",
+    "vocabId": "V014"
+  },
+  {
+    "id": "E02-4-0059",
+    "type": "translation",
+    "prompt": "chiave",
+    "answers": [
+      "llave"
+    ],
+    "direction": "it-es",
+    "vocabId": "V015"
+  },
+  {
+    "id": "E02-4-0060",
+    "type": "cloze",
+    "prompt": "Hoy ellos ___ (escribir) el informe.",
+    "answers": [
+      "han escrito"
+    ],
+    "explanationIt": "Participio irregolare.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-4-0061",
+    "type": "cloze",
+    "prompt": "Hoy yo ___ (hacer) tres controles.",
+    "answers": [
+      "he hecho"
+    ],
+    "explanationIt": "Periodo aperto e participio irregolare.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-4-0062",
+    "type": "writing",
+    "prompt": "Describe las herramientas que has utilizado hoy.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E02-5-0063",
+    "type": "translation",
+    "prompt": "destornillador",
+    "answers": [
+      "cacciavite"
+    ],
+    "direction": "es-it",
+    "vocabId": "V016"
+  },
+  {
+    "id": "E02-5-0064",
+    "type": "translation",
+    "prompt": "stringere",
+    "answers": [
+      "apretar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V017"
+  },
+  {
+    "id": "E02-5-0065",
+    "type": "translation",
+    "prompt": "aflojar",
+    "answers": [
+      "allentare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V018"
+  },
+  {
+    "id": "E02-5-0066",
+    "type": "cloze",
+    "prompt": "Esta mañana ella ___ (poner) la etiqueta.",
+    "answers": [
+      "ha puesto"
+    ],
+    "explanationIt": "Participio puesto.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-5-0067",
+    "type": "cloze",
+    "prompt": "Esta semana nosotros ___ (ver) dos fallos.",
+    "answers": [
+      "hemos visto"
+    ],
+    "explanationIt": "Haber + visto.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-5-0068",
+    "type": "dictation",
+    "audioText": "Esta semana Pablo ha conocido a Lucía, una ingeniera de calidad.",
+    "answers": [
+      "Esta semana Pablo ha conocido a Lucía, una ingeniera de calidad."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E02-5-0069",
+    "type": "writing",
+    "prompt": "Cuenta tres cosas que has hecho hoy.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E02-6-0070",
+    "type": "translation",
+    "prompt": "già",
+    "answers": [
+      "ya"
+    ],
+    "direction": "it-es",
+    "vocabId": "V019"
+  },
+  {
+    "id": "E02-6-0071",
+    "type": "translation",
+    "prompt": "todavía",
+    "answers": [
+      "ancora"
+    ],
+    "direction": "es-it",
+    "vocabId": "V020"
+  },
+  {
+    "id": "E02-6-0072",
+    "type": "translation",
+    "prompt": "magazzino",
+    "answers": [
+      "almacén"
+    ],
+    "direction": "it-es",
+    "vocabId": "V011"
+  },
+  {
+    "id": "E02-6-0073",
+    "type": "cloze",
+    "prompt": "Hoy el equipo ___ (resolver) el problema.",
+    "answers": [
+      "ha resuelto"
+    ],
+    "explanationIt": "Participio resuelto.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-6-0074",
+    "type": "cloze",
+    "prompt": "¿Tú ___ (abrir) la caja hoy?",
+    "answers": [
+      "has abierto"
+    ],
+    "explanationIt": "Seconda persona.",
+    "grammarId": "G02",
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+  },
+  {
+    "id": "E02-6-0075",
+    "type": "comprehension",
+    "prompt": "¿Qué les recomienda buscar Andrés?",
+    "referenceAnswer": "Una caja azul en el almacén.",
+    "grading": "self",
+    "chapterId": "C02"
+  },
+  {
+    "id": "E02-6-0076",
+    "type": "writing",
+    "prompt": "Cuenta tres cosas que has hecho hoy.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E03-1-0077",
+    "type": "translation",
+    "prompt": "taller",
+    "answers": [
+      "officina"
+    ],
+    "direction": "es-it",
+    "vocabId": "V024"
+  },
+  {
+    "id": "E03-1-0078",
+    "type": "translation",
+    "prompt": "guasto",
+    "answers": [
+      "avería"
+    ],
+    "direction": "it-es",
+    "vocabId": "V025"
+  },
+  {
+    "id": "E03-1-0079",
+    "type": "translation",
+    "prompt": "reparar",
+    "answers": [
+      "riparare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V026"
+  },
+  {
+    "id": "E03-1-0080",
+    "type": "cloze",
+    "prompt": "Ayer yo ___ (ir) al almacén.",
+    "answers": [
+      "fui"
+    ],
+    "explanationIt": "Ir, indefinido.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-1-0081",
+    "type": "cloze",
+    "prompt": "El año pasado ellos ___ (venir) a Madrid.",
+    "answers": [
+      "vinieron"
+    ],
+    "explanationIt": "Radice vin-.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-1-0082",
+    "type": "comprehension",
+    "prompt": "¿Qué había dentro de la caja?",
+    "referenceAnswer": "Una llave y un billete de tren de 2012.",
+    "grading": "self",
+    "chapterId": "C03"
+  },
+  {
+    "id": "E03-2-0083",
+    "type": "translation",
+    "prompt": "sensore",
+    "answers": [
+      "sensor"
+    ],
+    "direction": "it-es",
+    "vocabId": "V027"
+  },
+  {
+    "id": "E03-2-0084",
+    "type": "translation",
+    "prompt": "de repente",
+    "answers": [
+      "all’improvviso"
+    ],
+    "direction": "es-it",
+    "vocabId": "V028"
+  },
+  {
+    "id": "E03-2-0085",
+    "type": "translation",
+    "prompt": "tornare",
+    "answers": [
+      "volver"
+    ],
+    "direction": "it-es",
+    "vocabId": "V029"
+  },
+  {
+    "id": "E03-2-0086",
+    "type": "cloze",
+    "prompt": "El lunes nosotros ___ (tener) una avería.",
+    "answers": [
+      "tuvimos"
+    ],
+    "explanationIt": "Radice tuv-.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-2-0087",
+    "type": "cloze",
+    "prompt": "Ayer tú ___ (decir) la verdad.",
+    "answers": [
+      "dijiste"
+    ],
+    "explanationIt": "Radice dij-.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-2-0088",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "Madrid.",
+      "a",
+      "vinieron",
+      "ellos",
+      "pasado",
+      "año",
+      "El"
+    ],
+    "answers": [
+      "El año pasado ellos vinieron a Madrid."
+    ],
+    "explanationIt": "Radice vin-."
+  },
+  {
+    "id": "E03-3-0089",
+    "type": "translation",
+    "prompt": "ayer",
+    "answers": [
+      "ieri"
+    ],
+    "direction": "es-it",
+    "vocabId": "V030"
+  },
+  {
+    "id": "E03-3-0090",
+    "type": "translation",
+    "prompt": "scaffale",
+    "answers": [
+      "estantería"
+    ],
+    "direction": "it-es",
+    "vocabId": "V021"
+  },
+  {
+    "id": "E03-3-0091",
+    "type": "translation",
+    "prompt": "billete",
+    "answers": [
+      "biglietto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V022"
+  },
+  {
+    "id": "E03-3-0092",
+    "type": "cloze",
+    "prompt": "Anoche ella ___ (hacer) una foto.",
+    "answers": [
+      "hizo"
+    ],
+    "explanationIt": "Forma irregular.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-3-0093",
+    "type": "cloze",
+    "prompt": "El martes Pablo ___ (reparar) el sensor.",
+    "answers": [
+      "reparó"
+    ],
+    "explanationIt": "Evento concluso.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-3-0094",
+    "type": "cloze",
+    "prompt": "___, sonó una alarma en el taller.",
+    "answers": [
+      "de repente"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: de repente. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E03-4-0095",
+    "type": "translation",
+    "prompt": "allarme",
+    "answers": [
+      "alarma"
+    ],
+    "direction": "it-es",
+    "vocabId": "V023"
+  },
+  {
+    "id": "E03-4-0096",
+    "type": "translation",
+    "prompt": "taller",
+    "answers": [
+      "officina"
+    ],
+    "direction": "es-it",
+    "vocabId": "V024"
+  },
+  {
+    "id": "E03-4-0097",
+    "type": "translation",
+    "prompt": "guasto",
+    "answers": [
+      "avería"
+    ],
+    "direction": "it-es",
+    "vocabId": "V025"
+  },
+  {
+    "id": "E03-4-0098",
+    "type": "cloze",
+    "prompt": "El año pasado ellos ___ (venir) a Madrid.",
+    "answers": [
+      "vinieron"
+    ],
+    "explanationIt": "Radice vin-.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-4-0099",
+    "type": "cloze",
+    "prompt": "Ayer yo ___ (ir) al almacén.",
+    "answers": [
+      "fui"
+    ],
+    "explanationIt": "Ir, indefinido.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-4-0100",
+    "type": "writing",
+    "prompt": "Explica cómo reparaste una avería.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E03-5-0101",
+    "type": "translation",
+    "prompt": "reparar",
+    "answers": [
+      "riparare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V026"
+  },
+  {
+    "id": "E03-5-0102",
+    "type": "translation",
+    "prompt": "sensore",
+    "answers": [
+      "sensor"
+    ],
+    "direction": "it-es",
+    "vocabId": "V027"
+  },
+  {
+    "id": "E03-5-0103",
+    "type": "translation",
+    "prompt": "de repente",
+    "answers": [
+      "all’improvviso"
+    ],
+    "direction": "es-it",
+    "vocabId": "V028"
+  },
+  {
+    "id": "E03-5-0104",
+    "type": "cloze",
+    "prompt": "Ayer tú ___ (decir) la verdad.",
+    "answers": [
+      "dijiste"
+    ],
+    "explanationIt": "Radice dij-.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-5-0105",
+    "type": "cloze",
+    "prompt": "El lunes nosotros ___ (tener) una avería.",
+    "answers": [
+      "tuvimos"
+    ],
+    "explanationIt": "Radice tuv-.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-5-0106",
+    "type": "dictation",
+    "audioText": "Ayer Pablo y Lucía fueron al almacén.",
+    "answers": [
+      "Ayer Pablo y Lucía fueron al almacén."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E03-5-0107",
+    "type": "writing",
+    "prompt": "Cuenta lo que hiciste el fin de semana pasado.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E03-6-0108",
+    "type": "translation",
+    "prompt": "tornare",
+    "answers": [
+      "volver"
+    ],
+    "direction": "it-es",
+    "vocabId": "V029"
+  },
+  {
+    "id": "E03-6-0109",
+    "type": "translation",
+    "prompt": "ayer",
+    "answers": [
+      "ieri"
+    ],
+    "direction": "es-it",
+    "vocabId": "V030"
+  },
+  {
+    "id": "E03-6-0110",
+    "type": "translation",
+    "prompt": "scaffale",
+    "answers": [
+      "estantería"
+    ],
+    "direction": "it-es",
+    "vocabId": "V021"
+  },
+  {
+    "id": "E03-6-0111",
+    "type": "cloze",
+    "prompt": "El martes Pablo ___ (reparar) el sensor.",
+    "answers": [
+      "reparó"
+    ],
+    "explanationIt": "Evento concluso.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-6-0112",
+    "type": "cloze",
+    "prompt": "Anoche ella ___ (hacer) una foto.",
+    "answers": [
+      "hizo"
+    ],
+    "explanationIt": "Forma irregular.",
+    "grammarId": "G03",
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+  },
+  {
+    "id": "E03-6-0113",
+    "type": "comprehension",
+    "prompt": "¿Qué había dentro de la caja?",
+    "referenceAnswer": "Una llave y un billete de tren de 2012.",
+    "grading": "self",
+    "chapterId": "C03"
+  },
+  {
+    "id": "E03-6-0114",
+    "type": "writing",
+    "prompt": "Cuenta lo que hiciste el fin de semana pasado.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E04-1-0115",
+    "type": "translation",
+    "prompt": "desconocido",
+    "answers": [
+      "sconosciuto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V034"
+  },
+  {
+    "id": "E04-1-0116",
+    "type": "translation",
+    "prompt": "scherzo",
+    "answers": [
+      "broma"
+    ],
+    "direction": "it-es",
+    "vocabId": "V035"
+  },
+  {
+    "id": "E04-1-0117",
+    "type": "translation",
+    "prompt": "reconocer",
+    "answers": [
+      "riconoscere"
+    ],
+    "direction": "es-it",
+    "vocabId": "V036"
+  },
+  {
+    "id": "E04-1-0118",
+    "type": "cloze",
+    "prompt": "De niño yo ___ (ir) al parque cada día.",
+    "answers": [
+      "iba"
+    ],
+    "explanationIt": "Abitudine passata.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-1-0119",
+    "type": "cloze",
+    "prompt": "Ella ___ (leer) cuando sonó el teléfono.",
+    "answers": [
+      "leía"
+    ],
+    "explanationIt": "Azione in corso.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-1-0120",
+    "type": "comprehension",
+    "prompt": "¿De qué color era la libreta de Mateo?",
+    "referenceAnswer": "Roja.",
+    "grading": "self",
+    "chapterId": "C04"
+  },
+  {
+    "id": "E04-2-0121",
+    "type": "translation",
+    "prompt": "essere solito",
+    "answers": [
+      "soler"
+    ],
+    "direction": "it-es",
+    "vocabId": "V037"
+  },
+  {
+    "id": "E04-2-0122",
+    "type": "translation",
+    "prompt": "antes",
+    "answers": [
+      "prima"
+    ],
+    "direction": "es-it",
+    "vocabId": "V038"
+  },
+  {
+    "id": "E04-2-0123",
+    "type": "translation",
+    "prompt": "mentre",
+    "answers": [
+      "mientras"
+    ],
+    "direction": "it-es",
+    "vocabId": "V039"
+  },
+  {
+    "id": "E04-2-0124",
+    "type": "cloze",
+    "prompt": "Antes nosotros ___ (trabajar) de noche.",
+    "answers": [
+      "trabajábamos"
+    ],
+    "explanationIt": "Imperfetto -ar.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-2-0125",
+    "type": "cloze",
+    "prompt": "Ellos ___ (vivir) cerca del taller.",
+    "answers": [
+      "vivían"
+    ],
+    "explanationIt": "Sfondo.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-2-0126",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "teléfono.",
+      "el",
+      "sonó",
+      "cuando",
+      "leía",
+      "Ella"
+    ],
+    "answers": [
+      "Ella leía cuando sonó el teléfono."
+    ],
+    "explanationIt": "Azione in corso."
+  },
+  {
+    "id": "E04-3-0127",
+    "type": "translation",
+    "prompt": "siempre",
+    "answers": [
+      "sempre"
+    ],
+    "direction": "es-it",
+    "vocabId": "V040"
+  },
+  {
+    "id": "E04-3-0128",
+    "type": "translation",
+    "prompt": "taccuino",
+    "answers": [
+      "libreta"
+    ],
+    "direction": "it-es",
+    "vocabId": "V031"
+  },
+  {
+    "id": "E04-3-0129",
+    "type": "translation",
+    "prompt": "guardar",
+    "answers": [
+      "conservare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V032"
+  },
+  {
+    "id": "E04-3-0130",
+    "type": "cloze",
+    "prompt": "La fábrica ___ (ser) pequeña en 2010.",
+    "answers": [
+      "era"
+    ],
+    "explanationIt": "Descrizione.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-3-0131",
+    "type": "cloze",
+    "prompt": "Tú ___ (ver) esa máquina todos los días.",
+    "answers": [
+      "veías"
+    ],
+    "explanationIt": "Imperfetto irregolare.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-3-0132",
+    "type": "cloze",
+    "prompt": "___ Pablo leía el informe, recibió un mensaje.",
+    "answers": [
+      "mientras"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: mientras. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E04-4-0133",
+    "type": "translation",
+    "prompt": "rapporto",
+    "answers": [
+      "informe"
+    ],
+    "direction": "it-es",
+    "vocabId": "V033"
+  },
+  {
+    "id": "E04-4-0134",
+    "type": "translation",
+    "prompt": "desconocido",
+    "answers": [
+      "sconosciuto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V034"
+  },
+  {
+    "id": "E04-4-0135",
+    "type": "translation",
+    "prompt": "scherzo",
+    "answers": [
+      "broma"
+    ],
+    "direction": "it-es",
+    "vocabId": "V035"
+  },
+  {
+    "id": "E04-4-0136",
+    "type": "cloze",
+    "prompt": "Ella ___ (leer) cuando sonó el teléfono.",
+    "answers": [
+      "leía"
+    ],
+    "explanationIt": "Azione in corso.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-4-0137",
+    "type": "cloze",
+    "prompt": "De niño yo ___ (ir) al parque cada día.",
+    "answers": [
+      "iba"
+    ],
+    "explanationIt": "Abitudine passata.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-4-0138",
+    "type": "writing",
+    "prompt": "Describe una antigua línea de montaje.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E04-5-0139",
+    "type": "translation",
+    "prompt": "reconocer",
+    "answers": [
+      "riconoscere"
+    ],
+    "direction": "es-it",
+    "vocabId": "V036"
+  },
+  {
+    "id": "E04-5-0140",
+    "type": "translation",
+    "prompt": "essere solito",
+    "answers": [
+      "soler"
+    ],
+    "direction": "it-es",
+    "vocabId": "V037"
+  },
+  {
+    "id": "E04-5-0141",
+    "type": "translation",
+    "prompt": "antes",
+    "answers": [
+      "prima"
+    ],
+    "direction": "es-it",
+    "vocabId": "V038"
+  },
+  {
+    "id": "E04-5-0142",
+    "type": "cloze",
+    "prompt": "Ellos ___ (vivir) cerca del taller.",
+    "answers": [
+      "vivían"
+    ],
+    "explanationIt": "Sfondo.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-5-0143",
+    "type": "cloze",
+    "prompt": "Antes nosotros ___ (trabajar) de noche.",
+    "answers": [
+      "trabajábamos"
+    ],
+    "explanationIt": "Imperfetto -ar.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-5-0144",
+    "type": "dictation",
+    "audioText": "Cuando Andrés era joven, trabajaba en la misma fábrica con un ingeniero llamado Mateo.",
+    "answers": [
+      "Cuando Andrés era joven, trabajaba en la misma fábrica con un ingeniero llamado Mateo."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E04-5-0145",
+    "type": "writing",
+    "prompt": "Describe cómo era tu vida hace diez años.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E04-6-0146",
+    "type": "translation",
+    "prompt": "mentre",
+    "answers": [
+      "mientras"
+    ],
+    "direction": "it-es",
+    "vocabId": "V039"
+  },
+  {
+    "id": "E04-6-0147",
+    "type": "translation",
+    "prompt": "siempre",
+    "answers": [
+      "sempre"
+    ],
+    "direction": "es-it",
+    "vocabId": "V040"
+  },
+  {
+    "id": "E04-6-0148",
+    "type": "translation",
+    "prompt": "taccuino",
+    "answers": [
+      "libreta"
+    ],
+    "direction": "it-es",
+    "vocabId": "V031"
+  },
+  {
+    "id": "E04-6-0149",
+    "type": "cloze",
+    "prompt": "Tú ___ (ver) esa máquina todos los días.",
+    "answers": [
+      "veías"
+    ],
+    "explanationIt": "Imperfetto irregolare.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-6-0150",
+    "type": "cloze",
+    "prompt": "La fábrica ___ (ser) pequeña en 2010.",
+    "answers": [
+      "era"
+    ],
+    "explanationIt": "Descrizione.",
+    "grammarId": "G04",
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+  },
+  {
+    "id": "E04-6-0151",
+    "type": "comprehension",
+    "prompt": "¿De qué color era la libreta de Mateo?",
+    "referenceAnswer": "Roja.",
+    "grading": "self",
+    "chapterId": "C04"
+  },
+  {
+    "id": "E04-6-0152",
+    "type": "writing",
+    "prompt": "Describe cómo era tu vida hace diez años.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E05-1-0153",
+    "type": "translation",
+    "prompt": "serie",
+    "answers": [
+      "serie"
+    ],
+    "direction": "es-it",
+    "vocabId": "V044"
+  },
+  {
+    "id": "E05-1-0154",
+    "type": "translation",
+    "prompt": "gioco meccanico",
+    "answers": [
+      "holgura"
+    ],
+    "direction": "it-es",
+    "vocabId": "V045"
+  },
+  {
+    "id": "E05-1-0155",
+    "type": "translation",
+    "prompt": "calibre",
+    "answers": [
+      "calibro"
+    ],
+    "direction": "es-it",
+    "vocabId": "V046"
+  },
+  {
+    "id": "E05-1-0156",
+    "type": "cloze",
+    "prompt": "Mientras yo ___ (estar) midiendo, sonó la alarma.",
+    "answers": [
+      "estaba"
+    ],
+    "explanationIt": "Azione in corso.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-1-0157",
+    "type": "cloze",
+    "prompt": "Antes la línea ___ (funcionar) bien cada día.",
+    "answers": [
+      "funcionaba"
+    ],
+    "explanationIt": "Abitudine.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-1-0158",
+    "type": "comprehension",
+    "prompt": "¿Dónde encontró Lucía una copia?",
+    "referenceAnswer": "Debajo de la impresora.",
+    "grading": "self",
+    "chapterId": "C05"
+  },
+  {
+    "id": "E05-2-0159",
+    "type": "translation",
+    "prompt": "tuttavia",
+    "answers": [
+      "sin embargo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V047"
+  },
+  {
+    "id": "E05-2-0160",
+    "type": "translation",
+    "prompt": "por fin",
+    "answers": [
+      "finalmente"
+    ],
+    "direction": "es-it",
+    "vocabId": "V048"
+  },
+  {
+    "id": "E05-2-0161",
+    "type": "translation",
+    "prompt": "confrontare",
+    "answers": [
+      "comparar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V049"
+  },
+  {
+    "id": "E05-2-0162",
+    "type": "cloze",
+    "prompt": "Ayer, a las ocho, la máquina se ___ (parar).",
+    "answers": [
+      "paró"
+    ],
+    "explanationIt": "Evento puntuale.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-2-0163",
+    "type": "cloze",
+    "prompt": "Hoy hemos ___ (medir) cinco piezas.",
+    "answers": [
+      "medido"
+    ],
+    "explanationIt": "Participio.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-2-0164",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "día.",
+      "cada",
+      "bien",
+      "funcionaba",
+      "línea",
+      "la",
+      "Antes"
+    ],
+    "answers": [
+      "Antes la línea funcionaba bien cada día."
+    ],
+    "explanationIt": "Abitudine."
+  },
+  {
+    "id": "E05-3-0165",
+    "type": "translation",
+    "prompt": "debajo de",
+    "answers": [
+      "sotto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V050"
+  },
+  {
+    "id": "E05-3-0166",
+    "type": "translation",
+    "prompt": "misura",
+    "answers": [
+      "medida"
+    ],
+    "direction": "it-es",
+    "vocabId": "V041"
+  },
+  {
+    "id": "E05-3-0167",
+    "type": "translation",
+    "prompt": "impresora",
+    "answers": [
+      "stampante"
+    ],
+    "direction": "es-it",
+    "vocabId": "V042"
+  },
+  {
+    "id": "E05-3-0168",
+    "type": "cloze",
+    "prompt": "Ahora estoy ___ (leer) el plano.",
+    "answers": [
+      "leyendo"
+    ],
+    "explanationIt": "Gerundio irregolare.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-3-0169",
+    "type": "cloze",
+    "prompt": "Mientras hablábamos, Elena ___ (entrar) de repente.",
+    "answers": [
+      "entró"
+    ],
+    "explanationIt": "Evento che interrompe.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-3-0170",
+    "type": "cloze",
+    "prompt": "Después de buscar mucho, ___ encontraron una copia.",
+    "answers": [
+      "por fin"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: por fin. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E05-4-0171",
+    "type": "translation",
+    "prompt": "copia",
+    "answers": [
+      "copia"
+    ],
+    "direction": "it-es",
+    "vocabId": "V043"
+  },
+  {
+    "id": "E05-4-0172",
+    "type": "translation",
+    "prompt": "serie",
+    "answers": [
+      "serie"
+    ],
+    "direction": "es-it",
+    "vocabId": "V044"
+  },
+  {
+    "id": "E05-4-0173",
+    "type": "translation",
+    "prompt": "gioco meccanico",
+    "answers": [
+      "holgura"
+    ],
+    "direction": "it-es",
+    "vocabId": "V045"
+  },
+  {
+    "id": "E05-4-0174",
+    "type": "cloze",
+    "prompt": "Antes la línea ___ (funcionar) bien cada día.",
+    "answers": [
+      "funcionaba"
+    ],
+    "explanationIt": "Abitudine.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-4-0175",
+    "type": "cloze",
+    "prompt": "Mientras yo ___ (estar) midiendo, sonó la alarma.",
+    "answers": [
+      "estaba"
+    ],
+    "explanationIt": "Azione in corso.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-4-0176",
+    "type": "writing",
+    "prompt": "Describe una interrupción durante un control.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E05-5-0177",
+    "type": "translation",
+    "prompt": "calibre",
+    "answers": [
+      "calibro"
+    ],
+    "direction": "es-it",
+    "vocabId": "V046"
+  },
+  {
+    "id": "E05-5-0178",
+    "type": "translation",
+    "prompt": "tuttavia",
+    "answers": [
+      "sin embargo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V047"
+  },
+  {
+    "id": "E05-5-0179",
+    "type": "translation",
+    "prompt": "por fin",
+    "answers": [
+      "finalmente"
+    ],
+    "direction": "es-it",
+    "vocabId": "V048"
+  },
+  {
+    "id": "E05-5-0180",
+    "type": "cloze",
+    "prompt": "Hoy hemos ___ (medir) cinco piezas.",
+    "answers": [
+      "medido"
+    ],
+    "explanationIt": "Participio.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-5-0181",
+    "type": "cloze",
+    "prompt": "Ayer, a las ocho, la máquina se ___ (parar).",
+    "answers": [
+      "paró"
+    ],
+    "explanationIt": "Evento puntuale.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-5-0182",
+    "type": "dictation",
+    "audioText": "Pablo estaba revisando las medidas del plano cuando Elena entró en la oficina.",
+    "answers": [
+      "Pablo estaba revisando las medidas del plano cuando Elena entró en la oficina."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E05-5-0183",
+    "type": "writing",
+    "prompt": "Cuenta algo inesperado que ocurrió mientras cocinabas.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E05-6-0184",
+    "type": "translation",
+    "prompt": "confrontare",
+    "answers": [
+      "comparar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V049"
+  },
+  {
+    "id": "E05-6-0185",
+    "type": "translation",
+    "prompt": "debajo de",
+    "answers": [
+      "sotto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V050"
+  },
+  {
+    "id": "E05-6-0186",
+    "type": "translation",
+    "prompt": "misura",
+    "answers": [
+      "medida"
+    ],
+    "direction": "it-es",
+    "vocabId": "V041"
+  },
+  {
+    "id": "E05-6-0187",
+    "type": "cloze",
+    "prompt": "Mientras hablábamos, Elena ___ (entrar) de repente.",
+    "answers": [
+      "entró"
+    ],
+    "explanationIt": "Evento che interrompe.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-6-0188",
+    "type": "cloze",
+    "prompt": "Ahora estoy ___ (leer) el plano.",
+    "answers": [
+      "leyendo"
+    ],
+    "explanationIt": "Gerundio irregolare.",
+    "grammarId": "G05",
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+  },
+  {
+    "id": "E05-6-0189",
+    "type": "comprehension",
+    "prompt": "¿Dónde encontró Lucía una copia?",
+    "referenceAnswer": "Debajo de la impresora.",
+    "grading": "self",
+    "chapterId": "C05"
+  },
+  {
+    "id": "E05-6-0190",
+    "type": "writing",
+    "prompt": "Cuenta algo inesperado que ocurrió mientras cocinabas.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E06-1-0191",
+    "type": "translation",
+    "prompt": "armario",
+    "answers": [
+      "armadio"
+    ],
+    "direction": "es-it",
+    "vocabId": "V054"
+  },
+  {
+    "id": "E06-1-0192",
+    "type": "translation",
+    "prompt": "coincidere",
+    "answers": [
+      "coincidir"
+    ],
+    "direction": "it-es",
+    "vocabId": "V055"
+  },
+  {
+    "id": "E06-1-0193",
+    "type": "translation",
+    "prompt": "dirección",
+    "answers": [
+      "direzione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V056"
+  },
+  {
+    "id": "E06-1-0194",
+    "type": "cloze",
+    "prompt": "Cuando llegué, ellos ya ___ (salir).",
+    "answers": [
+      "habían salido"
+    ],
+    "explanationIt": "Anteriorità.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-1-0195",
+    "type": "cloze",
+    "prompt": "Ella ya ___ (abrir) la puerta cuando llegamos.",
+    "answers": [
+      "había abierto"
+    ],
+    "explanationIt": "Anteriorità.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-1-0196",
+    "type": "comprehension",
+    "prompt": "¿Dónde había guardado Mateo una copia?",
+    "referenceAnswer": "En Madrid.",
+    "grading": "self",
+    "chapterId": "C06"
+  },
+  {
+    "id": "E06-2-0197",
+    "type": "translation",
+    "prompt": "causa",
+    "answers": [
+      "causa"
+    ],
+    "direction": "it-es",
+    "vocabId": "V057"
+  },
+  {
+    "id": "E06-2-0198",
+    "type": "translation",
+    "prompt": "entonces",
+    "answers": [
+      "allora"
+    ],
+    "direction": "es-it",
+    "vocabId": "V058"
+  },
+  {
+    "id": "E06-2-0199",
+    "type": "translation",
+    "prompt": "prima di",
+    "answers": [
+      "antes de"
+    ],
+    "direction": "it-es",
+    "vocabId": "V059"
+  },
+  {
+    "id": "E06-2-0200",
+    "type": "cloze",
+    "prompt": "Antes de la reunión yo ya ___ (leer) el informe.",
+    "answers": [
+      "había leído"
+    ],
+    "explanationIt": "Evento precedente.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-2-0201",
+    "type": "cloze",
+    "prompt": "Tú ya ___ (ver) el plano antes de ayer.",
+    "answers": [
+      "habías visto"
+    ],
+    "explanationIt": "Seconda persona.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-2-0202",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "llegamos.",
+      "cuando",
+      "puerta",
+      "la",
+      "abierto",
+      "había",
+      "ya",
+      "Ella"
+    ],
+    "answers": [
+      "Ella ya había abierto la puerta cuando llegamos."
+    ],
+    "explanationIt": "Anteriorità."
+  },
+  {
+    "id": "E06-3-0203",
+    "type": "translation",
+    "prompt": "diseñar",
+    "answers": [
+      "progettare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V060"
+  },
+  {
+    "id": "E06-3-0204",
+    "type": "translation",
+    "prompt": "difetto",
+    "answers": [
+      "defecto"
+    ],
+    "direction": "it-es",
+    "vocabId": "V051"
+  },
+  {
+    "id": "E06-3-0205",
+    "type": "translation",
+    "prompt": "sustituir",
+    "answers": [
+      "sostituire"
+    ],
+    "direction": "es-it",
+    "vocabId": "V052"
+  },
+  {
+    "id": "E06-3-0206",
+    "type": "cloze",
+    "prompt": "Cuando llamaste, nosotros ya ___ (hacer) la prueba.",
+    "answers": [
+      "habíamos hecho"
+    ],
+    "explanationIt": "Haber imperfetto + participio.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-3-0207",
+    "type": "cloze",
+    "prompt": "El sensor falló porque alguien lo ___ (desconectar) antes.",
+    "answers": [
+      "había desconectado"
+    ],
+    "explanationIt": "Causa precedente.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-3-0208",
+    "type": "cloze",
+    "prompt": "El número no coincidía; ___ Pablo comprendió el motivo.",
+    "answers": [
+      "entonces"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: entonces. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E06-4-0209",
+    "type": "translation",
+    "prompt": "prova",
+    "answers": [
+      "prueba"
+    ],
+    "direction": "it-es",
+    "vocabId": "V053"
+  },
+  {
+    "id": "E06-4-0210",
+    "type": "translation",
+    "prompt": "armario",
+    "answers": [
+      "armadio"
+    ],
+    "direction": "es-it",
+    "vocabId": "V054"
+  },
+  {
+    "id": "E06-4-0211",
+    "type": "translation",
+    "prompt": "coincidere",
+    "answers": [
+      "coincidir"
+    ],
+    "direction": "it-es",
+    "vocabId": "V055"
+  },
+  {
+    "id": "E06-4-0212",
+    "type": "cloze",
+    "prompt": "Ella ya ___ (abrir) la puerta cuando llegamos.",
+    "answers": [
+      "había abierto"
+    ],
+    "explanationIt": "Anteriorità.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-4-0213",
+    "type": "cloze",
+    "prompt": "Cuando llegué, ellos ya ___ (salir).",
+    "answers": [
+      "habían salido"
+    ],
+    "explanationIt": "Anteriorità.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-4-0214",
+    "type": "writing",
+    "prompt": "Explica qué había ocurrido antes de una avería.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E06-5-0215",
+    "type": "translation",
+    "prompt": "dirección",
+    "answers": [
+      "direzione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V056"
+  },
+  {
+    "id": "E06-5-0216",
+    "type": "translation",
+    "prompt": "causa",
+    "answers": [
+      "causa"
+    ],
+    "direction": "it-es",
+    "vocabId": "V057"
+  },
+  {
+    "id": "E06-5-0217",
+    "type": "translation",
+    "prompt": "entonces",
+    "answers": [
+      "allora"
+    ],
+    "direction": "es-it",
+    "vocabId": "V058"
+  },
+  {
+    "id": "E06-5-0218",
+    "type": "cloze",
+    "prompt": "Tú ya ___ (ver) el plano antes de ayer.",
+    "answers": [
+      "habías visto"
+    ],
+    "explanationIt": "Seconda persona.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-5-0219",
+    "type": "cloze",
+    "prompt": "Antes de la reunión yo ya ___ (leer) el informe.",
+    "answers": [
+      "había leído"
+    ],
+    "explanationIt": "Evento precedente.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-5-0220",
+    "type": "dictation",
+    "audioText": "Andrés decidió contar la verdad.",
+    "answers": [
+      "Andrés decidió contar la verdad."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E06-5-0221",
+    "type": "writing",
+    "prompt": "Cuenta qué habías hecho antes de salir ayer.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E06-6-0222",
+    "type": "translation",
+    "prompt": "prima di",
+    "answers": [
+      "antes de"
+    ],
+    "direction": "it-es",
+    "vocabId": "V059"
+  },
+  {
+    "id": "E06-6-0223",
+    "type": "translation",
+    "prompt": "diseñar",
+    "answers": [
+      "progettare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V060"
+  },
+  {
+    "id": "E06-6-0224",
+    "type": "translation",
+    "prompt": "difetto",
+    "answers": [
+      "defecto"
+    ],
+    "direction": "it-es",
+    "vocabId": "V051"
+  },
+  {
+    "id": "E06-6-0225",
+    "type": "cloze",
+    "prompt": "El sensor falló porque alguien lo ___ (desconectar) antes.",
+    "answers": [
+      "había desconectado"
+    ],
+    "explanationIt": "Causa precedente.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-6-0226",
+    "type": "cloze",
+    "prompt": "Cuando llamaste, nosotros ya ___ (hacer) la prueba.",
+    "answers": [
+      "habíamos hecho"
+    ],
+    "explanationIt": "Haber imperfetto + participio.",
+    "grammarId": "G06",
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+  },
+  {
+    "id": "E06-6-0227",
+    "type": "comprehension",
+    "prompt": "¿Dónde había guardado Mateo una copia?",
+    "referenceAnswer": "En Madrid.",
+    "grading": "self",
+    "chapterId": "C06"
+  },
+  {
+    "id": "E06-6-0228",
+    "type": "writing",
+    "prompt": "Cuenta qué habías hecho antes de salir ayer.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E07-1-0229",
+    "type": "translation",
+    "prompt": "plazo",
+    "answers": [
+      "termine"
+    ],
+    "direction": "es-it",
+    "vocabId": "V064"
+  },
+  {
+    "id": "E07-1-0230",
+    "type": "translation",
+    "prompt": "consegna",
+    "answers": [
+      "entrega"
+    ],
+    "direction": "it-es",
+    "vocabId": "V065"
+  },
+  {
+    "id": "E07-1-0231",
+    "type": "translation",
+    "prompt": "prever",
+    "answers": [
+      "prevedere"
+    ],
+    "direction": "es-it",
+    "vocabId": "V066"
+  },
+  {
+    "id": "E07-1-0232",
+    "type": "cloze",
+    "prompt": "Mañana yo ___ (hacer) la prueba.",
+    "answers": [
+      "haré"
+    ],
+    "explanationIt": "Radice har-.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-1-0233",
+    "type": "cloze",
+    "prompt": "Tú ___ (tener) tiempo mañana.",
+    "answers": [
+      "tendrás"
+    ],
+    "explanationIt": "Radice tendr-.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-1-0234",
+    "type": "comprehension",
+    "prompt": "¿Quién los esperará en la estación?",
+    "referenceAnswer": "Clara, la hermana de Mateo.",
+    "grading": "self",
+    "chapterId": "C07"
+  },
+  {
+    "id": "E07-2-0235",
+    "type": "translation",
+    "prompt": "pianificare",
+    "answers": [
+      "planificar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V067"
+  },
+  {
+    "id": "E07-2-0236",
+    "type": "translation",
+    "prompt": "próximo",
+    "answers": [
+      "prossimo"
+    ],
+    "direction": "es-it",
+    "vocabId": "V068"
+  },
+  {
+    "id": "E07-2-0237",
+    "type": "translation",
+    "prompt": "all’arrivo",
+    "answers": [
+      "al llegar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V069"
+  },
+  {
+    "id": "E07-2-0238",
+    "type": "cloze",
+    "prompt": "El lunes nosotros ___ (viajar) a Madrid.",
+    "answers": [
+      "viajaremos"
+    ],
+    "explanationIt": "Infinito + emos.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-2-0239",
+    "type": "cloze",
+    "prompt": "Ella ___ (poder) venir el viernes.",
+    "answers": [
+      "podrá"
+    ],
+    "explanationIt": "Radice podr-.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-2-0240",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "mañana.",
+      "tiempo",
+      "tendrás",
+      "Tú"
+    ],
+    "answers": [
+      "Tú tendrás tiempo mañana."
+    ],
+    "explanationIt": "Radice tendr-."
+  },
+  {
+    "id": "E07-3-0241",
+    "type": "translation",
+    "prompt": "aunque",
+    "answers": [
+      "anche se"
+    ],
+    "direction": "es-it",
+    "vocabId": "V070"
+  },
+  {
+    "id": "E07-3-0242",
+    "type": "translation",
+    "prompt": "viaggio",
+    "answers": [
+      "viaje"
+    ],
+    "direction": "it-es",
+    "vocabId": "V061"
+  },
+  {
+    "id": "E07-3-0243",
+    "type": "translation",
+    "prompt": "estación",
+    "answers": [
+      "stazione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V062"
+  },
+  {
+    "id": "E07-3-0244",
+    "type": "cloze",
+    "prompt": "Para mañana ellos ya ___ (terminar) el informe.",
+    "answers": [
+      "habrán terminado"
+    ],
+    "explanationIt": "Futuro composto.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-3-0245",
+    "type": "cloze",
+    "prompt": "Para las seis yo ya ___ (enviar) el correo.",
+    "answers": [
+      "habré enviado"
+    ],
+    "explanationIt": "Completamento futuro.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-3-0246",
+    "type": "cloze",
+    "prompt": "___ llegar a Madrid, hablarán con Clara.",
+    "answers": [
+      "al"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: al. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E07-4-0247",
+    "type": "translation",
+    "prompt": "permesso",
+    "answers": [
+      "permiso"
+    ],
+    "direction": "it-es",
+    "vocabId": "V063"
+  },
+  {
+    "id": "E07-4-0248",
+    "type": "translation",
+    "prompt": "plazo",
+    "answers": [
+      "termine"
+    ],
+    "direction": "es-it",
+    "vocabId": "V064"
+  },
+  {
+    "id": "E07-4-0249",
+    "type": "translation",
+    "prompt": "consegna",
+    "answers": [
+      "entrega"
+    ],
+    "direction": "it-es",
+    "vocabId": "V065"
+  },
+  {
+    "id": "E07-4-0250",
+    "type": "cloze",
+    "prompt": "Tú ___ (tener) tiempo mañana.",
+    "answers": [
+      "tendrás"
+    ],
+    "explanationIt": "Radice tendr-.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-4-0251",
+    "type": "cloze",
+    "prompt": "Mañana yo ___ (hacer) la prueba.",
+    "answers": [
+      "haré"
+    ],
+    "explanationIt": "Radice har-.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-4-0252",
+    "type": "writing",
+    "prompt": "Planifica una prueba y su fecha de entrega.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E07-5-0253",
+    "type": "translation",
+    "prompt": "prever",
+    "answers": [
+      "prevedere"
+    ],
+    "direction": "es-it",
+    "vocabId": "V066"
+  },
+  {
+    "id": "E07-5-0254",
+    "type": "translation",
+    "prompt": "pianificare",
+    "answers": [
+      "planificar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V067"
+  },
+  {
+    "id": "E07-5-0255",
+    "type": "translation",
+    "prompt": "próximo",
+    "answers": [
+      "prossimo"
+    ],
+    "direction": "es-it",
+    "vocabId": "V068"
+  },
+  {
+    "id": "E07-5-0256",
+    "type": "cloze",
+    "prompt": "Ella ___ (poder) venir el viernes.",
+    "answers": [
+      "podrá"
+    ],
+    "explanationIt": "Radice podr-.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-5-0257",
+    "type": "cloze",
+    "prompt": "El lunes nosotros ___ (viajar) a Madrid.",
+    "answers": [
+      "viajaremos"
+    ],
+    "explanationIt": "Infinito + emos.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-5-0258",
+    "type": "dictation",
+    "audioText": "El próximo lunes Pablo viajará a Madrid con Lucía.",
+    "answers": [
+      "El próximo lunes Pablo viajará a Madrid con Lucía."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E07-5-0259",
+    "type": "writing",
+    "prompt": "Describe tus planes para el próximo mes.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E07-6-0260",
+    "type": "translation",
+    "prompt": "all’arrivo",
+    "answers": [
+      "al llegar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V069"
+  },
+  {
+    "id": "E07-6-0261",
+    "type": "translation",
+    "prompt": "aunque",
+    "answers": [
+      "anche se"
+    ],
+    "direction": "es-it",
+    "vocabId": "V070"
+  },
+  {
+    "id": "E07-6-0262",
+    "type": "translation",
+    "prompt": "viaggio",
+    "answers": [
+      "viaje"
+    ],
+    "direction": "it-es",
+    "vocabId": "V061"
+  },
+  {
+    "id": "E07-6-0263",
+    "type": "cloze",
+    "prompt": "Para las seis yo ya ___ (enviar) el correo.",
+    "answers": [
+      "habré enviado"
+    ],
+    "explanationIt": "Completamento futuro.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-6-0264",
+    "type": "cloze",
+    "prompt": "Para mañana ellos ya ___ (terminar) el informe.",
+    "answers": [
+      "habrán terminado"
+    ],
+    "explanationIt": "Futuro composto.",
+    "grammarId": "G07",
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+  },
+  {
+    "id": "E07-6-0265",
+    "type": "comprehension",
+    "prompt": "¿Quién los esperará en la estación?",
+    "referenceAnswer": "Clara, la hermana de Mateo.",
+    "grading": "self",
+    "chapterId": "C07"
+  },
+  {
+    "id": "E07-6-0266",
+    "type": "writing",
+    "prompt": "Describe tus planes para el próximo mes.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E08-1-0267",
+    "type": "translation",
+    "prompt": "gestión",
+    "answers": [
+      "gestione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V074"
+  },
+  {
+    "id": "E08-1-0268",
+    "type": "translation",
+    "prompt": "intenzionale",
+    "answers": [
+      "intencionado"
+    ],
+    "direction": "it-es",
+    "vocabId": "V075"
+  },
+  {
+    "id": "E08-1-0269",
+    "type": "translation",
+    "prompt": "preferir",
+    "answers": [
+      "preferire"
+    ],
+    "direction": "es-it",
+    "vocabId": "V076"
+  },
+  {
+    "id": "E08-1-0270",
+    "type": "cloze",
+    "prompt": "Yo ___ (revisar) el plano en tu lugar.",
+    "answers": [
+      "revisaría"
+    ],
+    "explanationIt": "Consiglio ipotetico.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-1-0271",
+    "type": "cloze",
+    "prompt": "Ella ___ (preferir) trabajar en calidad.",
+    "answers": [
+      "preferiría"
+    ],
+    "explanationIt": "Desiderio.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-1-0272",
+    "type": "comprehension",
+    "prompt": "¿Qué encontraron dentro del armario?",
+    "referenceAnswer": "Una carta de Mateo.",
+    "grading": "self",
+    "chapterId": "C08"
+  },
+  {
+    "id": "E08-2-0273",
+    "type": "translation",
+    "prompt": "invece di",
+    "answers": [
+      "en lugar de"
+    ],
+    "direction": "it-es",
+    "vocabId": "V077"
+  },
+  {
+    "id": "E08-2-0274",
+    "type": "translation",
+    "prompt": "sino",
+    "answers": [
+      "bensì"
+    ],
+    "direction": "es-it",
+    "vocabId": "V078"
+  },
+  {
+    "id": "E08-2-0275",
+    "type": "translation",
+    "prompt": "chiuso",
+    "answers": [
+      "cerrado"
+    ],
+    "direction": "it-es",
+    "vocabId": "V079"
+  },
+  {
+    "id": "E08-2-0276",
+    "type": "cloze",
+    "prompt": "¿Tú ___ (poder) ayudarme, por favor?",
+    "answers": [
+      "podrías"
+    ],
+    "explanationIt": "Richiesta cortese.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-2-0277",
+    "type": "cloze",
+    "prompt": "Ellos ___ (hacer) otra prueba si fuera necesario.",
+    "answers": [
+      "harían"
+    ],
+    "explanationIt": "Condizionale irregolare.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-2-0278",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "calidad.",
+      "en",
+      "trabajar",
+      "preferiría",
+      "Ella"
+    ],
+    "answers": [
+      "Ella preferiría trabajar en calidad."
+    ],
+    "explanationIt": "Desiderio."
+  },
+  {
+    "id": "E08-3-0279",
+    "type": "translation",
+    "prompt": "error",
+    "answers": [
+      "errore"
+    ],
+    "direction": "es-it",
+    "vocabId": "V080"
+  },
+  {
+    "id": "E08-3-0280",
+    "type": "translation",
+    "prompt": "consigliare",
+    "answers": [
+      "aconsejar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V071"
+  },
+  {
+    "id": "E08-3-0281",
+    "type": "translation",
+    "prompt": "acusar",
+    "answers": [
+      "accusare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V072"
+  },
+  {
+    "id": "E08-3-0282",
+    "type": "cloze",
+    "prompt": "Sin tu ayuda, nosotros no ___ (terminar) ayer.",
+    "answers": [
+      "habríamos terminado"
+    ],
+    "explanationIt": "Ipotesi passata.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-3-0283",
+    "type": "cloze",
+    "prompt": "Yo ___ (ir) ayer, pero estaba enfermo.",
+    "answers": [
+      "habría ido"
+    ],
+    "explanationIt": "Azione non realizzata.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-3-0284",
+    "type": "cloze",
+    "prompt": "No fue un acto intencionado, ___ un error.",
+    "answers": [
+      "sino"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: sino. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E08-4-0285",
+    "type": "translation",
+    "prompt": "incastrarsi",
+    "answers": [
+      "encajar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V073"
+  },
+  {
+    "id": "E08-4-0286",
+    "type": "translation",
+    "prompt": "gestión",
+    "answers": [
+      "gestione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V074"
+  },
+  {
+    "id": "E08-4-0287",
+    "type": "translation",
+    "prompt": "intenzionale",
+    "answers": [
+      "intencionado"
+    ],
+    "direction": "it-es",
+    "vocabId": "V075"
+  },
+  {
+    "id": "E08-4-0288",
+    "type": "cloze",
+    "prompt": "Ella ___ (preferir) trabajar en calidad.",
+    "answers": [
+      "preferiría"
+    ],
+    "explanationIt": "Desiderio.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-4-0289",
+    "type": "cloze",
+    "prompt": "Yo ___ (revisar) el plano en tu lugar.",
+    "answers": [
+      "revisaría"
+    ],
+    "explanationIt": "Consiglio ipotetico.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-4-0290",
+    "type": "writing",
+    "prompt": "Da dos consejos para mejorar la gestión documental.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E08-5-0291",
+    "type": "translation",
+    "prompt": "preferir",
+    "answers": [
+      "preferire"
+    ],
+    "direction": "es-it",
+    "vocabId": "V076"
+  },
+  {
+    "id": "E08-5-0292",
+    "type": "translation",
+    "prompt": "invece di",
+    "answers": [
+      "en lugar de"
+    ],
+    "direction": "it-es",
+    "vocabId": "V077"
+  },
+  {
+    "id": "E08-5-0293",
+    "type": "translation",
+    "prompt": "sino",
+    "answers": [
+      "bensì"
+    ],
+    "direction": "es-it",
+    "vocabId": "V078"
+  },
+  {
+    "id": "E08-5-0294",
+    "type": "cloze",
+    "prompt": "Ellos ___ (hacer) otra prueba si fuera necesario.",
+    "answers": [
+      "harían"
+    ],
+    "explanationIt": "Condizionale irregolare.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-5-0295",
+    "type": "cloze",
+    "prompt": "¿Tú ___ (poder) ayudarme, por favor?",
+    "answers": [
+      "podrías"
+    ],
+    "explanationIt": "Richiesta cortese.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-5-0296",
+    "type": "dictation",
+    "audioText": "Clara explicó que su hermano nunca quiso acusar a nadie sin pruebas.",
+    "answers": [
+      "Clara explicó que su hermano nunca quiso acusar a nadie sin pruebas."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E08-5-0297",
+    "type": "writing",
+    "prompt": "¿Qué harías si tuvieras más tiempo libre?",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E08-6-0298",
+    "type": "translation",
+    "prompt": "chiuso",
+    "answers": [
+      "cerrado"
+    ],
+    "direction": "it-es",
+    "vocabId": "V079"
+  },
+  {
+    "id": "E08-6-0299",
+    "type": "translation",
+    "prompt": "error",
+    "answers": [
+      "errore"
+    ],
+    "direction": "es-it",
+    "vocabId": "V080"
+  },
+  {
+    "id": "E08-6-0300",
+    "type": "translation",
+    "prompt": "consigliare",
+    "answers": [
+      "aconsejar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V071"
+  },
+  {
+    "id": "E08-6-0301",
+    "type": "cloze",
+    "prompt": "Yo ___ (ir) ayer, pero estaba enfermo.",
+    "answers": [
+      "habría ido"
+    ],
+    "explanationIt": "Azione non realizzata.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-6-0302",
+    "type": "cloze",
+    "prompt": "Sin tu ayuda, nosotros no ___ (terminar) ayer.",
+    "answers": [
+      "habríamos terminado"
+    ],
+    "explanationIt": "Ipotesi passata.",
+    "grammarId": "G08",
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+  },
+  {
+    "id": "E08-6-0303",
+    "type": "comprehension",
+    "prompt": "¿Qué encontraron dentro del armario?",
+    "referenceAnswer": "Una carta de Mateo.",
+    "grading": "self",
+    "chapterId": "C08"
+  },
+  {
+    "id": "E08-6-0304",
+    "type": "writing",
+    "prompt": "¿Qué harías si tuvieras más tiempo libre?",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E09-1-0305",
+    "type": "translation",
+    "prompt": "aprobación",
+    "answers": [
+      "approvazione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V084"
+  },
+  {
+    "id": "E09-1-0306",
+    "type": "translation",
+    "prompt": "versione",
+    "answers": [
+      "versión"
+    ],
+    "direction": "it-es",
+    "vocabId": "V085"
+  },
+  {
+    "id": "E09-1-0307",
+    "type": "translation",
+    "prompt": "asegurar",
+    "answers": [
+      "assicurare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V086"
+  },
+  {
+    "id": "E09-1-0308",
+    "type": "cloze",
+    "prompt": "Quiero que tú ___ (venir) mañana.",
+    "answers": [
+      "vengas"
+    ],
+    "explanationIt": "Desiderio.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-1-0309",
+    "type": "cloze",
+    "prompt": "Espero que nosotros ___ (poder) terminar.",
+    "answers": [
+      "podamos"
+    ],
+    "explanationIt": "Speranza.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-1-0310",
+    "type": "comprehension",
+    "prompt": "¿Qué fecha deben revisar?",
+    "referenceAnswer": "La fecha de aprobación.",
+    "grading": "self",
+    "chapterId": "C09"
+  },
+  {
+    "id": "E09-2-0311",
+    "type": "translation",
+    "prompt": "dubbio",
+    "answers": [
+      "duda"
+    ],
+    "direction": "it-es",
+    "vocabId": "V087"
+  },
+  {
+    "id": "E09-2-0312",
+    "type": "translation",
+    "prompt": "para que",
+    "answers": [
+      "affinché"
+    ],
+    "direction": "es-it",
+    "vocabId": "V088"
+  },
+  {
+    "id": "E09-2-0313",
+    "type": "translation",
+    "prompt": "magari",
+    "answers": [
+      "ojalá"
+    ],
+    "direction": "it-es",
+    "vocabId": "V089"
+  },
+  {
+    "id": "E09-2-0314",
+    "type": "cloze",
+    "prompt": "Es necesario que ellos ___ (revisar) el plano.",
+    "answers": [
+      "revisen"
+    ],
+    "explanationIt": "Necessità.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-2-0315",
+    "type": "cloze",
+    "prompt": "Te lo explico para que lo ___ (entender).",
+    "answers": [
+      "entiendas"
+    ],
+    "explanationIt": "Finalità.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-2-0316",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "terminar.",
+      "podamos",
+      "nosotros",
+      "que",
+      "Espero"
+    ],
+    "answers": [
+      "Espero que nosotros podamos terminar."
+    ],
+    "explanationIt": "Speranza."
+  },
+  {
+    "id": "E09-3-0317",
+    "type": "translation",
+    "prompt": "mejora",
+    "answers": [
+      "miglioramento"
+    ],
+    "direction": "es-it",
+    "vocabId": "V090"
+  },
+  {
+    "id": "E09-3-0318",
+    "type": "translation",
+    "prompt": "convocare",
+    "answers": [
+      "convocar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V081"
+  },
+  {
+    "id": "E09-3-0319",
+    "type": "translation",
+    "prompt": "culpar",
+    "answers": [
+      "incolpare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V082"
+  },
+  {
+    "id": "E09-3-0320",
+    "type": "cloze",
+    "prompt": "No creo que eso ___ (ser) correcto.",
+    "answers": [
+      "sea"
+    ],
+    "explanationIt": "Dubbio.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-3-0321",
+    "type": "cloze",
+    "prompt": "Ojalá ella ___ (tener) tiempo.",
+    "answers": [
+      "tenga"
+    ],
+    "explanationIt": "Desiderio.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-3-0322",
+    "type": "cloze",
+    "prompt": "Revisamos las versiones ___ todos consulten el plano correcto.",
+    "answers": [
+      "para que"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: para que. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E09-4-0323",
+    "type": "translation",
+    "prompt": "punire",
+    "answers": [
+      "castigar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V083"
+  },
+  {
+    "id": "E09-4-0324",
+    "type": "translation",
+    "prompt": "aprobación",
+    "answers": [
+      "approvazione"
+    ],
+    "direction": "es-it",
+    "vocabId": "V084"
+  },
+  {
+    "id": "E09-4-0325",
+    "type": "translation",
+    "prompt": "versione",
+    "answers": [
+      "versión"
+    ],
+    "direction": "it-es",
+    "vocabId": "V085"
+  },
+  {
+    "id": "E09-4-0326",
+    "type": "cloze",
+    "prompt": "Espero que nosotros ___ (poder) terminar.",
+    "answers": [
+      "podamos"
+    ],
+    "explanationIt": "Speranza.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-4-0327",
+    "type": "cloze",
+    "prompt": "Quiero que tú ___ (venir) mañana.",
+    "answers": [
+      "vengas"
+    ],
+    "explanationIt": "Desiderio.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-4-0328",
+    "type": "writing",
+    "prompt": "Explica qué necesitas que haga un compañero.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E09-5-0329",
+    "type": "translation",
+    "prompt": "asegurar",
+    "answers": [
+      "assicurare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V086"
+  },
+  {
+    "id": "E09-5-0330",
+    "type": "translation",
+    "prompt": "dubbio",
+    "answers": [
+      "duda"
+    ],
+    "direction": "it-es",
+    "vocabId": "V087"
+  },
+  {
+    "id": "E09-5-0331",
+    "type": "translation",
+    "prompt": "para que",
+    "answers": [
+      "affinché"
+    ],
+    "direction": "es-it",
+    "vocabId": "V088"
+  },
+  {
+    "id": "E09-5-0332",
+    "type": "cloze",
+    "prompt": "Te lo explico para que lo ___ (entender).",
+    "answers": [
+      "entiendas"
+    ],
+    "explanationIt": "Finalità.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-5-0333",
+    "type": "cloze",
+    "prompt": "Es necesario que ellos ___ (revisar) el plano.",
+    "answers": [
+      "revisen"
+    ],
+    "explanationIt": "Necessità.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-5-0334",
+    "type": "dictation",
+    "audioText": "De vuelta en la fábrica, Lucía pide que Elena convoque una reunión.",
+    "answers": [
+      "De vuelta en la fábrica, Lucía pide que Elena convoque una reunión."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E09-5-0335",
+    "type": "writing",
+    "prompt": "Expresa tres deseos para este año.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E09-6-0336",
+    "type": "translation",
+    "prompt": "magari",
+    "answers": [
+      "ojalá"
+    ],
+    "direction": "it-es",
+    "vocabId": "V089"
+  },
+  {
+    "id": "E09-6-0337",
+    "type": "translation",
+    "prompt": "mejora",
+    "answers": [
+      "miglioramento"
+    ],
+    "direction": "es-it",
+    "vocabId": "V090"
+  },
+  {
+    "id": "E09-6-0338",
+    "type": "translation",
+    "prompt": "convocare",
+    "answers": [
+      "convocar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V081"
+  },
+  {
+    "id": "E09-6-0339",
+    "type": "cloze",
+    "prompt": "Ojalá ella ___ (tener) tiempo.",
+    "answers": [
+      "tenga"
+    ],
+    "explanationIt": "Desiderio.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-6-0340",
+    "type": "cloze",
+    "prompt": "No creo que eso ___ (ser) correcto.",
+    "answers": [
+      "sea"
+    ],
+    "explanationIt": "Dubbio.",
+    "grammarId": "G09",
+    "hintIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir."
+  },
+  {
+    "id": "E09-6-0341",
+    "type": "comprehension",
+    "prompt": "¿Qué fecha deben revisar?",
+    "referenceAnswer": "La fecha de aprobación.",
+    "grading": "self",
+    "chapterId": "C09"
+  },
+  {
+    "id": "E09-6-0342",
+    "type": "writing",
+    "prompt": "Expresa tres deseos para este año.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E10-1-0343",
+    "type": "translation",
+    "prompt": "confesar",
+    "answers": [
+      "confessare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V094"
+  },
+  {
+    "id": "E10-1-0344",
+    "type": "translation",
+    "prompt": "indagare",
+    "answers": [
+      "investigar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V095"
+  },
+  {
+    "id": "E10-1-0345",
+    "type": "translation",
+    "prompt": "evitar",
+    "answers": [
+      "evitare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V096"
+  },
+  {
+    "id": "E10-1-0346",
+    "type": "cloze",
+    "prompt": "Me alegra que tú ___ (venir) hoy.",
+    "answers": [
+      "hayas venido"
+    ],
+    "explanationIt": "Perfecto de subjuntivo.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-1-0347",
+    "type": "cloze",
+    "prompt": "Quería que nosotros ___ (hacer) la prueba.",
+    "answers": [
+      "hiciéramos",
+      "hiciésemos"
+    ],
+    "explanationIt": "Imperfecto.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-1-0348",
+    "type": "comprehension",
+    "prompt": "¿Quién había enviado los mensajes?",
+    "referenceAnswer": "Andrés.",
+    "grading": "self",
+    "chapterId": "C10"
+  },
+  {
+    "id": "E10-2-0349",
+    "type": "translation",
+    "prompt": "accadere",
+    "answers": [
+      "ocurrir"
+    ],
+    "direction": "it-es",
+    "vocabId": "V097"
+  },
+  {
+    "id": "E10-2-0350",
+    "type": "translation",
+    "prompt": "pausa",
+    "answers": [
+      "pausa"
+    ],
+    "direction": "es-it",
+    "vocabId": "V098"
+  },
+  {
+    "id": "E10-2-0351",
+    "type": "translation",
+    "prompt": "intenzione",
+    "answers": [
+      "intención"
+    ],
+    "direction": "it-es",
+    "vocabId": "V099"
+  },
+  {
+    "id": "E10-2-0352",
+    "type": "cloze",
+    "prompt": "Dudo que ellos ___ (ver) el documento ya.",
+    "answers": [
+      "hayan visto"
+    ],
+    "explanationIt": "Dubbio su evento concluso.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-2-0353",
+    "type": "cloze",
+    "prompt": "Me sorprende que ella ___ (decir) eso hoy.",
+    "answers": [
+      "haya dicho"
+    ],
+    "explanationIt": "Perfecto.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-2-0354",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "prueba.",
+      "la",
+      "hiciéramos",
+      "nosotros",
+      "que",
+      "Quería"
+    ],
+    "answers": [
+      "Quería que nosotros hiciéramos la prueba."
+    ],
+    "explanationIt": "Imperfecto."
+  },
+  {
+    "id": "E10-3-0355",
+    "type": "translation",
+    "prompt": "proponer",
+    "answers": [
+      "proporre"
+    ],
+    "direction": "es-it",
+    "vocabId": "V100"
+  },
+  {
+    "id": "E10-3-0356",
+    "type": "translation",
+    "prompt": "registro",
+    "answers": [
+      "registro"
+    ],
+    "direction": "it-es",
+    "vocabId": "V091"
+  },
+  {
+    "id": "E10-3-0357",
+    "type": "translation",
+    "prompt": "hecho",
+    "answers": [
+      "fatto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V092"
+  },
+  {
+    "id": "E10-3-0358",
+    "type": "cloze",
+    "prompt": "Ayer pidió que yo ___ (revisar) el plano.",
+    "answers": [
+      "revisara",
+      "revisase"
+    ],
+    "explanationIt": "Imperfecto dopo richiesta passata.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-3-0359",
+    "type": "cloze",
+    "prompt": "Si tú ___ (tener) tiempo, podrías ayudar.",
+    "answers": [
+      "tuvieras",
+      "tuvieses"
+    ],
+    "explanationIt": "Ipotesi.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-3-0360",
+    "type": "cloze",
+    "prompt": "Pablo no quiere castigar a Andrés; ___, quiere mejorar el proceso.",
+    "answers": [
+      "de hecho"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: de hecho. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E10-4-0361",
+    "type": "translation",
+    "prompt": "conclusione",
+    "answers": [
+      "conclusión"
+    ],
+    "direction": "it-es",
+    "vocabId": "V093"
+  },
+  {
+    "id": "E10-4-0362",
+    "type": "translation",
+    "prompt": "confesar",
+    "answers": [
+      "confessare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V094"
+  },
+  {
+    "id": "E10-4-0363",
+    "type": "translation",
+    "prompt": "indagare",
+    "answers": [
+      "investigar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V095"
+  },
+  {
+    "id": "E10-4-0364",
+    "type": "cloze",
+    "prompt": "Quería que nosotros ___ (hacer) la prueba.",
+    "answers": [
+      "hiciéramos",
+      "hiciésemos"
+    ],
+    "explanationIt": "Imperfecto.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-4-0365",
+    "type": "cloze",
+    "prompt": "Me alegra que tú ___ (venir) hoy.",
+    "answers": [
+      "hayas venido"
+    ],
+    "explanationIt": "Perfecto de subjuntivo.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-4-0366",
+    "type": "writing",
+    "prompt": "Describe una petición que hizo tu responsable.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E10-5-0367",
+    "type": "translation",
+    "prompt": "evitar",
+    "answers": [
+      "evitare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V096"
+  },
+  {
+    "id": "E10-5-0368",
+    "type": "translation",
+    "prompt": "accadere",
+    "answers": [
+      "ocurrir"
+    ],
+    "direction": "it-es",
+    "vocabId": "V097"
+  },
+  {
+    "id": "E10-5-0369",
+    "type": "translation",
+    "prompt": "pausa",
+    "answers": [
+      "pausa"
+    ],
+    "direction": "es-it",
+    "vocabId": "V098"
+  },
+  {
+    "id": "E10-5-0370",
+    "type": "cloze",
+    "prompt": "Me sorprende que ella ___ (decir) eso hoy.",
+    "answers": [
+      "haya dicho"
+    ],
+    "explanationIt": "Perfecto.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-5-0371",
+    "type": "cloze",
+    "prompt": "Dudo que ellos ___ (ver) el documento ya.",
+    "answers": [
+      "hayan visto"
+    ],
+    "explanationIt": "Dubbio su evento concluso.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-5-0372",
+    "type": "dictation",
+    "audioText": "Elena se alegra de que Pablo y Lucía hayan encontrado la carta.",
+    "answers": [
+      "Elena se alegra de que Pablo y Lucía hayan encontrado la carta."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E10-5-0373",
+    "type": "writing",
+    "prompt": "Cuenta algo que te alegra que haya sucedido.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E10-6-0374",
+    "type": "translation",
+    "prompt": "intenzione",
+    "answers": [
+      "intención"
+    ],
+    "direction": "it-es",
+    "vocabId": "V099"
+  },
+  {
+    "id": "E10-6-0375",
+    "type": "translation",
+    "prompt": "proponer",
+    "answers": [
+      "proporre"
+    ],
+    "direction": "es-it",
+    "vocabId": "V100"
+  },
+  {
+    "id": "E10-6-0376",
+    "type": "translation",
+    "prompt": "registro",
+    "answers": [
+      "registro"
+    ],
+    "direction": "it-es",
+    "vocabId": "V091"
+  },
+  {
+    "id": "E10-6-0377",
+    "type": "cloze",
+    "prompt": "Si tú ___ (tener) tiempo, podrías ayudar.",
+    "answers": [
+      "tuvieras",
+      "tuvieses"
+    ],
+    "explanationIt": "Ipotesi.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-6-0378",
+    "type": "cloze",
+    "prompt": "Ayer pidió que yo ___ (revisar) el plano.",
+    "answers": [
+      "revisara",
+      "revisase"
+    ],
+    "explanationIt": "Imperfecto dopo richiesta passata.",
+    "grammarId": "G10",
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+  },
+  {
+    "id": "E10-6-0379",
+    "type": "comprehension",
+    "prompt": "¿Quién había enviado los mensajes?",
+    "referenceAnswer": "Andrés.",
+    "grading": "self",
+    "chapterId": "C10"
+  },
+  {
+    "id": "E10-6-0380",
+    "type": "writing",
+    "prompt": "Cuenta algo que te alegra que haya sucedido.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E11-1-0381",
+    "type": "translation",
+    "prompt": "quizá",
+    "answers": [
+      "forse"
+    ],
+    "direction": "es-it",
+    "vocabId": "V104"
+  },
+  {
+    "id": "E11-1-0382",
+    "type": "translation",
+    "prompt": "tracciabilità",
+    "answers": [
+      "trazabilidad"
+    ],
+    "direction": "it-es",
+    "vocabId": "V105"
+  },
+  {
+    "id": "E11-1-0383",
+    "type": "translation",
+    "prompt": "acción correctiva",
+    "answers": [
+      "azione correttiva"
+    ],
+    "direction": "es-it",
+    "vocabId": "V106"
+  },
+  {
+    "id": "E11-1-0384",
+    "type": "cloze",
+    "prompt": "Si yo ___ (saber) la verdad entonces, habría hablado.",
+    "answers": [
+      "hubiera sabido",
+      "hubiese sabido"
+    ],
+    "explanationIt": "Ipotesi passata.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-1-0385",
+    "type": "cloze",
+    "prompt": "Si ellos hubieran revisado el plano, no ___ (cometer) el error.",
+    "answers": [
+      "habrían cometido"
+    ],
+    "explanationIt": "Conseguenza ipotetica passata.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-1-0386",
+    "type": "comprehension",
+    "prompt": "¿Qué propone implantar Lucía?",
+    "referenceAnswer": "Un registro digital.",
+    "grading": "self",
+    "chapterId": "C11"
+  },
+  {
+    "id": "E11-2-0387",
+    "type": "translation",
+    "prompt": "rischio",
+    "answers": [
+      "riesgo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V107"
+  },
+  {
+    "id": "E11-2-0388",
+    "type": "translation",
+    "prompt": "requisito",
+    "answers": [
+      "requisito"
+    ],
+    "direction": "es-it",
+    "vocabId": "V108"
+  },
+  {
+    "id": "E11-2-0389",
+    "type": "translation",
+    "prompt": "purché",
+    "answers": [
+      "siempre que"
+    ],
+    "direction": "it-es",
+    "vocabId": "V109"
+  },
+  {
+    "id": "E11-2-0390",
+    "type": "cloze",
+    "prompt": "Si tú estudias hoy, mañana ___ (recordar) más.",
+    "answers": [
+      "recordarás"
+    ],
+    "explanationIt": "Condizione reale.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-2-0391",
+    "type": "cloze",
+    "prompt": "Si ella ___ (venir) ayer, habría visto la prueba.",
+    "answers": [
+      "hubiera venido",
+      "hubiese venido"
+    ],
+    "explanationIt": "Condizione irreale passata.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-2-0392",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "error.",
+      "el",
+      "cometido",
+      "habrían",
+      "no",
+      "plano,",
+      "el",
+      "revisado",
+      "hubieran",
+      "ellos",
+      "Si"
+    ],
+    "answers": [
+      "Si ellos hubieran revisado el plano, no habrían cometido el error."
+    ],
+    "explanationIt": "Conseguenza ipotetica passata."
+  },
+  {
+    "id": "E11-3-0393",
+    "type": "translation",
+    "prompt": "detectar",
+    "answers": [
+      "rilevare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V110"
+  },
+  {
+    "id": "E11-3-0394",
+    "type": "translation",
+    "prompt": "implementare",
+    "answers": [
+      "implantar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V101"
+  },
+  {
+    "id": "E11-3-0395",
+    "type": "translation",
+    "prompt": "responsable",
+    "answers": [
+      "responsabile"
+    ],
+    "direction": "es-it",
+    "vocabId": "V102"
+  },
+  {
+    "id": "E11-3-0396",
+    "type": "cloze",
+    "prompt": "Si nosotros ___ (tener) tiempo, viajaríamos.",
+    "answers": [
+      "tuviéramos",
+      "tuviésemos"
+    ],
+    "explanationIt": "Ipotesi presente.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-3-0397",
+    "type": "cloze",
+    "prompt": "Si pudiera, yo ___ (cambiar) el proceso.",
+    "answers": [
+      "cambiaría"
+    ],
+    "explanationIt": "Condizionale.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-3-0398",
+    "type": "cloze",
+    "prompt": "___ hubieran controlado las versiones, habrían evitado el error.",
+    "answers": [
+      "si"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: si. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E11-4-0399",
+    "type": "translation",
+    "prompt": "sollevato",
+    "answers": [
+      "aliviado"
+    ],
+    "direction": "it-es",
+    "vocabId": "V103"
+  },
+  {
+    "id": "E11-4-0400",
+    "type": "translation",
+    "prompt": "quizá",
+    "answers": [
+      "forse"
+    ],
+    "direction": "es-it",
+    "vocabId": "V104"
+  },
+  {
+    "id": "E11-4-0401",
+    "type": "translation",
+    "prompt": "tracciabilità",
+    "answers": [
+      "trazabilidad"
+    ],
+    "direction": "it-es",
+    "vocabId": "V105"
+  },
+  {
+    "id": "E11-4-0402",
+    "type": "cloze",
+    "prompt": "Si ellos hubieran revisado el plano, no ___ (cometer) el error.",
+    "answers": [
+      "habrían cometido"
+    ],
+    "explanationIt": "Conseguenza ipotetica passata.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-4-0403",
+    "type": "cloze",
+    "prompt": "Si yo ___ (saber) la verdad entonces, habría hablado.",
+    "answers": [
+      "hubiera sabido",
+      "hubiese sabido"
+    ],
+    "explanationIt": "Ipotesi passata.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-4-0404",
+    "type": "writing",
+    "prompt": "Propón una acción correctiva y explica su efecto.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E11-5-0405",
+    "type": "translation",
+    "prompt": "acción correctiva",
+    "answers": [
+      "azione correttiva"
+    ],
+    "direction": "es-it",
+    "vocabId": "V106"
+  },
+  {
+    "id": "E11-5-0406",
+    "type": "translation",
+    "prompt": "rischio",
+    "answers": [
+      "riesgo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V107"
+  },
+  {
+    "id": "E11-5-0407",
+    "type": "translation",
+    "prompt": "requisito",
+    "answers": [
+      "requisito"
+    ],
+    "direction": "es-it",
+    "vocabId": "V108"
+  },
+  {
+    "id": "E11-5-0408",
+    "type": "cloze",
+    "prompt": "Si ella ___ (venir) ayer, habría visto la prueba.",
+    "answers": [
+      "hubiera venido",
+      "hubiese venido"
+    ],
+    "explanationIt": "Condizione irreale passata.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-5-0409",
+    "type": "cloze",
+    "prompt": "Si tú estudias hoy, mañana ___ (recordar) más.",
+    "answers": [
+      "recordarás"
+    ],
+    "explanationIt": "Condizione reale.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-5-0410",
+    "type": "dictation",
+    "audioText": "Si la empresa hubiera controlado las versiones de los planos en 2012, el error no habría llegado a producción.",
+    "answers": [
+      "Si la empresa hubiera controlado las versiones de los planos en 2012, el error no habría llegado a producción."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E11-5-0411",
+    "type": "writing",
+    "prompt": "Cuenta qué habrías hecho de otra manera.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E11-6-0412",
+    "type": "translation",
+    "prompt": "purché",
+    "answers": [
+      "siempre que"
+    ],
+    "direction": "it-es",
+    "vocabId": "V109"
+  },
+  {
+    "id": "E11-6-0413",
+    "type": "translation",
+    "prompt": "detectar",
+    "answers": [
+      "rilevare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V110"
+  },
+  {
+    "id": "E11-6-0414",
+    "type": "translation",
+    "prompt": "implementare",
+    "answers": [
+      "implantar"
+    ],
+    "direction": "it-es",
+    "vocabId": "V101"
+  },
+  {
+    "id": "E11-6-0415",
+    "type": "cloze",
+    "prompt": "Si pudiera, yo ___ (cambiar) el proceso.",
+    "answers": [
+      "cambiaría"
+    ],
+    "explanationIt": "Condizionale.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-6-0416",
+    "type": "cloze",
+    "prompt": "Si nosotros ___ (tener) tiempo, viajaríamos.",
+    "answers": [
+      "tuviéramos",
+      "tuviésemos"
+    ],
+    "explanationIt": "Ipotesi presente.",
+    "grammarId": "G11",
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+  },
+  {
+    "id": "E11-6-0417",
+    "type": "comprehension",
+    "prompt": "¿Qué propone implantar Lucía?",
+    "referenceAnswer": "Un registro digital.",
+    "grading": "self",
+    "chapterId": "C11"
+  },
+  {
+    "id": "E11-6-0418",
+    "type": "writing",
+    "prompt": "Cuenta qué habrías hecho de otra manera.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E12-1-0419",
+    "type": "translation",
+    "prompt": "resultado",
+    "answers": [
+      "risultato"
+    ],
+    "direction": "es-it",
+    "vocabId": "V114"
+  },
+  {
+    "id": "E12-1-0420",
+    "type": "translation",
+    "prompt": "monitoraggio",
+    "answers": [
+      "seguimiento"
+    ],
+    "direction": "it-es",
+    "vocabId": "V115"
+  },
+  {
+    "id": "E12-1-0421",
+    "type": "translation",
+    "prompt": "auditoría",
+    "answers": [
+      "audit"
+    ],
+    "direction": "es-it",
+    "vocabId": "V116"
+  },
+  {
+    "id": "E12-1-0422",
+    "type": "cloze",
+    "prompt": "Ayer, mientras yo ___ (trabajar), llegó Mateo.",
+    "answers": [
+      "trabajaba"
+    ],
+    "explanationIt": "Sfondo.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-1-0423",
+    "type": "cloze",
+    "prompt": "Mañana yo ___ (presentar) los resultados.",
+    "answers": [
+      "presentaré"
+    ],
+    "explanationIt": "Futuro.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-1-0424",
+    "type": "comprehension",
+    "prompt": "¿Quién llega con Clara?",
+    "referenceAnswer": "Mateo.",
+    "grading": "self",
+    "chapterId": "C12"
+  },
+  {
+    "id": "E12-2-0425",
+    "type": "translation",
+    "prompt": "rilievo",
+    "answers": [
+      "hallazgo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V117"
+  },
+  {
+    "id": "E12-2-0426",
+    "type": "translation",
+    "prompt": "cumplir",
+    "answers": [
+      "rispettare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V118"
+  },
+  {
+    "id": "E12-2-0427",
+    "type": "translation",
+    "prompt": "pertanto",
+    "answers": [
+      "por lo tanto"
+    ],
+    "direction": "it-es",
+    "vocabId": "V119"
+  },
+  {
+    "id": "E12-2-0428",
+    "type": "cloze",
+    "prompt": "Cuando llegó, ya ___ (terminar, nosotros) la prueba.",
+    "answers": [
+      "habíamos terminado"
+    ],
+    "explanationIt": "Anteriorità.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-2-0429",
+    "type": "cloze",
+    "prompt": "Hoy ellos ___ (hacer) una auditoría.",
+    "answers": [
+      "han hecho"
+    ],
+    "explanationIt": "Periodo aperto.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-2-0430",
+    "type": "reorder",
+    "prompt": "Ricostruisci la frase",
+    "tokens": [
+      "resultados.",
+      "los",
+      "presentaré",
+      "yo",
+      "Mañana"
+    ],
+    "answers": [
+      "Mañana yo presentaré los resultados."
+    ],
+    "explanationIt": "Futuro."
+  },
+  {
+    "id": "E12-3-0431",
+    "type": "translation",
+    "prompt": "de hecho",
+    "answers": [
+      "infatti"
+    ],
+    "direction": "es-it",
+    "vocabId": "V120"
+  },
+  {
+    "id": "E12-3-0432",
+    "type": "translation",
+    "prompt": "in sospeso",
+    "answers": [
+      "pendiente"
+    ],
+    "direction": "it-es",
+    "vocabId": "V111"
+  },
+  {
+    "id": "E12-3-0433",
+    "type": "translation",
+    "prompt": "satisfecho",
+    "answers": [
+      "soddisfatto"
+    ],
+    "direction": "es-it",
+    "vocabId": "V112"
+  },
+  {
+    "id": "E12-3-0434",
+    "type": "cloze",
+    "prompt": "Espero que vosotros ___ (seguir) preguntando.",
+    "answers": [
+      "sigáis"
+    ],
+    "explanationIt": "Congiuntivo.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-3-0435",
+    "type": "cloze",
+    "prompt": "Si lo hubiera sabido, te lo ___ (decir).",
+    "answers": [
+      "habría dicho"
+    ],
+    "explanationIt": "Ipotesi passata.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-3-0436",
+    "type": "cloze",
+    "prompt": "Quedan mejoras pendientes; ___, Elena está satisfecha.",
+    "answers": [
+      "sin embargo"
+    ],
+    "grading": "self_or_exact",
+    "explanationIt": "Soluzione modello: sin embargo. Valuta anche altri connettivi coerenti."
+  },
+  {
+    "id": "E12-4-0437",
+    "type": "translation",
+    "prompt": "reato",
+    "answers": [
+      "delito"
+    ],
+    "direction": "it-es",
+    "vocabId": "V113"
+  },
+  {
+    "id": "E12-4-0438",
+    "type": "translation",
+    "prompt": "resultado",
+    "answers": [
+      "risultato"
+    ],
+    "direction": "es-it",
+    "vocabId": "V114"
+  },
+  {
+    "id": "E12-4-0439",
+    "type": "translation",
+    "prompt": "monitoraggio",
+    "answers": [
+      "seguimiento"
+    ],
+    "direction": "it-es",
+    "vocabId": "V115"
+  },
+  {
+    "id": "E12-4-0440",
+    "type": "cloze",
+    "prompt": "Mañana yo ___ (presentar) los resultados.",
+    "answers": [
+      "presentaré"
+    ],
+    "explanationIt": "Futuro.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-4-0441",
+    "type": "cloze",
+    "prompt": "Ayer, mientras yo ___ (trabajar), llegó Mateo.",
+    "answers": [
+      "trabajaba"
+    ],
+    "explanationIt": "Sfondo.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-4-0442",
+    "type": "writing",
+    "prompt": "Escribe un correo breve con los resultados de una prueba.",
+    "grading": "self",
+    "rubric": [
+      "Usa almeno due termini tecnici",
+      "Controlla persona e tempo verbale",
+      "Scrivi 3–5 frasi"
+    ]
+  },
+  {
+    "id": "E12-5-0443",
+    "type": "translation",
+    "prompt": "auditoría",
+    "answers": [
+      "audit"
+    ],
+    "direction": "es-it",
+    "vocabId": "V116"
+  },
+  {
+    "id": "E12-5-0444",
+    "type": "translation",
+    "prompt": "rilievo",
+    "answers": [
+      "hallazgo"
+    ],
+    "direction": "it-es",
+    "vocabId": "V117"
+  },
+  {
+    "id": "E12-5-0445",
+    "type": "translation",
+    "prompt": "cumplir",
+    "answers": [
+      "rispettare"
+    ],
+    "direction": "es-it",
+    "vocabId": "V118"
+  },
+  {
+    "id": "E12-5-0446",
+    "type": "cloze",
+    "prompt": "Hoy ellos ___ (hacer) una auditoría.",
+    "answers": [
+      "han hecho"
+    ],
+    "explanationIt": "Periodo aperto.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-5-0447",
+    "type": "cloze",
+    "prompt": "Cuando llegó, ya ___ (terminar, nosotros) la prueba.",
+    "answers": [
+      "habíamos terminado"
+    ],
+    "explanationIt": "Anteriorità.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-5-0448",
+    "type": "dictation",
+    "audioText": "El día de la presentación, Clara llega acompañada de un hombre mayor.",
+    "answers": [
+      "El día de la presentación, Clara llega acompañada de un hombre mayor."
+    ],
+    "locale": "es-ES"
+  },
+  {
+    "id": "E12-5-0449",
+    "type": "writing",
+    "prompt": "Resume la historia y explica qué te ha gustado.",
+    "grading": "self",
+    "rubric": [
+      "Scrivi 4–6 frasi",
+      "Usa il tempo della settimana",
+      "Usa almeno un connettivo"
+    ]
+  },
+  {
+    "id": "E12-6-0450",
+    "type": "translation",
+    "prompt": "pertanto",
+    "answers": [
+      "por lo tanto"
+    ],
+    "direction": "it-es",
+    "vocabId": "V119"
+  },
+  {
+    "id": "E12-6-0451",
+    "type": "translation",
+    "prompt": "de hecho",
+    "answers": [
+      "infatti"
+    ],
+    "direction": "es-it",
+    "vocabId": "V120"
+  },
+  {
+    "id": "E12-6-0452",
+    "type": "translation",
+    "prompt": "in sospeso",
+    "answers": [
+      "pendiente"
+    ],
+    "direction": "it-es",
+    "vocabId": "V111"
+  },
+  {
+    "id": "E12-6-0453",
+    "type": "cloze",
+    "prompt": "Si lo hubiera sabido, te lo ___ (decir).",
+    "answers": [
+      "habría dicho"
+    ],
+    "explanationIt": "Ipotesi passata.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-6-0454",
+    "type": "cloze",
+    "prompt": "Espero que vosotros ___ (seguir) preguntando.",
+    "answers": [
+      "sigáis"
+    ],
+    "explanationIt": "Congiuntivo.",
+    "grammarId": "G12",
+    "hintIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises."
+  },
+  {
+    "id": "E12-6-0455",
+    "type": "comprehension",
+    "prompt": "¿Quién llega con Clara?",
+    "referenceAnswer": "Mateo.",
+    "grading": "self",
+    "chapterId": "C12"
+  },
+  {
+    "id": "E12-6-0456",
+    "type": "writing",
+    "prompt": "Resume la historia y explica qué te ha gustado.",
+    "grading": "self",
+    "rubric": [
+      "Coerenza",
+      "Lessico",
+      "Coniugazione"
+    ]
+  },
+  {
+    "id": "E01-3-0457",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Cada día yo ___ (ir) al trabajo.",
+        "answers": [
+          "voy"
+        ],
+        "explanationIt": "Ir è irregolare alla prima persona."
+      },
+      {
+        "prompt": "La máquina ___ (estar) apagada ahora.",
+        "answers": [
+          "está"
+        ],
+        "explanationIt": "Stato attuale."
+      },
+      {
+        "prompt": "Nosotros ___ (tener) dos turnos.",
+        "answers": [
+          "tenemos"
+        ],
+        "explanationIt": "Presente di tener."
+      },
+      {
+        "prompt": "El acero ___ (ser) un material resistente.",
+        "answers": [
+          "es"
+        ],
+        "explanationIt": "Caratteristica."
+      },
+      {
+        "prompt": "Yo ___ (hacer) el control cada mañana.",
+        "answers": [
+          "hago"
+        ],
+        "explanationIt": "Prima persona irregolare."
+      },
+      {
+        "prompt": "Ellos ___ (conocer) el proceso.",
+        "answers": [
+          "conocen"
+        ],
+        "explanationIt": "Presente plurale."
+      }
+    ],
+    "chapterId": "C01"
+  },
+  {
+    "id": "E02-3-0458",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Hoy yo ___ (hacer) tres controles.",
+        "answers": [
+          "he hecho"
+        ],
+        "explanationIt": "Periodo aperto e participio irregolare."
+      },
+      {
+        "prompt": "Esta semana nosotros ___ (ver) dos fallos.",
+        "answers": [
+          "hemos visto"
+        ],
+        "explanationIt": "Haber + visto."
+      },
+      {
+        "prompt": "¿Tú ___ (abrir) la caja hoy?",
+        "answers": [
+          "has abierto"
+        ],
+        "explanationIt": "Seconda persona."
+      },
+      {
+        "prompt": "Hoy ellos ___ (escribir) el informe.",
+        "answers": [
+          "han escrito"
+        ],
+        "explanationIt": "Participio irregolare."
+      },
+      {
+        "prompt": "Esta mañana ella ___ (poner) la etiqueta.",
+        "answers": [
+          "ha puesto"
+        ],
+        "explanationIt": "Participio puesto."
+      },
+      {
+        "prompt": "Hoy el equipo ___ (resolver) el problema.",
+        "answers": [
+          "ha resuelto"
+        ],
+        "explanationIt": "Participio resuelto."
+      }
+    ],
+    "chapterId": "C02"
+  },
+  {
+    "id": "E03-3-0459",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Ayer yo ___ (ir) al almacén.",
+        "answers": [
+          "fui"
+        ],
+        "explanationIt": "Ir, indefinido."
+      },
+      {
+        "prompt": "El lunes nosotros ___ (tener) una avería.",
+        "answers": [
+          "tuvimos"
+        ],
+        "explanationIt": "Radice tuv-."
+      },
+      {
+        "prompt": "Anoche ella ___ (hacer) una foto.",
+        "answers": [
+          "hizo"
+        ],
+        "explanationIt": "Forma irregular."
+      },
+      {
+        "prompt": "El año pasado ellos ___ (venir) a Madrid.",
+        "answers": [
+          "vinieron"
+        ],
+        "explanationIt": "Radice vin-."
+      },
+      {
+        "prompt": "Ayer tú ___ (decir) la verdad.",
+        "answers": [
+          "dijiste"
+        ],
+        "explanationIt": "Radice dij-."
+      },
+      {
+        "prompt": "El martes Pablo ___ (reparar) el sensor.",
+        "answers": [
+          "reparó"
+        ],
+        "explanationIt": "Evento concluso."
+      }
+    ],
+    "chapterId": "C03"
+  },
+  {
+    "id": "E04-3-0460",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "De niño yo ___ (ir) al parque cada día.",
+        "answers": [
+          "iba"
+        ],
+        "explanationIt": "Abitudine passata."
+      },
+      {
+        "prompt": "Antes nosotros ___ (trabajar) de noche.",
+        "answers": [
+          "trabajábamos"
+        ],
+        "explanationIt": "Imperfetto -ar."
+      },
+      {
+        "prompt": "La fábrica ___ (ser) pequeña en 2010.",
+        "answers": [
+          "era"
+        ],
+        "explanationIt": "Descrizione."
+      },
+      {
+        "prompt": "Ella ___ (leer) cuando sonó el teléfono.",
+        "answers": [
+          "leía"
+        ],
+        "explanationIt": "Azione in corso."
+      },
+      {
+        "prompt": "Ellos ___ (vivir) cerca del taller.",
+        "answers": [
+          "vivían"
+        ],
+        "explanationIt": "Sfondo."
+      },
+      {
+        "prompt": "Tú ___ (ver) esa máquina todos los días.",
+        "answers": [
+          "veías"
+        ],
+        "explanationIt": "Imperfetto irregolare."
+      }
+    ],
+    "chapterId": "C04"
+  },
+  {
+    "id": "E05-3-0461",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Mientras yo ___ (estar) midiendo, sonó la alarma.",
+        "answers": [
+          "estaba"
+        ],
+        "explanationIt": "Azione in corso."
+      },
+      {
+        "prompt": "Ayer, a las ocho, la máquina se ___ (parar).",
+        "answers": [
+          "paró"
+        ],
+        "explanationIt": "Evento puntuale."
+      },
+      {
+        "prompt": "Ahora estoy ___ (leer) el plano.",
+        "answers": [
+          "leyendo"
+        ],
+        "explanationIt": "Gerundio irregolare."
+      },
+      {
+        "prompt": "Antes la línea ___ (funcionar) bien cada día.",
+        "answers": [
+          "funcionaba"
+        ],
+        "explanationIt": "Abitudine."
+      },
+      {
+        "prompt": "Hoy hemos ___ (medir) cinco piezas.",
+        "answers": [
+          "medido"
+        ],
+        "explanationIt": "Participio."
+      },
+      {
+        "prompt": "Mientras hablábamos, Elena ___ (entrar) de repente.",
+        "answers": [
+          "entró"
+        ],
+        "explanationIt": "Evento che interrompe."
+      }
+    ],
+    "chapterId": "C05"
+  },
+  {
+    "id": "E06-3-0462",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Cuando llegué, ellos ya ___ (salir).",
+        "answers": [
+          "habían salido"
+        ],
+        "explanationIt": "Anteriorità."
+      },
+      {
+        "prompt": "Antes de la reunión yo ya ___ (leer) el informe.",
+        "answers": [
+          "había leído"
+        ],
+        "explanationIt": "Evento precedente."
+      },
+      {
+        "prompt": "Cuando llamaste, nosotros ya ___ (hacer) la prueba.",
+        "answers": [
+          "habíamos hecho"
+        ],
+        "explanationIt": "Haber imperfetto + participio."
+      },
+      {
+        "prompt": "Ella ya ___ (abrir) la puerta cuando llegamos.",
+        "answers": [
+          "había abierto"
+        ],
+        "explanationIt": "Anteriorità."
+      },
+      {
+        "prompt": "Tú ya ___ (ver) el plano antes de ayer.",
+        "answers": [
+          "habías visto"
+        ],
+        "explanationIt": "Seconda persona."
+      },
+      {
+        "prompt": "El sensor falló porque alguien lo ___ (desconectar) antes.",
+        "answers": [
+          "había desconectado"
+        ],
+        "explanationIt": "Causa precedente."
+      }
+    ],
+    "chapterId": "C06"
+  },
+  {
+    "id": "E07-3-0463",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Mañana yo ___ (hacer) la prueba.",
+        "answers": [
+          "haré"
+        ],
+        "explanationIt": "Radice har-."
+      },
+      {
+        "prompt": "El lunes nosotros ___ (viajar) a Madrid.",
+        "answers": [
+          "viajaremos"
+        ],
+        "explanationIt": "Infinito + emos."
+      },
+      {
+        "prompt": "Para mañana ellos ya ___ (terminar) el informe.",
+        "answers": [
+          "habrán terminado"
+        ],
+        "explanationIt": "Futuro composto."
+      },
+      {
+        "prompt": "Tú ___ (tener) tiempo mañana.",
+        "answers": [
+          "tendrás"
+        ],
+        "explanationIt": "Radice tendr-."
+      },
+      {
+        "prompt": "Ella ___ (poder) venir el viernes.",
+        "answers": [
+          "podrá"
+        ],
+        "explanationIt": "Radice podr-."
+      },
+      {
+        "prompt": "Para las seis yo ya ___ (enviar) el correo.",
+        "answers": [
+          "habré enviado"
+        ],
+        "explanationIt": "Completamento futuro."
+      }
+    ],
+    "chapterId": "C07"
+  },
+  {
+    "id": "E08-3-0464",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Yo ___ (revisar) el plano en tu lugar.",
+        "answers": [
+          "revisaría"
+        ],
+        "explanationIt": "Consiglio ipotetico."
+      },
+      {
+        "prompt": "¿Tú ___ (poder) ayudarme, por favor?",
+        "answers": [
+          "podrías"
+        ],
+        "explanationIt": "Richiesta cortese."
+      },
+      {
+        "prompt": "Sin tu ayuda, nosotros no ___ (terminar) ayer.",
+        "answers": [
+          "habríamos terminado"
+        ],
+        "explanationIt": "Ipotesi passata."
+      },
+      {
+        "prompt": "Ella ___ (preferir) trabajar en calidad.",
+        "answers": [
+          "preferiría"
+        ],
+        "explanationIt": "Desiderio."
+      },
+      {
+        "prompt": "Ellos ___ (hacer) otra prueba si fuera necesario.",
+        "answers": [
+          "harían"
+        ],
+        "explanationIt": "Condizionale irregolare."
+      },
+      {
+        "prompt": "Yo ___ (ir) ayer, pero estaba enfermo.",
+        "answers": [
+          "habría ido"
+        ],
+        "explanationIt": "Azione non realizzata."
+      }
+    ],
+    "chapterId": "C08"
+  },
+  {
+    "id": "E09-3-0465",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Quiero que tú ___ (venir) mañana.",
+        "answers": [
+          "vengas"
+        ],
+        "explanationIt": "Desiderio."
+      },
+      {
+        "prompt": "Es necesario que ellos ___ (revisar) el plano.",
+        "answers": [
+          "revisen"
+        ],
+        "explanationIt": "Necessità."
+      },
+      {
+        "prompt": "No creo que eso ___ (ser) correcto.",
+        "answers": [
+          "sea"
+        ],
+        "explanationIt": "Dubbio."
+      },
+      {
+        "prompt": "Espero que nosotros ___ (poder) terminar.",
+        "answers": [
+          "podamos"
+        ],
+        "explanationIt": "Speranza."
+      },
+      {
+        "prompt": "Te lo explico para que lo ___ (entender).",
+        "answers": [
+          "entiendas"
+        ],
+        "explanationIt": "Finalità."
+      },
+      {
+        "prompt": "Ojalá ella ___ (tener) tiempo.",
+        "answers": [
+          "tenga"
+        ],
+        "explanationIt": "Desiderio."
+      }
+    ],
+    "chapterId": "C09"
+  },
+  {
+    "id": "E10-3-0466",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Me alegra que tú ___ (venir) hoy.",
+        "answers": [
+          "hayas venido"
+        ],
+        "explanationIt": "Perfecto de subjuntivo."
+      },
+      {
+        "prompt": "Dudo que ellos ___ (ver) el documento ya.",
+        "answers": [
+          "hayan visto"
+        ],
+        "explanationIt": "Dubbio su evento concluso."
+      },
+      {
+        "prompt": "Ayer pidió que yo ___ (revisar) el plano.",
+        "answers": [
+          "revisara"
+        ],
+        "explanationIt": "Imperfecto dopo richiesta passata."
+      },
+      {
+        "prompt": "Quería que nosotros ___ (hacer) la prueba.",
+        "answers": [
+          "hiciéramos"
+        ],
+        "explanationIt": "Imperfecto."
+      },
+      {
+        "prompt": "Me sorprende que ella ___ (decir) eso hoy.",
+        "answers": [
+          "haya dicho"
+        ],
+        "explanationIt": "Perfecto."
+      },
+      {
+        "prompt": "Si tú ___ (tener) tiempo, podrías ayudar.",
+        "answers": [
+          "tuvieras"
+        ],
+        "explanationIt": "Ipotesi."
+      }
+    ],
+    "chapterId": "C10"
+  },
+  {
+    "id": "E11-3-0467",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Si yo ___ (saber) la verdad entonces, habría hablado.",
+        "answers": [
+          "hubiera sabido"
+        ],
+        "explanationIt": "Ipotesi passata."
+      },
+      {
+        "prompt": "Si tú estudias hoy, mañana ___ (recordar) más.",
+        "answers": [
+          "recordarás"
+        ],
+        "explanationIt": "Condizione reale."
+      },
+      {
+        "prompt": "Si nosotros ___ (tener) tiempo, viajaríamos.",
+        "answers": [
+          "tuviéramos"
+        ],
+        "explanationIt": "Ipotesi presente."
+      },
+      {
+        "prompt": "Si ellos hubieran revisado el plano, no ___ (cometer) el error.",
+        "answers": [
+          "habrían cometido"
+        ],
+        "explanationIt": "Conseguenza ipotetica passata."
+      },
+      {
+        "prompt": "Si ella ___ (venir) ayer, habría visto la prueba.",
+        "answers": [
+          "hubiera venido"
+        ],
+        "explanationIt": "Condizione irreale passata."
+      },
+      {
+        "prompt": "Si pudiera, yo ___ (cambiar) el proceso.",
+        "answers": [
+          "cambiaría"
+        ],
+        "explanationIt": "Condizionale."
+      }
+    ],
+    "chapterId": "C11"
+  },
+  {
+    "id": "E12-3-0468",
+    "type": "mixed_review",
+    "prompt": "Completa las frases y repasa el contexto del capítulo.",
+    "items": [
+      {
+        "prompt": "Ayer, mientras yo ___ (trabajar), llegó Mateo.",
+        "answers": [
+          "trabajaba"
+        ],
+        "explanationIt": "Sfondo."
+      },
+      {
+        "prompt": "Cuando llegó, ya ___ (terminar, nosotros) la prueba.",
+        "answers": [
+          "habíamos terminado"
+        ],
+        "explanationIt": "Anteriorità."
+      },
+      {
+        "prompt": "Espero que vosotros ___ (seguir) preguntando.",
+        "answers": [
+          "sigáis"
+        ],
+        "explanationIt": "Congiuntivo."
+      },
+      {
+        "prompt": "Mañana yo ___ (presentar) los resultados.",
+        "answers": [
+          "presentaré"
+        ],
+        "explanationIt": "Futuro."
+      },
+      {
+        "prompt": "Hoy ellos ___ (hacer) una auditoría.",
+        "answers": [
+          "han hecho"
+        ],
+        "explanationIt": "Periodo aperto."
+      },
+      {
+        "prompt": "Si lo hubiera sabido, te lo ___ (decir).",
+        "answers": [
+          "habría dicho"
+        ],
+        "explanationIt": "Ipotesi passata."
+      }
+    ],
+    "chapterId": "C12"
+  }
+]
