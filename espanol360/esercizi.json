@@ -7,7 +7,8 @@
       "disegno tecnico"
     ],
     "direction": "es-it",
-    "vocabId": "V004"
+    "vocabId": "V004",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-1-0002",
@@ -17,7 +18,8 @@
       "tirar"
     ],
     "direction": "it-es",
-    "vocabId": "V005"
+    "vocabId": "V005",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-1-0003",
@@ -27,7 +29,8 @@
       "turno"
     ],
     "direction": "es-it",
-    "vocabId": "V006"
+    "vocabId": "V006",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-1-0004",
@@ -38,7 +41,8 @@
     ],
     "explanationIt": "Ir è irregolare alla prima persona.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-1-0005",
@@ -49,7 +53,8 @@
     ],
     "explanationIt": "Caratteristica.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-1-0006",
@@ -67,7 +72,8 @@
       "montaje"
     ],
     "direction": "it-es",
-    "vocabId": "V007"
+    "vocabId": "V007",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-2-0008",
@@ -77,7 +83,8 @@
       "pezzo"
     ],
     "direction": "es-it",
-    "vocabId": "V008"
+    "vocabId": "V008",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-2-0009",
@@ -87,7 +94,8 @@
       "desde hace"
     ],
     "direction": "it-es",
-    "vocabId": "V009"
+    "vocabId": "V009",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-2-0010",
@@ -98,7 +106,8 @@
     ],
     "explanationIt": "Stato attuale.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-2-0011",
@@ -109,7 +118,8 @@
     ],
     "explanationIt": "Prima persona irregolare.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-2-0012",
@@ -136,7 +146,8 @@
       "accanto a"
     ],
     "direction": "es-it",
-    "vocabId": "V010"
+    "vocabId": "V010",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-3-0014",
@@ -146,7 +157,8 @@
       "levantarse"
     ],
     "direction": "it-es",
-    "vocabId": "V001"
+    "vocabId": "V001",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-3-0015",
@@ -156,7 +168,8 @@
       "posto di lavoro"
     ],
     "direction": "es-it",
-    "vocabId": "V002"
+    "vocabId": "V002",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-3-0016",
@@ -167,7 +180,8 @@
     ],
     "explanationIt": "Presente di tener.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-3-0017",
@@ -178,7 +192,8 @@
     ],
     "explanationIt": "Presente plurale.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-3-0018",
@@ -198,7 +213,8 @@
       "carpeta"
     ],
     "direction": "it-es",
-    "vocabId": "V003"
+    "vocabId": "V003",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-4-0020",
@@ -208,7 +224,8 @@
       "disegno tecnico"
     ],
     "direction": "es-it",
-    "vocabId": "V004"
+    "vocabId": "V004",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-4-0021",
@@ -218,7 +235,8 @@
       "tirar"
     ],
     "direction": "it-es",
-    "vocabId": "V005"
+    "vocabId": "V005",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-4-0022",
@@ -229,7 +247,8 @@
     ],
     "explanationIt": "Caratteristica.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-4-0023",
@@ -240,7 +259,8 @@
     ],
     "explanationIt": "Ir è irregolare alla prima persona.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-4-0024",
@@ -261,7 +281,8 @@
       "turno"
     ],
     "direction": "es-it",
-    "vocabId": "V006"
+    "vocabId": "V006",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-5-0026",
@@ -271,7 +292,8 @@
       "montaje"
     ],
     "direction": "it-es",
-    "vocabId": "V007"
+    "vocabId": "V007",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-5-0027",
@@ -281,7 +303,8 @@
       "pezzo"
     ],
     "direction": "es-it",
-    "vocabId": "V008"
+    "vocabId": "V008",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-5-0028",
@@ -292,7 +315,8 @@
     ],
     "explanationIt": "Prima persona irregolare.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-5-0029",
@@ -303,7 +327,8 @@
     ],
     "explanationIt": "Stato attuale.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-5-0030",
@@ -333,7 +358,8 @@
       "desde hace"
     ],
     "direction": "it-es",
-    "vocabId": "V009"
+    "vocabId": "V009",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-6-0033",
@@ -343,7 +369,8 @@
       "accanto a"
     ],
     "direction": "es-it",
-    "vocabId": "V010"
+    "vocabId": "V010",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-6-0034",
@@ -353,7 +380,8 @@
       "levantarse"
     ],
     "direction": "it-es",
-    "vocabId": "V001"
+    "vocabId": "V001",
+    "grading": "self_or_exact"
   },
   {
     "id": "E01-6-0035",
@@ -364,7 +392,8 @@
     ],
     "explanationIt": "Presente plurale.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-6-0036",
@@ -375,7 +404,8 @@
     ],
     "explanationIt": "Presente di tener.",
     "grammarId": "G01",
-    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari."
+    "hintIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "E01-6-0037",
@@ -404,7 +434,8 @@
       "attrezzo"
     ],
     "direction": "es-it",
-    "vocabId": "V014"
+    "vocabId": "V014",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-1-0040",
@@ -414,7 +445,8 @@
       "llave"
     ],
     "direction": "it-es",
-    "vocabId": "V015"
+    "vocabId": "V015",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-1-0041",
@@ -424,7 +456,8 @@
       "cacciavite"
     ],
     "direction": "es-it",
-    "vocabId": "V016"
+    "vocabId": "V016",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-1-0042",
@@ -435,7 +468,8 @@
     ],
     "explanationIt": "Periodo aperto e participio irregolare.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-1-0043",
@@ -446,7 +480,8 @@
     ],
     "explanationIt": "Participio irregolare.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-1-0044",
@@ -464,7 +499,8 @@
       "apretar"
     ],
     "direction": "it-es",
-    "vocabId": "V017"
+    "vocabId": "V017",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-2-0046",
@@ -474,7 +510,8 @@
       "allentare"
     ],
     "direction": "es-it",
-    "vocabId": "V018"
+    "vocabId": "V018",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-2-0047",
@@ -484,7 +521,8 @@
       "ya"
     ],
     "direction": "it-es",
-    "vocabId": "V019"
+    "vocabId": "V019",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-2-0048",
@@ -495,7 +533,8 @@
     ],
     "explanationIt": "Haber + visto.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-2-0049",
@@ -506,7 +545,8 @@
     ],
     "explanationIt": "Participio puesto.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-2-0050",
@@ -533,7 +573,8 @@
       "ancora"
     ],
     "direction": "es-it",
-    "vocabId": "V020"
+    "vocabId": "V020",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-3-0052",
@@ -543,7 +584,8 @@
       "almacén"
     ],
     "direction": "it-es",
-    "vocabId": "V011"
+    "vocabId": "V011",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-3-0053",
@@ -553,7 +595,8 @@
       "scatola"
     ],
     "direction": "es-it",
-    "vocabId": "V012"
+    "vocabId": "V012",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-3-0054",
@@ -564,7 +607,8 @@
     ],
     "explanationIt": "Seconda persona.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-3-0055",
@@ -575,7 +619,8 @@
     ],
     "explanationIt": "Participio resuelto.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-3-0056",
@@ -595,7 +640,8 @@
       "archivo"
     ],
     "direction": "it-es",
-    "vocabId": "V013"
+    "vocabId": "V013",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-4-0058",
@@ -605,7 +651,8 @@
       "attrezzo"
     ],
     "direction": "es-it",
-    "vocabId": "V014"
+    "vocabId": "V014",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-4-0059",
@@ -615,7 +662,8 @@
       "llave"
     ],
     "direction": "it-es",
-    "vocabId": "V015"
+    "vocabId": "V015",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-4-0060",
@@ -626,7 +674,8 @@
     ],
     "explanationIt": "Participio irregolare.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-4-0061",
@@ -637,7 +686,8 @@
     ],
     "explanationIt": "Periodo aperto e participio irregolare.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-4-0062",
@@ -658,7 +708,8 @@
       "cacciavite"
     ],
     "direction": "es-it",
-    "vocabId": "V016"
+    "vocabId": "V016",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-5-0064",
@@ -668,7 +719,8 @@
       "apretar"
     ],
     "direction": "it-es",
-    "vocabId": "V017"
+    "vocabId": "V017",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-5-0065",
@@ -678,7 +730,8 @@
       "allentare"
     ],
     "direction": "es-it",
-    "vocabId": "V018"
+    "vocabId": "V018",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-5-0066",
@@ -689,7 +742,8 @@
     ],
     "explanationIt": "Participio puesto.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-5-0067",
@@ -700,7 +754,8 @@
     ],
     "explanationIt": "Haber + visto.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-5-0068",
@@ -730,7 +785,8 @@
       "ya"
     ],
     "direction": "it-es",
-    "vocabId": "V019"
+    "vocabId": "V019",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-6-0071",
@@ -740,7 +796,8 @@
       "ancora"
     ],
     "direction": "es-it",
-    "vocabId": "V020"
+    "vocabId": "V020",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-6-0072",
@@ -750,7 +807,8 @@
       "almacén"
     ],
     "direction": "it-es",
-    "vocabId": "V011"
+    "vocabId": "V011",
+    "grading": "self_or_exact"
   },
   {
     "id": "E02-6-0073",
@@ -761,7 +819,8 @@
     ],
     "explanationIt": "Participio resuelto.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-6-0074",
@@ -772,7 +831,8 @@
     ],
     "explanationIt": "Seconda persona.",
     "grammarId": "G02",
-    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho."
+    "hintIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.",
+    "instructionIt": "Completa usando il pretérito perfecto compuesto."
   },
   {
     "id": "E02-6-0075",
@@ -801,7 +861,8 @@
       "officina"
     ],
     "direction": "es-it",
-    "vocabId": "V024"
+    "vocabId": "V024",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-1-0078",
@@ -811,7 +872,8 @@
       "avería"
     ],
     "direction": "it-es",
-    "vocabId": "V025"
+    "vocabId": "V025",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-1-0079",
@@ -821,7 +883,8 @@
       "riparare"
     ],
     "direction": "es-it",
-    "vocabId": "V026"
+    "vocabId": "V026",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-1-0080",
@@ -832,7 +895,8 @@
     ],
     "explanationIt": "Ir, indefinido.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-1-0081",
@@ -843,7 +907,8 @@
     ],
     "explanationIt": "Radice vin-.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-1-0082",
@@ -861,7 +926,8 @@
       "sensor"
     ],
     "direction": "it-es",
-    "vocabId": "V027"
+    "vocabId": "V027",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-2-0084",
@@ -871,7 +937,8 @@
       "all’improvviso"
     ],
     "direction": "es-it",
-    "vocabId": "V028"
+    "vocabId": "V028",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-2-0085",
@@ -881,7 +948,8 @@
       "volver"
     ],
     "direction": "it-es",
-    "vocabId": "V029"
+    "vocabId": "V029",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-2-0086",
@@ -892,7 +960,8 @@
     ],
     "explanationIt": "Radice tuv-.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-2-0087",
@@ -903,7 +972,8 @@
     ],
     "explanationIt": "Radice dij-.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-2-0088",
@@ -931,7 +1001,8 @@
       "ieri"
     ],
     "direction": "es-it",
-    "vocabId": "V030"
+    "vocabId": "V030",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-3-0090",
@@ -941,7 +1012,8 @@
       "estantería"
     ],
     "direction": "it-es",
-    "vocabId": "V021"
+    "vocabId": "V021",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-3-0091",
@@ -951,7 +1023,8 @@
       "biglietto"
     ],
     "direction": "es-it",
-    "vocabId": "V022"
+    "vocabId": "V022",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-3-0092",
@@ -962,7 +1035,8 @@
     ],
     "explanationIt": "Forma irregular.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-3-0093",
@@ -973,7 +1047,8 @@
     ],
     "explanationIt": "Evento concluso.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-3-0094",
@@ -993,7 +1068,8 @@
       "alarma"
     ],
     "direction": "it-es",
-    "vocabId": "V023"
+    "vocabId": "V023",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-4-0096",
@@ -1003,7 +1079,8 @@
       "officina"
     ],
     "direction": "es-it",
-    "vocabId": "V024"
+    "vocabId": "V024",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-4-0097",
@@ -1013,7 +1090,8 @@
       "avería"
     ],
     "direction": "it-es",
-    "vocabId": "V025"
+    "vocabId": "V025",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-4-0098",
@@ -1024,7 +1102,8 @@
     ],
     "explanationIt": "Radice vin-.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-4-0099",
@@ -1035,7 +1114,8 @@
     ],
     "explanationIt": "Ir, indefinido.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-4-0100",
@@ -1056,7 +1136,8 @@
       "riparare"
     ],
     "direction": "es-it",
-    "vocabId": "V026"
+    "vocabId": "V026",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-5-0102",
@@ -1066,7 +1147,8 @@
       "sensor"
     ],
     "direction": "it-es",
-    "vocabId": "V027"
+    "vocabId": "V027",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-5-0103",
@@ -1076,7 +1158,8 @@
       "all’improvviso"
     ],
     "direction": "es-it",
-    "vocabId": "V028"
+    "vocabId": "V028",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-5-0104",
@@ -1087,7 +1170,8 @@
     ],
     "explanationIt": "Radice dij-.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-5-0105",
@@ -1098,7 +1182,8 @@
     ],
     "explanationIt": "Radice tuv-.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-5-0106",
@@ -1128,7 +1213,8 @@
       "volver"
     ],
     "direction": "it-es",
-    "vocabId": "V029"
+    "vocabId": "V029",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-6-0109",
@@ -1138,7 +1224,8 @@
       "ieri"
     ],
     "direction": "es-it",
-    "vocabId": "V030"
+    "vocabId": "V030",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-6-0110",
@@ -1148,7 +1235,8 @@
       "estantería"
     ],
     "direction": "it-es",
-    "vocabId": "V021"
+    "vocabId": "V021",
+    "grading": "self_or_exact"
   },
   {
     "id": "E03-6-0111",
@@ -1159,7 +1247,8 @@
     ],
     "explanationIt": "Evento concluso.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-6-0112",
@@ -1170,7 +1259,8 @@
     ],
     "explanationIt": "Forma irregular.",
     "grammarId": "G03",
-    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine."
+    "hintIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E03-6-0113",
@@ -1199,7 +1289,8 @@
       "sconosciuto"
     ],
     "direction": "es-it",
-    "vocabId": "V034"
+    "vocabId": "V034",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-1-0116",
@@ -1209,7 +1300,8 @@
       "broma"
     ],
     "direction": "it-es",
-    "vocabId": "V035"
+    "vocabId": "V035",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-1-0117",
@@ -1219,7 +1311,8 @@
       "riconoscere"
     ],
     "direction": "es-it",
-    "vocabId": "V036"
+    "vocabId": "V036",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-1-0118",
@@ -1230,7 +1323,8 @@
     ],
     "explanationIt": "Abitudine passata.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-1-0119",
@@ -1241,7 +1335,8 @@
     ],
     "explanationIt": "Azione in corso.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-1-0120",
@@ -1259,7 +1354,8 @@
       "soler"
     ],
     "direction": "it-es",
-    "vocabId": "V037"
+    "vocabId": "V037",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-2-0122",
@@ -1269,7 +1365,8 @@
       "prima"
     ],
     "direction": "es-it",
-    "vocabId": "V038"
+    "vocabId": "V038",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-2-0123",
@@ -1279,7 +1376,8 @@
       "mientras"
     ],
     "direction": "it-es",
-    "vocabId": "V039"
+    "vocabId": "V039",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-2-0124",
@@ -1290,7 +1388,8 @@
     ],
     "explanationIt": "Imperfetto -ar.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-2-0125",
@@ -1301,7 +1400,8 @@
     ],
     "explanationIt": "Sfondo.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-2-0126",
@@ -1328,7 +1428,8 @@
       "sempre"
     ],
     "direction": "es-it",
-    "vocabId": "V040"
+    "vocabId": "V040",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-3-0128",
@@ -1338,7 +1439,8 @@
       "libreta"
     ],
     "direction": "it-es",
-    "vocabId": "V031"
+    "vocabId": "V031",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-3-0129",
@@ -1348,7 +1450,8 @@
       "conservare"
     ],
     "direction": "es-it",
-    "vocabId": "V032"
+    "vocabId": "V032",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-3-0130",
@@ -1359,7 +1462,8 @@
     ],
     "explanationIt": "Descrizione.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-3-0131",
@@ -1370,7 +1474,8 @@
     ],
     "explanationIt": "Imperfetto irregolare.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-3-0132",
@@ -1390,7 +1495,8 @@
       "informe"
     ],
     "direction": "it-es",
-    "vocabId": "V033"
+    "vocabId": "V033",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-4-0134",
@@ -1400,7 +1506,8 @@
       "sconosciuto"
     ],
     "direction": "es-it",
-    "vocabId": "V034"
+    "vocabId": "V034",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-4-0135",
@@ -1410,7 +1517,8 @@
       "broma"
     ],
     "direction": "it-es",
-    "vocabId": "V035"
+    "vocabId": "V035",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-4-0136",
@@ -1421,7 +1529,8 @@
     ],
     "explanationIt": "Azione in corso.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-4-0137",
@@ -1432,7 +1541,8 @@
     ],
     "explanationIt": "Abitudine passata.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-4-0138",
@@ -1453,7 +1563,8 @@
       "riconoscere"
     ],
     "direction": "es-it",
-    "vocabId": "V036"
+    "vocabId": "V036",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-5-0140",
@@ -1463,7 +1574,8 @@
       "soler"
     ],
     "direction": "it-es",
-    "vocabId": "V037"
+    "vocabId": "V037",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-5-0141",
@@ -1473,7 +1585,8 @@
       "prima"
     ],
     "direction": "es-it",
-    "vocabId": "V038"
+    "vocabId": "V038",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-5-0142",
@@ -1484,7 +1597,8 @@
     ],
     "explanationIt": "Sfondo.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-5-0143",
@@ -1495,7 +1609,8 @@
     ],
     "explanationIt": "Imperfetto -ar.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-5-0144",
@@ -1525,7 +1640,8 @@
       "mientras"
     ],
     "direction": "it-es",
-    "vocabId": "V039"
+    "vocabId": "V039",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-6-0147",
@@ -1535,7 +1651,8 @@
       "sempre"
     ],
     "direction": "es-it",
-    "vocabId": "V040"
+    "vocabId": "V040",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-6-0148",
@@ -1545,7 +1662,8 @@
       "libreta"
     ],
     "direction": "it-es",
-    "vocabId": "V031"
+    "vocabId": "V031",
+    "grading": "self_or_exact"
   },
   {
     "id": "E04-6-0149",
@@ -1556,7 +1674,8 @@
     ],
     "explanationIt": "Imperfetto irregolare.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-6-0150",
@@ -1567,7 +1686,8 @@
     ],
     "explanationIt": "Descrizione.",
     "grammarId": "G04",
-    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía."
+    "hintIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E04-6-0151",
@@ -1596,7 +1716,8 @@
       "serie"
     ],
     "direction": "es-it",
-    "vocabId": "V044"
+    "vocabId": "V044",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-1-0154",
@@ -1606,7 +1727,8 @@
       "holgura"
     ],
     "direction": "it-es",
-    "vocabId": "V045"
+    "vocabId": "V045",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-1-0155",
@@ -1616,7 +1738,8 @@
       "calibro"
     ],
     "direction": "es-it",
-    "vocabId": "V046"
+    "vocabId": "V046",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-1-0156",
@@ -1656,7 +1779,8 @@
       "sin embargo"
     ],
     "direction": "it-es",
-    "vocabId": "V047"
+    "vocabId": "V047",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-2-0160",
@@ -1666,7 +1790,8 @@
       "finalmente"
     ],
     "direction": "es-it",
-    "vocabId": "V048"
+    "vocabId": "V048",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-2-0161",
@@ -1676,7 +1801,8 @@
       "comparar"
     ],
     "direction": "it-es",
-    "vocabId": "V049"
+    "vocabId": "V049",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-2-0162",
@@ -1726,7 +1852,8 @@
       "sotto"
     ],
     "direction": "es-it",
-    "vocabId": "V050"
+    "vocabId": "V050",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-3-0166",
@@ -1736,7 +1863,8 @@
       "medida"
     ],
     "direction": "it-es",
-    "vocabId": "V041"
+    "vocabId": "V041",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-3-0167",
@@ -1746,7 +1874,8 @@
       "stampante"
     ],
     "direction": "es-it",
-    "vocabId": "V042"
+    "vocabId": "V042",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-3-0168",
@@ -1788,7 +1917,8 @@
       "copia"
     ],
     "direction": "it-es",
-    "vocabId": "V043"
+    "vocabId": "V043",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-4-0172",
@@ -1798,7 +1928,8 @@
       "serie"
     ],
     "direction": "es-it",
-    "vocabId": "V044"
+    "vocabId": "V044",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-4-0173",
@@ -1808,7 +1939,8 @@
       "holgura"
     ],
     "direction": "it-es",
-    "vocabId": "V045"
+    "vocabId": "V045",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-4-0174",
@@ -1851,7 +1983,8 @@
       "calibro"
     ],
     "direction": "es-it",
-    "vocabId": "V046"
+    "vocabId": "V046",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-5-0178",
@@ -1861,7 +1994,8 @@
       "sin embargo"
     ],
     "direction": "it-es",
-    "vocabId": "V047"
+    "vocabId": "V047",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-5-0179",
@@ -1871,7 +2005,8 @@
       "finalmente"
     ],
     "direction": "es-it",
-    "vocabId": "V048"
+    "vocabId": "V048",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-5-0180",
@@ -1923,7 +2058,8 @@
       "comparar"
     ],
     "direction": "it-es",
-    "vocabId": "V049"
+    "vocabId": "V049",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-6-0185",
@@ -1933,7 +2069,8 @@
       "sotto"
     ],
     "direction": "es-it",
-    "vocabId": "V050"
+    "vocabId": "V050",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-6-0186",
@@ -1943,7 +2080,8 @@
       "medida"
     ],
     "direction": "it-es",
-    "vocabId": "V041"
+    "vocabId": "V041",
+    "grading": "self_or_exact"
   },
   {
     "id": "E05-6-0187",
@@ -1994,7 +2132,8 @@
       "armadio"
     ],
     "direction": "es-it",
-    "vocabId": "V054"
+    "vocabId": "V054",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-1-0192",
@@ -2004,7 +2143,8 @@
       "coincidir"
     ],
     "direction": "it-es",
-    "vocabId": "V055"
+    "vocabId": "V055",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-1-0193",
@@ -2014,7 +2154,8 @@
       "direzione"
     ],
     "direction": "es-it",
-    "vocabId": "V056"
+    "vocabId": "V056",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-1-0194",
@@ -2025,7 +2166,8 @@
     ],
     "explanationIt": "Anteriorità.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-1-0195",
@@ -2036,7 +2178,8 @@
     ],
     "explanationIt": "Anteriorità.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-1-0196",
@@ -2054,7 +2197,8 @@
       "causa"
     ],
     "direction": "it-es",
-    "vocabId": "V057"
+    "vocabId": "V057",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-2-0198",
@@ -2064,7 +2208,8 @@
       "allora"
     ],
     "direction": "es-it",
-    "vocabId": "V058"
+    "vocabId": "V058",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-2-0199",
@@ -2074,7 +2219,8 @@
       "antes de"
     ],
     "direction": "it-es",
-    "vocabId": "V059"
+    "vocabId": "V059",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-2-0200",
@@ -2085,7 +2231,8 @@
     ],
     "explanationIt": "Evento precedente.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-2-0201",
@@ -2096,7 +2243,8 @@
     ],
     "explanationIt": "Seconda persona.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-2-0202",
@@ -2125,7 +2273,8 @@
       "progettare"
     ],
     "direction": "es-it",
-    "vocabId": "V060"
+    "vocabId": "V060",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-3-0204",
@@ -2135,7 +2284,8 @@
       "defecto"
     ],
     "direction": "it-es",
-    "vocabId": "V051"
+    "vocabId": "V051",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-3-0205",
@@ -2145,7 +2295,8 @@
       "sostituire"
     ],
     "direction": "es-it",
-    "vocabId": "V052"
+    "vocabId": "V052",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-3-0206",
@@ -2156,7 +2307,8 @@
     ],
     "explanationIt": "Haber imperfetto + participio.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-3-0207",
@@ -2167,7 +2319,8 @@
     ],
     "explanationIt": "Causa precedente.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-3-0208",
@@ -2187,7 +2340,8 @@
       "prueba"
     ],
     "direction": "it-es",
-    "vocabId": "V053"
+    "vocabId": "V053",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-4-0210",
@@ -2197,7 +2351,8 @@
       "armadio"
     ],
     "direction": "es-it",
-    "vocabId": "V054"
+    "vocabId": "V054",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-4-0211",
@@ -2207,7 +2362,8 @@
       "coincidir"
     ],
     "direction": "it-es",
-    "vocabId": "V055"
+    "vocabId": "V055",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-4-0212",
@@ -2218,7 +2374,8 @@
     ],
     "explanationIt": "Anteriorità.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-4-0213",
@@ -2229,7 +2386,8 @@
     ],
     "explanationIt": "Anteriorità.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-4-0214",
@@ -2250,7 +2408,8 @@
       "direzione"
     ],
     "direction": "es-it",
-    "vocabId": "V056"
+    "vocabId": "V056",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-5-0216",
@@ -2260,7 +2419,8 @@
       "causa"
     ],
     "direction": "it-es",
-    "vocabId": "V057"
+    "vocabId": "V057",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-5-0217",
@@ -2270,7 +2430,8 @@
       "allora"
     ],
     "direction": "es-it",
-    "vocabId": "V058"
+    "vocabId": "V058",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-5-0218",
@@ -2281,7 +2442,8 @@
     ],
     "explanationIt": "Seconda persona.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-5-0219",
@@ -2292,7 +2454,8 @@
     ],
     "explanationIt": "Evento precedente.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-5-0220",
@@ -2322,7 +2485,8 @@
       "antes de"
     ],
     "direction": "it-es",
-    "vocabId": "V059"
+    "vocabId": "V059",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-6-0223",
@@ -2332,7 +2496,8 @@
       "progettare"
     ],
     "direction": "es-it",
-    "vocabId": "V060"
+    "vocabId": "V060",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-6-0224",
@@ -2342,7 +2507,8 @@
       "defecto"
     ],
     "direction": "it-es",
-    "vocabId": "V051"
+    "vocabId": "V051",
+    "grading": "self_or_exact"
   },
   {
     "id": "E06-6-0225",
@@ -2353,7 +2519,8 @@
     ],
     "explanationIt": "Causa precedente.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-6-0226",
@@ -2364,7 +2531,8 @@
     ],
     "explanationIt": "Haber imperfetto + participio.",
     "grammarId": "G06",
-    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato."
+    "hintIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.",
+    "instructionIt": "Completa usando il pretérito pluscuamperfecto."
   },
   {
     "id": "E06-6-0227",
@@ -2393,7 +2561,8 @@
       "termine"
     ],
     "direction": "es-it",
-    "vocabId": "V064"
+    "vocabId": "V064",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-1-0230",
@@ -2403,7 +2572,8 @@
       "entrega"
     ],
     "direction": "it-es",
-    "vocabId": "V065"
+    "vocabId": "V065",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-1-0231",
@@ -2413,7 +2583,8 @@
       "prevedere"
     ],
     "direction": "es-it",
-    "vocabId": "V066"
+    "vocabId": "V066",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-1-0232",
@@ -2453,7 +2624,8 @@
       "planificar"
     ],
     "direction": "it-es",
-    "vocabId": "V067"
+    "vocabId": "V067",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-2-0236",
@@ -2463,7 +2635,8 @@
       "prossimo"
     ],
     "direction": "es-it",
-    "vocabId": "V068"
+    "vocabId": "V068",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-2-0237",
@@ -2473,7 +2646,8 @@
       "al llegar"
     ],
     "direction": "it-es",
-    "vocabId": "V069"
+    "vocabId": "V069",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-2-0238",
@@ -2520,7 +2694,8 @@
       "anche se"
     ],
     "direction": "es-it",
-    "vocabId": "V070"
+    "vocabId": "V070",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-3-0242",
@@ -2530,7 +2705,8 @@
       "viaje"
     ],
     "direction": "it-es",
-    "vocabId": "V061"
+    "vocabId": "V061",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-3-0243",
@@ -2540,7 +2716,8 @@
       "stazione"
     ],
     "direction": "es-it",
-    "vocabId": "V062"
+    "vocabId": "V062",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-3-0244",
@@ -2582,7 +2759,8 @@
       "permiso"
     ],
     "direction": "it-es",
-    "vocabId": "V063"
+    "vocabId": "V063",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-4-0248",
@@ -2592,7 +2770,8 @@
       "termine"
     ],
     "direction": "es-it",
-    "vocabId": "V064"
+    "vocabId": "V064",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-4-0249",
@@ -2602,7 +2781,8 @@
       "entrega"
     ],
     "direction": "it-es",
-    "vocabId": "V065"
+    "vocabId": "V065",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-4-0250",
@@ -2645,7 +2825,8 @@
       "prevedere"
     ],
     "direction": "es-it",
-    "vocabId": "V066"
+    "vocabId": "V066",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-5-0254",
@@ -2655,7 +2836,8 @@
       "planificar"
     ],
     "direction": "it-es",
-    "vocabId": "V067"
+    "vocabId": "V067",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-5-0255",
@@ -2665,7 +2847,8 @@
       "prossimo"
     ],
     "direction": "es-it",
-    "vocabId": "V068"
+    "vocabId": "V068",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-5-0256",
@@ -2717,7 +2900,8 @@
       "al llegar"
     ],
     "direction": "it-es",
-    "vocabId": "V069"
+    "vocabId": "V069",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-6-0261",
@@ -2727,7 +2911,8 @@
       "anche se"
     ],
     "direction": "es-it",
-    "vocabId": "V070"
+    "vocabId": "V070",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-6-0262",
@@ -2737,7 +2922,8 @@
       "viaje"
     ],
     "direction": "it-es",
-    "vocabId": "V061"
+    "vocabId": "V061",
+    "grading": "self_or_exact"
   },
   {
     "id": "E07-6-0263",
@@ -2788,7 +2974,8 @@
       "gestione"
     ],
     "direction": "es-it",
-    "vocabId": "V074"
+    "vocabId": "V074",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-1-0268",
@@ -2798,7 +2985,8 @@
       "intencionado"
     ],
     "direction": "it-es",
-    "vocabId": "V075"
+    "vocabId": "V075",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-1-0269",
@@ -2808,7 +2996,8 @@
       "preferire"
     ],
     "direction": "es-it",
-    "vocabId": "V076"
+    "vocabId": "V076",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-1-0270",
@@ -2848,7 +3037,8 @@
       "en lugar de"
     ],
     "direction": "it-es",
-    "vocabId": "V077"
+    "vocabId": "V077",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-2-0274",
@@ -2858,7 +3048,8 @@
       "bensì"
     ],
     "direction": "es-it",
-    "vocabId": "V078"
+    "vocabId": "V078",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-2-0275",
@@ -2868,7 +3059,8 @@
       "cerrado"
     ],
     "direction": "it-es",
-    "vocabId": "V079"
+    "vocabId": "V079",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-2-0276",
@@ -2916,7 +3108,8 @@
       "errore"
     ],
     "direction": "es-it",
-    "vocabId": "V080"
+    "vocabId": "V080",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-3-0280",
@@ -2926,7 +3119,8 @@
       "aconsejar"
     ],
     "direction": "it-es",
-    "vocabId": "V071"
+    "vocabId": "V071",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-3-0281",
@@ -2936,7 +3130,8 @@
       "accusare"
     ],
     "direction": "es-it",
-    "vocabId": "V072"
+    "vocabId": "V072",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-3-0282",
@@ -2978,7 +3173,8 @@
       "encajar"
     ],
     "direction": "it-es",
-    "vocabId": "V073"
+    "vocabId": "V073",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-4-0286",
@@ -2988,7 +3184,8 @@
       "gestione"
     ],
     "direction": "es-it",
-    "vocabId": "V074"
+    "vocabId": "V074",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-4-0287",
@@ -2998,7 +3195,8 @@
       "intencionado"
     ],
     "direction": "it-es",
-    "vocabId": "V075"
+    "vocabId": "V075",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-4-0288",
@@ -3041,7 +3239,8 @@
       "preferire"
     ],
     "direction": "es-it",
-    "vocabId": "V076"
+    "vocabId": "V076",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-5-0292",
@@ -3051,7 +3250,8 @@
       "en lugar de"
     ],
     "direction": "it-es",
-    "vocabId": "V077"
+    "vocabId": "V077",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-5-0293",
@@ -3061,7 +3261,8 @@
       "bensì"
     ],
     "direction": "es-it",
-    "vocabId": "V078"
+    "vocabId": "V078",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-5-0294",
@@ -3113,7 +3314,8 @@
       "cerrado"
     ],
     "direction": "it-es",
-    "vocabId": "V079"
+    "vocabId": "V079",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-6-0299",
@@ -3123,7 +3325,8 @@
       "errore"
     ],
     "direction": "es-it",
-    "vocabId": "V080"
+    "vocabId": "V080",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-6-0300",
@@ -3133,7 +3336,8 @@
       "aconsejar"
     ],
     "direction": "it-es",
-    "vocabId": "V071"
+    "vocabId": "V071",
+    "grading": "self_or_exact"
   },
   {
     "id": "E08-6-0301",
@@ -3184,7 +3388,8 @@
       "approvazione"
     ],
     "direction": "es-it",
-    "vocabId": "V084"
+    "vocabId": "V084",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-1-0306",
@@ -3194,7 +3399,8 @@
       "versión"
     ],
     "direction": "it-es",
-    "vocabId": "V085"
+    "vocabId": "V085",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-1-0307",
@@ -3204,7 +3410,8 @@
       "assicurare"
     ],
     "direction": "es-it",
-    "vocabId": "V086"
+    "vocabId": "V086",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-1-0308",
@@ -3244,7 +3451,8 @@
       "duda"
     ],
     "direction": "it-es",
-    "vocabId": "V087"
+    "vocabId": "V087",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-2-0312",
@@ -3254,7 +3462,8 @@
       "affinché"
     ],
     "direction": "es-it",
-    "vocabId": "V088"
+    "vocabId": "V088",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-2-0313",
@@ -3264,7 +3473,8 @@
       "ojalá"
     ],
     "direction": "it-es",
-    "vocabId": "V089"
+    "vocabId": "V089",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-2-0314",
@@ -3312,7 +3522,8 @@
       "miglioramento"
     ],
     "direction": "es-it",
-    "vocabId": "V090"
+    "vocabId": "V090",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-3-0318",
@@ -3322,7 +3533,8 @@
       "convocar"
     ],
     "direction": "it-es",
-    "vocabId": "V081"
+    "vocabId": "V081",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-3-0319",
@@ -3332,7 +3544,8 @@
       "incolpare"
     ],
     "direction": "es-it",
-    "vocabId": "V082"
+    "vocabId": "V082",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-3-0320",
@@ -3374,7 +3587,8 @@
       "castigar"
     ],
     "direction": "it-es",
-    "vocabId": "V083"
+    "vocabId": "V083",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-4-0324",
@@ -3384,7 +3598,8 @@
       "approvazione"
     ],
     "direction": "es-it",
-    "vocabId": "V084"
+    "vocabId": "V084",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-4-0325",
@@ -3394,7 +3609,8 @@
       "versión"
     ],
     "direction": "it-es",
-    "vocabId": "V085"
+    "vocabId": "V085",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-4-0326",
@@ -3437,7 +3653,8 @@
       "assicurare"
     ],
     "direction": "es-it",
-    "vocabId": "V086"
+    "vocabId": "V086",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-5-0330",
@@ -3447,7 +3664,8 @@
       "duda"
     ],
     "direction": "it-es",
-    "vocabId": "V087"
+    "vocabId": "V087",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-5-0331",
@@ -3457,7 +3675,8 @@
       "affinché"
     ],
     "direction": "es-it",
-    "vocabId": "V088"
+    "vocabId": "V088",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-5-0332",
@@ -3509,7 +3728,8 @@
       "ojalá"
     ],
     "direction": "it-es",
-    "vocabId": "V089"
+    "vocabId": "V089",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-6-0337",
@@ -3519,7 +3739,8 @@
       "miglioramento"
     ],
     "direction": "es-it",
-    "vocabId": "V090"
+    "vocabId": "V090",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-6-0338",
@@ -3529,7 +3750,8 @@
       "convocar"
     ],
     "direction": "it-es",
-    "vocabId": "V081"
+    "vocabId": "V081",
+    "grading": "self_or_exact"
   },
   {
     "id": "E09-6-0339",
@@ -3580,7 +3802,8 @@
       "confessare"
     ],
     "direction": "es-it",
-    "vocabId": "V094"
+    "vocabId": "V094",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-1-0344",
@@ -3590,7 +3813,8 @@
       "investigar"
     ],
     "direction": "it-es",
-    "vocabId": "V095"
+    "vocabId": "V095",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-1-0345",
@@ -3600,7 +3824,8 @@
       "evitare"
     ],
     "direction": "es-it",
-    "vocabId": "V096"
+    "vocabId": "V096",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-1-0346",
@@ -3641,7 +3866,8 @@
       "ocurrir"
     ],
     "direction": "it-es",
-    "vocabId": "V097"
+    "vocabId": "V097",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-2-0350",
@@ -3651,7 +3877,8 @@
       "pausa"
     ],
     "direction": "es-it",
-    "vocabId": "V098"
+    "vocabId": "V098",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-2-0351",
@@ -3661,7 +3888,8 @@
       "intención"
     ],
     "direction": "it-es",
-    "vocabId": "V099"
+    "vocabId": "V099",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-2-0352",
@@ -3710,7 +3938,8 @@
       "proporre"
     ],
     "direction": "es-it",
-    "vocabId": "V100"
+    "vocabId": "V100",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-3-0356",
@@ -3720,7 +3949,8 @@
       "registro"
     ],
     "direction": "it-es",
-    "vocabId": "V091"
+    "vocabId": "V091",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-3-0357",
@@ -3730,7 +3960,8 @@
       "fatto"
     ],
     "direction": "es-it",
-    "vocabId": "V092"
+    "vocabId": "V092",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-3-0358",
@@ -3742,7 +3973,8 @@
     ],
     "explanationIt": "Imperfecto dopo richiesta passata.",
     "grammarId": "G10",
-    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi.",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-3-0359",
@@ -3774,7 +4006,8 @@
       "conclusión"
     ],
     "direction": "it-es",
-    "vocabId": "V093"
+    "vocabId": "V093",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-4-0362",
@@ -3784,7 +4017,8 @@
       "confessare"
     ],
     "direction": "es-it",
-    "vocabId": "V094"
+    "vocabId": "V094",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-4-0363",
@@ -3794,7 +4028,8 @@
       "investigar"
     ],
     "direction": "it-es",
-    "vocabId": "V095"
+    "vocabId": "V095",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-4-0364",
@@ -3838,7 +4073,8 @@
       "evitare"
     ],
     "direction": "es-it",
-    "vocabId": "V096"
+    "vocabId": "V096",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-5-0368",
@@ -3848,7 +4084,8 @@
       "ocurrir"
     ],
     "direction": "it-es",
-    "vocabId": "V097"
+    "vocabId": "V097",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-5-0369",
@@ -3858,7 +4095,8 @@
       "pausa"
     ],
     "direction": "es-it",
-    "vocabId": "V098"
+    "vocabId": "V098",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-5-0370",
@@ -3910,7 +4148,8 @@
       "intención"
     ],
     "direction": "it-es",
-    "vocabId": "V099"
+    "vocabId": "V099",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-6-0375",
@@ -3920,7 +4159,8 @@
       "proporre"
     ],
     "direction": "es-it",
-    "vocabId": "V100"
+    "vocabId": "V100",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-6-0376",
@@ -3930,7 +4170,8 @@
       "registro"
     ],
     "direction": "it-es",
-    "vocabId": "V091"
+    "vocabId": "V091",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-6-0377",
@@ -3954,7 +4195,8 @@
     ],
     "explanationIt": "Imperfecto dopo richiesta passata.",
     "grammarId": "G10",
-    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi."
+    "hintIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi.",
+    "grading": "self_or_exact"
   },
   {
     "id": "E10-6-0379",
@@ -3983,7 +4225,8 @@
       "forse"
     ],
     "direction": "es-it",
-    "vocabId": "V104"
+    "vocabId": "V104",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-1-0382",
@@ -3993,7 +4236,8 @@
       "trazabilidad"
     ],
     "direction": "it-es",
-    "vocabId": "V105"
+    "vocabId": "V105",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-1-0383",
@@ -4003,7 +4247,8 @@
       "azione correttiva"
     ],
     "direction": "es-it",
-    "vocabId": "V106"
+    "vocabId": "V106",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-1-0384",
@@ -4015,7 +4260,8 @@
     ],
     "explanationIt": "Ipotesi passata.",
     "grammarId": "G11",
-    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio.",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-1-0385",
@@ -4044,7 +4290,8 @@
       "riesgo"
     ],
     "direction": "it-es",
-    "vocabId": "V107"
+    "vocabId": "V107",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-2-0388",
@@ -4054,7 +4301,8 @@
       "requisito"
     ],
     "direction": "es-it",
-    "vocabId": "V108"
+    "vocabId": "V108",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-2-0389",
@@ -4064,7 +4312,8 @@
       "siempre que"
     ],
     "direction": "it-es",
-    "vocabId": "V109"
+    "vocabId": "V109",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-2-0390",
@@ -4087,7 +4336,8 @@
     ],
     "explanationIt": "Condizione irreale passata.",
     "grammarId": "G11",
-    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio.",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-2-0392",
@@ -4119,7 +4369,8 @@
       "rilevare"
     ],
     "direction": "es-it",
-    "vocabId": "V110"
+    "vocabId": "V110",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-3-0394",
@@ -4129,7 +4380,8 @@
       "implantar"
     ],
     "direction": "it-es",
-    "vocabId": "V101"
+    "vocabId": "V101",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-3-0395",
@@ -4139,7 +4391,8 @@
       "responsabile"
     ],
     "direction": "es-it",
-    "vocabId": "V102"
+    "vocabId": "V102",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-3-0396",
@@ -4182,7 +4435,8 @@
       "aliviado"
     ],
     "direction": "it-es",
-    "vocabId": "V103"
+    "vocabId": "V103",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-4-0400",
@@ -4192,7 +4446,8 @@
       "forse"
     ],
     "direction": "es-it",
-    "vocabId": "V104"
+    "vocabId": "V104",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-4-0401",
@@ -4202,7 +4457,8 @@
       "trazabilidad"
     ],
     "direction": "it-es",
-    "vocabId": "V105"
+    "vocabId": "V105",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-4-0402",
@@ -4225,7 +4481,8 @@
     ],
     "explanationIt": "Ipotesi passata.",
     "grammarId": "G11",
-    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio.",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-4-0404",
@@ -4246,7 +4503,8 @@
       "azione correttiva"
     ],
     "direction": "es-it",
-    "vocabId": "V106"
+    "vocabId": "V106",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-5-0406",
@@ -4256,7 +4514,8 @@
       "riesgo"
     ],
     "direction": "it-es",
-    "vocabId": "V107"
+    "vocabId": "V107",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-5-0407",
@@ -4266,7 +4525,8 @@
       "requisito"
     ],
     "direction": "es-it",
-    "vocabId": "V108"
+    "vocabId": "V108",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-5-0408",
@@ -4278,7 +4538,8 @@
     ],
     "explanationIt": "Condizione irreale passata.",
     "grammarId": "G11",
-    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio."
+    "hintIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio.",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-5-0409",
@@ -4319,7 +4580,8 @@
       "siempre que"
     ],
     "direction": "it-es",
-    "vocabId": "V109"
+    "vocabId": "V109",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-6-0413",
@@ -4329,7 +4591,8 @@
       "rilevare"
     ],
     "direction": "es-it",
-    "vocabId": "V110"
+    "vocabId": "V110",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-6-0414",
@@ -4339,7 +4602,8 @@
       "implantar"
     ],
     "direction": "it-es",
-    "vocabId": "V101"
+    "vocabId": "V101",
+    "grading": "self_or_exact"
   },
   {
     "id": "E11-6-0415",
@@ -4391,7 +4655,8 @@
       "risultato"
     ],
     "direction": "es-it",
-    "vocabId": "V114"
+    "vocabId": "V114",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-1-0420",
@@ -4401,7 +4666,8 @@
       "seguimiento"
     ],
     "direction": "it-es",
-    "vocabId": "V115"
+    "vocabId": "V115",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-1-0421",
@@ -4411,7 +4677,8 @@
       "audit"
     ],
     "direction": "es-it",
-    "vocabId": "V116"
+    "vocabId": "V116",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-1-0422",
@@ -4451,7 +4718,8 @@
       "hallazgo"
     ],
     "direction": "it-es",
-    "vocabId": "V117"
+    "vocabId": "V117",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-2-0426",
@@ -4461,7 +4729,8 @@
       "rispettare"
     ],
     "direction": "es-it",
-    "vocabId": "V118"
+    "vocabId": "V118",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-2-0427",
@@ -4471,7 +4740,8 @@
       "por lo tanto"
     ],
     "direction": "it-es",
-    "vocabId": "V119"
+    "vocabId": "V119",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-2-0428",
@@ -4519,7 +4789,8 @@
       "infatti"
     ],
     "direction": "es-it",
-    "vocabId": "V120"
+    "vocabId": "V120",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-3-0432",
@@ -4529,7 +4800,8 @@
       "pendiente"
     ],
     "direction": "it-es",
-    "vocabId": "V111"
+    "vocabId": "V111",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-3-0433",
@@ -4539,7 +4811,8 @@
       "soddisfatto"
     ],
     "direction": "es-it",
-    "vocabId": "V112"
+    "vocabId": "V112",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-3-0434",
@@ -4581,7 +4854,8 @@
       "delito"
     ],
     "direction": "it-es",
-    "vocabId": "V113"
+    "vocabId": "V113",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-4-0438",
@@ -4591,7 +4865,8 @@
       "risultato"
     ],
     "direction": "es-it",
-    "vocabId": "V114"
+    "vocabId": "V114",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-4-0439",
@@ -4601,7 +4876,8 @@
       "seguimiento"
     ],
     "direction": "it-es",
-    "vocabId": "V115"
+    "vocabId": "V115",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-4-0440",
@@ -4644,7 +4920,8 @@
       "audit"
     ],
     "direction": "es-it",
-    "vocabId": "V116"
+    "vocabId": "V116",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-5-0444",
@@ -4654,7 +4931,8 @@
       "hallazgo"
     ],
     "direction": "it-es",
-    "vocabId": "V117"
+    "vocabId": "V117",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-5-0445",
@@ -4664,7 +4942,8 @@
       "rispettare"
     ],
     "direction": "es-it",
-    "vocabId": "V118"
+    "vocabId": "V118",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-5-0446",
@@ -4716,7 +4995,8 @@
       "por lo tanto"
     ],
     "direction": "it-es",
-    "vocabId": "V119"
+    "vocabId": "V119",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-6-0451",
@@ -4726,7 +5006,8 @@
       "infatti"
     ],
     "direction": "es-it",
-    "vocabId": "V120"
+    "vocabId": "V120",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-6-0452",
@@ -4736,7 +5017,8 @@
       "pendiente"
     ],
     "direction": "it-es",
-    "vocabId": "V111"
+    "vocabId": "V111",
+    "grading": "self_or_exact"
   },
   {
     "id": "E12-6-0453",
@@ -14907,7 +15189,8 @@
       "desayuna"
     ],
     "explanationIt": "Presente: terza persona singolare di desayunar.",
-    "grammarId": "G01"
+    "grammarId": "G01",
+    "instructionIt": "Completa usando il presente de indicativo."
   },
   {
     "id": "EG-02",
@@ -14927,7 +15210,8 @@
       "hiciste"
     ],
     "explanationIt": "Indefinido irregolare di hacer.",
-    "grammarId": "G03"
+    "grammarId": "G03",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "EG-04",
@@ -14937,7 +15221,8 @@
       "jugaba"
     ],
     "explanationIt": "Imperfetto per un'abitudine passata.",
-    "grammarId": "G04"
+    "grammarId": "G04",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "EG-05",
@@ -15008,7 +15293,8 @@
       "tuviese"
     ],
     "explanationIt": "Imperfetto del congiuntivo in un'ipotesi.",
-    "grammarId": "G11"
+    "grammarId": "G11",
+    "grading": "self_or_exact"
   },
   {
     "id": "EG-12",
