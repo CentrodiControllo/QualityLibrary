@@ -601,6 +601,7 @@ function renderGroup(group) {
   const container = el(group + '-list');
   const expanded = new Set([...container.querySelectorAll(':scope > details[data-id][open]')].map(entry => entry.dataset.id));
   const openOutline = new Set([...container.querySelectorAll('details[data-outline-key][open]')].map(entry => entry.dataset.outlineKey));
+  const existingSpanish = group === 'courses' ? container.querySelector(':scope > details[data-id="builtin-espanol360"]') : null;
   container.replaceChildren();
   const term = el('search').value.trim().toLocaleLowerCase('it');
   const visible = entries[group].filter(item => !item.trashedAt && [item.title,item.description,
@@ -609,7 +610,9 @@ function renderGroup(group) {
   if (!visible.length) container.textContent = uid ? 'Nessun risultato in questa sezione.' : 'Accedi per visualizzare questa sezione.';
   if (group === 'courses' && uid && (!term || 'español 360° spagnolo'.includes(term))) {
     if (!visible.length) container.replaceChildren();
+    if (existingSpanish && existingSpanish.dataset.account === uid) { container.append(existingSpanish); } else {
     const card = node('details', '', 'workspace-detail');
+    card.dataset.account = uid;
     card.dataset.id = 'builtin-espanol360';
     card.append(indexSummary('Español 360°', '72 lezioni · A2–B1', 'academy-course-summary'));
     const host = node('div', '', 'spanish-course');
@@ -631,6 +634,7 @@ function renderGroup(group) {
     container.append(card);
     card.open = expanded.has(card.dataset.id);
     if (card.open) start();
+    }
   }
   for (const item of visible) {
     const detail = node('details', '', 'workspace-detail');
