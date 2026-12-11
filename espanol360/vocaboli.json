@@ -4310,5 +4310,485 @@
     "exampleEs": "Actuó con madurez.",
     "exampleIt": "Ha agito con maturità.",
     "week": 11
+  },
+  {
+    "id": "V564",
+    "es": "alcanzar",
+    "it": "raggiungere",
+    "exampleEs": "Alcanzamos la meta.",
+    "exampleIt": "Abbiamo raggiunto il traguardo.",
+    "week": 5
+  },
+  {
+    "id": "V565",
+    "es": "aumentar",
+    "it": "aumentare",
+    "exampleEs": "Han aumentado los precios.",
+    "exampleIt": "I prezzi sono aumentati.",
+    "week": 5
+  },
+  {
+    "id": "V566",
+    "es": "disminuir",
+    "it": "diminuire",
+    "exampleEs": "El ruido ha disminuido.",
+    "exampleIt": "Il rumore è diminuito.",
+    "week": 5
+  },
+  {
+    "id": "V567",
+    "es": "reducir",
+    "it": "ridurre",
+    "exampleEs": "Queremos reducir los gastos.",
+    "exampleIt": "Vogliamo ridurre le spese.",
+    "week": 5
+  },
+  {
+    "id": "V568",
+    "es": "crecer",
+    "it": "crescere",
+    "exampleEs": "Los niños crecen rápido.",
+    "exampleIt": "I bambini crescono in fretta.",
+    "week": 5
+  },
+  {
+    "id": "V569",
+    "es": "desarrollar",
+    "it": "sviluppare",
+    "exampleEs": "Desarrollamos nuevas habilidades.",
+    "exampleIt": "Sviluppiamo nuove abilità.",
+    "week": 5
+  },
+  {
+    "id": "V570",
+    "es": "surgir",
+    "it": "sorgere",
+    "exampleEs": "Surgió un problema inesperado.",
+    "exampleIt": "È sorto un problema inaspettato.",
+    "week": 5
+  },
+  {
+    "id": "V571",
+    "es": "desaparecer",
+    "it": "scomparire",
+    "exampleEs": "Las llaves han desaparecido.",
+    "exampleIt": "Le chiavi sono scomparse.",
+    "week": 5
+  },
+  {
+    "id": "V572",
+    "es": "aparecer",
+    "it": "apparire; comparire",
+    "exampleEs": "Apareció un mensaje en la pantalla.",
+    "exampleIt": "È comparso un messaggio sullo schermo.",
+    "week": 6
+  },
+  {
+    "id": "V573",
+    "es": "convertirse en",
+    "it": "trasformarsi in; diventare",
+    "exampleEs": "Se convirtió en un experto.",
+    "exampleIt": "È diventato un esperto.",
+    "week": 6
+  },
+  {
+    "id": "V574",
+    "es": "mantener",
+    "it": "mantenere",
+    "exampleEs": "Mantén la calma.",
+    "exampleIt": "Mantieni la calma.",
+    "week": 6
+  },
+  {
+    "id": "V575",
+    "es": "permanecer",
+    "it": "rimanere",
+    "exampleEs": "Permaneció en silencio.",
+    "exampleIt": "È rimasto in silenzio.",
+    "week": 6
+  },
+  {
+    "id": "V576",
+    "es": "pertenecer",
+    "it": "appartenere",
+    "exampleEs": "Este libro me pertenece.",
+    "exampleIt": "Questo libro mi appartiene.",
+    "week": 6
+  },
+  {
+    "id": "V577",
+    "es": "depender de",
+    "it": "dipendere da",
+    "exampleEs": "Todo depende del tiempo.",
+    "exampleIt": "Tutto dipende dal tempo.",
+    "week": 6
+  },
+  {
+    "id": "V578",
+    "es": "consistir en",
+    "it": "consistere in",
+    "exampleEs": "La tarea consiste en revisar los datos.",
+    "exampleIt": "Il compito consiste nel controllare i dati.",
+    "week": 6
+  },
+  {
+    "id": "V579",
+    "es": "carecer de",
+    "it": "essere privo di",
+    "exampleEs": "El informe carece de detalles.",
+    "exampleIt": "Il rapporto è privo di dettagli.",
+    "week": 6
+  },
+  {
+    "id": "V580",
+    "es": "sobrar",
+    "it": "avanzare; essere di troppo",
+    "exampleEs": "Sobra comida.",
+    "exampleIt": "Avanza del cibo.",
+    "week": 7
+  },
+  {
+    "id": "V581",
+    "es": "faltar",
+    "it": "mancare",
+    "exampleEs": "Faltan dos páginas.",
+    "exampleIt": "Mancano due pagine.",
+    "week": 7
+  },
+  {
+    "id": "V582",
+    "es": "bastar",
+    "it": "bastare",
+    "exampleEs": "Con una hora basta.",
+    "exampleIt": "Basta un'ora.",
+    "week": 7
+  },
+  {
+    "id": "V583",
+    "es": "alcance",
+    "it": "portata; ambito",
+    "exampleEs": "Está fuera de mi alcance.",
+    "exampleIt": "È fuori dalla mia portata.",
+    "week": 7
+  },
+  {
+    "id": "V584",
+    "es": "mediante",
+    "it": "mediante; tramite",
+    "exampleEs": "Accede mediante una contraseña.",
+    "exampleIt": "Accedi tramite una password.",
+    "week": 7
+  },
+  {
+    "id": "V585",
+    "es": "según",
+    "it": "secondo",
+    "exampleEs": "Según el informe, todo funciona.",
+    "exampleIt": "Secondo il rapporto, funziona tutto.",
+    "week": 7
+  },
+  {
+    "id": "V586",
+    "es": "respecto a",
+    "it": "riguardo a",
+    "exampleEs": "Tengo una pregunta respecto al contrato.",
+    "exampleIt": "Ho una domanda riguardo al contratto.",
+    "week": 7
+  },
+  {
+    "id": "V587",
+    "es": "a partir de",
+    "it": "a partire da",
+    "exampleEs": "A partir de mañana estudiaré más.",
+    "exampleIt": "Da domani studierò di più.",
+    "week": 7
+  },
+  {
+    "id": "V588",
+    "es": "hasta que",
+    "it": "finché; fino a quando",
+    "exampleEs": "Espera hasta que vuelva.",
+    "exampleIt": "Aspetta finché non torno.",
+    "week": 8
+  },
+  {
+    "id": "V589",
+    "es": "siquiera",
+    "it": "almeno; neppure in frasi negative",
+    "exampleEs": "Ni siquiera me llamó.",
+    "exampleIt": "Non mi ha neppure chiamato.",
+    "week": 8
+  },
+  {
+    "id": "V590",
+    "es": "apenas",
+    "it": "appena; a malapena",
+    "exampleEs": "Apenas puedo oírte.",
+    "exampleIt": "Riesco a malapena a sentirti.",
+    "week": 8
+  },
+  {
+    "id": "V591",
+    "es": "incluso",
+    "it": "persino; anche",
+    "exampleEs": "Incluso los niños lo entendieron.",
+    "exampleIt": "Persino i bambini l'hanno capito.",
+    "week": 8
+  },
+  {
+    "id": "V592",
+    "es": "tampoco",
+    "it": "neanche",
+    "exampleEs": "Yo tampoco lo sé.",
+    "exampleIt": "Neanch'io lo so.",
+    "week": 8
+  },
+  {
+    "id": "V593",
+    "es": "asimismo",
+    "it": "altresì; inoltre",
+    "exampleEs": "Asimismo, ofrecemos ayuda.",
+    "exampleIt": "Inoltre offriamo assistenza.",
+    "week": 8
+  },
+  {
+    "id": "V594",
+    "es": "miedo",
+    "it": "paura",
+    "exampleEs": "Tengo miedo de equivocarme.",
+    "exampleIt": "Ho paura di sbagliarmi.",
+    "week": 8
+  },
+  {
+    "id": "V595",
+    "es": "alivio",
+    "it": "sollievo",
+    "exampleEs": "Sentí un gran alivio.",
+    "exampleIt": "Ho provato un grande sollievo.",
+    "week": 8
+  },
+  {
+    "id": "V596",
+    "es": "alegría",
+    "it": "gioia",
+    "exampleEs": "Recibió la noticia con alegría.",
+    "exampleIt": "Ha ricevuto la notizia con gioia.",
+    "week": 9
+  },
+  {
+    "id": "V597",
+    "es": "tristeza",
+    "it": "tristezza",
+    "exampleEs": "No podía ocultar su tristeza.",
+    "exampleIt": "Non riusciva a nascondere la tristezza.",
+    "week": 9
+  },
+  {
+    "id": "V598",
+    "es": "enfado",
+    "it": "rabbia; irritazione",
+    "exampleEs": "Entiendo tu enfado.",
+    "exampleIt": "Capisco la tua rabbia.",
+    "week": 9
+  },
+  {
+    "id": "V599",
+    "es": "enfadarse",
+    "it": "arrabbiarsi",
+    "exampleEs": "No te enfades conmigo.",
+    "exampleIt": "Non arrabbiarti con me.",
+    "week": 9
+  },
+  {
+    "id": "V600",
+    "es": "preocuparse",
+    "it": "preoccuparsi",
+    "exampleEs": "No te preocupes por eso.",
+    "exampleIt": "Non preoccuparti per questo.",
+    "week": 9
+  },
+  {
+    "id": "V601",
+    "es": "alegrarse",
+    "it": "rallegrarsi",
+    "exampleEs": "Me alegro de verte.",
+    "exampleIt": "Sono contento di vederti.",
+    "week": 9
+  },
+  {
+    "id": "V602",
+    "es": "arrepentirse",
+    "it": "pentirsi",
+    "exampleEs": "Se arrepintió de su decisión.",
+    "exampleIt": "Si è pentito della sua decisione.",
+    "week": 9
+  },
+  {
+    "id": "V603",
+    "es": "quejarse",
+    "it": "lamentarsi",
+    "exampleEs": "Se queja del ruido.",
+    "exampleIt": "Si lamenta del rumore.",
+    "week": 9
+  },
+  {
+    "id": "V604",
+    "es": "atrevimiento",
+    "it": "audacia; sfacciataggine",
+    "exampleEs": "Admiro su atrevimiento.",
+    "exampleIt": "Ammiro la sua audacia.",
+    "week": 10
+  },
+  {
+    "id": "V605",
+    "es": "paciencia",
+    "it": "pazienza",
+    "exampleEs": "Ten un poco de paciencia.",
+    "exampleIt": "Abbi un po' di pazienza.",
+    "week": 10
+  },
+  {
+    "id": "V606",
+    "es": "esperanza",
+    "it": "speranza",
+    "exampleEs": "No pierdas la esperanza.",
+    "exampleIt": "Non perdere la speranza.",
+    "week": 10
+  },
+  {
+    "id": "V607",
+    "es": "inseguridad",
+    "it": "insicurezza",
+    "exampleEs": "Siente inseguridad al hablar.",
+    "exampleIt": "Si sente insicuro quando parla.",
+    "week": 10
+  },
+  {
+    "id": "V608",
+    "es": "curiosidad",
+    "it": "curiosità",
+    "exampleEs": "Lo pregunté por curiosidad.",
+    "exampleIt": "L'ho chiesto per curiosità.",
+    "week": 10
+  },
+  {
+    "id": "V609",
+    "es": "asombro",
+    "it": "stupore",
+    "exampleEs": "Lo miró con asombro.",
+    "exampleIt": "Lo guardò con stupore.",
+    "week": 10
+  },
+  {
+    "id": "V610",
+    "es": "sospecha",
+    "it": "sospetto",
+    "exampleEs": "No tenemos pruebas, solo sospechas.",
+    "exampleIt": "Non abbiamo prove, solo sospetti.",
+    "week": 10
+  },
+  {
+    "id": "V611",
+    "es": "certeza",
+    "it": "certezza",
+    "exampleEs": "No lo sé con certeza.",
+    "exampleIt": "Non lo so con certezza.",
+    "week": 10
+  },
+  {
+    "id": "V612",
+    "es": "engaño",
+    "it": "inganno",
+    "exampleEs": "Descubrieron el engaño.",
+    "exampleIt": "Hanno scoperto l'inganno.",
+    "week": 11
+  },
+  {
+    "id": "V613",
+    "es": "mentira",
+    "it": "bugia",
+    "exampleEs": "No me cuentes mentiras.",
+    "exampleIt": "Non raccontarmi bugie.",
+    "week": 11
+  },
+  {
+    "id": "V614",
+    "es": "verdad",
+    "it": "verità",
+    "exampleEs": "Dime la verdad.",
+    "exampleIt": "Dimmi la verità.",
+    "week": 11
+  },
+  {
+    "id": "V615",
+    "es": "promesa",
+    "it": "promessa",
+    "exampleEs": "Cumplió su promesa.",
+    "exampleIt": "Ha mantenuto la promessa.",
+    "week": 11
+  },
+  {
+    "id": "V616",
+    "es": "reto",
+    "it": "sfida",
+    "exampleEs": "Aprender otro idioma es un reto.",
+    "exampleIt": "Imparare un'altra lingua è una sfida.",
+    "week": 11
+  },
+  {
+    "id": "V617",
+    "es": "esfuerzo",
+    "it": "sforzo; impegno",
+    "exampleEs": "Valoro tu esfuerzo.",
+    "exampleIt": "Apprezzo il tuo impegno.",
+    "week": 11
+  },
+  {
+    "id": "V618",
+    "es": "fracaso",
+    "it": "fallimento",
+    "exampleEs": "Aprendió de aquel fracaso.",
+    "exampleIt": "Ha imparato da quel fallimento.",
+    "week": 11
+  },
+  {
+    "id": "V619",
+    "es": "éxito",
+    "it": "successo",
+    "exampleEs": "La presentación fue un éxito.",
+    "exampleIt": "La presentazione è stata un successo.",
+    "week": 11
+  },
+  {
+    "id": "V620",
+    "es": "avance",
+    "it": "progresso; avanzamento",
+    "exampleEs": "Hemos hecho grandes avances.",
+    "exampleIt": "Abbiamo fatto grandi progressi.",
+    "week": 12
+  },
+  {
+    "id": "V621",
+    "es": "obstáculo",
+    "it": "ostacolo",
+    "exampleEs": "Superamos varios obstáculos.",
+    "exampleIt": "Abbiamo superato diversi ostacoli.",
+    "week": 12
+  },
+  {
+    "id": "V622",
+    "es": "solución",
+    "it": "soluzione",
+    "exampleEs": "Buscamos una solución práctica.",
+    "exampleIt": "Cerchiamo una soluzione pratica.",
+    "week": 12
+  },
+  {
+    "id": "V623",
+    "es": "alternativa",
+    "it": "alternativa",
+    "exampleEs": "Tenemos otra alternativa.",
+    "exampleIt": "Abbiamo un'altra alternativa.",
+    "week": 12
   }
 ]
