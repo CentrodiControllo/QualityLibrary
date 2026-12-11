@@ -200,7 +200,8 @@
     "type": "cloze",
     "prompt": "Pablo está nervioso; ___, acepta el puesto.",
     "answers": [
-      "sin embargo"
+      "sin embargo",
+      "no obstante"
     ],
     "grading": "self_or_exact",
     "explanationIt": "Soluzione modello: sin embargo. Valuta anche altri connettivi coerenti."
@@ -627,7 +628,8 @@
     "type": "cloze",
     "prompt": "Han abierto el archivo, pero ___ no han resuelto el misterio.",
     "answers": [
-      "todavía"
+      "todavía",
+      "aún"
     ],
     "grading": "self_or_exact",
     "explanationIt": "Soluzione modello: todavía. Valuta anche altri connettivi coerenti."
@@ -1055,7 +1057,8 @@
     "type": "cloze",
     "prompt": "___, sonó una alarma en el taller.",
     "answers": [
-      "de repente"
+      "de repente",
+      "de pronto"
     ],
     "grading": "self_or_exact",
     "explanationIt": "Soluzione modello: de repente. Valuta anche altri connettivi coerenti."
@@ -1750,7 +1753,8 @@
     ],
     "explanationIt": "Azione in corso.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E05-1-0157",
@@ -1761,7 +1765,8 @@
     ],
     "explanationIt": "Abitudine.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E05-1-0158",
@@ -1813,7 +1818,8 @@
     ],
     "explanationIt": "Evento puntuale.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E05-2-0163",
@@ -1824,7 +1830,8 @@
     ],
     "explanationIt": "Participio.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il participio."
   },
   {
     "id": "E05-2-0164",
@@ -1886,7 +1893,8 @@
     ],
     "explanationIt": "Gerundio irregolare.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il gerundio."
   },
   {
     "id": "E05-3-0169",
@@ -1897,14 +1905,17 @@
     ],
     "explanationIt": "Evento che interrompe.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E05-3-0170",
     "type": "cloze",
     "prompt": "Después de buscar mucho, ___ encontraron una copia.",
     "answers": [
-      "por fin"
+      "por fin",
+      "finalmente",
+      "al fin"
     ],
     "grading": "self_or_exact",
     "explanationIt": "Soluzione modello: por fin. Valuta anche altri connettivi coerenti."
@@ -1951,7 +1962,8 @@
     ],
     "explanationIt": "Abitudine.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E05-4-0175",
@@ -1962,7 +1974,8 @@
     ],
     "explanationIt": "Azione in corso.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito imperfecto."
   },
   {
     "id": "E05-4-0176",
@@ -2017,7 +2030,8 @@
     ],
     "explanationIt": "Participio.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il participio."
   },
   {
     "id": "E05-5-0181",
@@ -2028,7 +2042,8 @@
     ],
     "explanationIt": "Evento puntuale.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E05-5-0182",
@@ -2092,7 +2107,8 @@
     ],
     "explanationIt": "Evento che interrompe.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il pretérito indefinido."
   },
   {
     "id": "E05-6-0188",
@@ -2103,7 +2119,8 @@
     ],
     "explanationIt": "Gerundio irregolare.",
     "grammarId": "G05",
-    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente."
+    "hintIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.",
+    "instructionIt": "Completa usando il gerundio."
   },
   {
     "id": "E05-6-0189",
@@ -2595,7 +2612,8 @@
     ],
     "explanationIt": "Radice har-.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-1-0233",
@@ -2606,7 +2624,8 @@
     ],
     "explanationIt": "Radice tendr-.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-1-0234",
@@ -2658,7 +2677,8 @@
     ],
     "explanationIt": "Infinito + emos.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-2-0239",
@@ -2669,7 +2689,8 @@
     ],
     "explanationIt": "Radice podr-.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-2-0240",
@@ -2728,7 +2749,8 @@
     ],
     "explanationIt": "Futuro composto.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro compuesto."
   },
   {
     "id": "E07-3-0245",
@@ -2739,7 +2761,8 @@
     ],
     "explanationIt": "Completamento futuro.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro compuesto."
   },
   {
     "id": "E07-3-0246",
@@ -2793,7 +2816,8 @@
     ],
     "explanationIt": "Radice tendr-.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-4-0251",
@@ -2804,7 +2828,8 @@
     ],
     "explanationIt": "Radice har-.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-4-0252",
@@ -2859,7 +2884,8 @@
     ],
     "explanationIt": "Radice podr-.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-5-0257",
@@ -2870,7 +2896,8 @@
     ],
     "explanationIt": "Infinito + emos.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro simple."
   },
   {
     "id": "E07-5-0258",
@@ -2934,7 +2961,8 @@
     ],
     "explanationIt": "Completamento futuro.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro compuesto."
   },
   {
     "id": "E07-6-0264",
@@ -2945,7 +2973,8 @@
     ],
     "explanationIt": "Futuro composto.",
     "grammarId": "G07",
-    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro."
+    "hintIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.",
+    "instructionIt": "Completa usando il futuro compuesto."
   },
   {
     "id": "E07-6-0265",
@@ -3008,7 +3037,8 @@
     ],
     "explanationIt": "Consiglio ipotetico.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-1-0271",
@@ -3019,7 +3049,8 @@
     ],
     "explanationIt": "Desiderio.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-1-0272",
@@ -3071,7 +3102,8 @@
     ],
     "explanationIt": "Richiesta cortese.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-2-0277",
@@ -3082,7 +3114,8 @@
     ],
     "explanationIt": "Condizionale irregolare.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-2-0278",
@@ -3142,7 +3175,8 @@
     ],
     "explanationIt": "Ipotesi passata.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional compuesto."
   },
   {
     "id": "E08-3-0283",
@@ -3153,7 +3187,8 @@
     ],
     "explanationIt": "Azione non realizzata.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional compuesto."
   },
   {
     "id": "E08-3-0284",
@@ -3207,7 +3242,8 @@
     ],
     "explanationIt": "Desiderio.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-4-0289",
@@ -3218,7 +3254,8 @@
     ],
     "explanationIt": "Consiglio ipotetico.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-4-0290",
@@ -3273,7 +3310,8 @@
     ],
     "explanationIt": "Condizionale irregolare.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-5-0295",
@@ -3284,7 +3322,8 @@
     ],
     "explanationIt": "Richiesta cortese.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional simple."
   },
   {
     "id": "E08-5-0296",
@@ -3348,7 +3387,8 @@
     ],
     "explanationIt": "Azione non realizzata.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional compuesto."
   },
   {
     "id": "E08-6-0302",
@@ -3359,7 +3399,8 @@
     ],
     "explanationIt": "Ipotesi passata.",
     "grammarId": "G08",
-    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate."
+    "hintIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.",
+    "instructionIt": "Completa usando il condicional compuesto."
   },
   {
     "id": "E08-6-0303",
@@ -4841,7 +4882,8 @@
     "type": "cloze",
     "prompt": "Quedan mejoras pendientes; ___, Elena está satisfecha.",
     "answers": [
-      "sin embargo"
+      "sin embargo",
+      "no obstante"
     ],
     "grading": "self_or_exact",
     "explanationIt": "Soluzione modello: sin embargo. Valuta anche altri connettivi coerenti."
