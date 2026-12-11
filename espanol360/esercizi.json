@@ -411,10 +411,15 @@
   {
     "id": "E01-6-0037",
     "type": "comprehension",
-    "prompt": "¿Qué encuentra Pablo en su mesa?",
-    "referenceAnswer": "Una carpeta gris con el número 47.",
+    "prompt": "¿Por qué Elena le ofrece a Pablo un puesto en calidad?",
+    "referenceAnswer": "Porque conoce bien el proceso y sabe escuchar a sus compañeros.",
     "grading": "self",
-    "chapterId": "C01"
+    "chapterId": "C01",
+    "answers": [
+      "Porque conoce bien el proceso y sabe escuchar a sus compañeros."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E01-6-0038",
@@ -839,10 +844,15 @@
   {
     "id": "E02-6-0075",
     "type": "comprehension",
-    "prompt": "¿Qué les recomienda buscar Andrés?",
-    "referenceAnswer": "Una caja azul en el almacén.",
+    "prompt": "¿Qué hacen antes de entrar en el almacén?",
+    "referenceAnswer": "Piden permiso al responsable y consiguen autorización.",
     "grading": "self",
-    "chapterId": "C02"
+    "chapterId": "C02",
+    "answers": [
+      "Piden permiso al responsable y consiguen autorización."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E02-6-0076",
@@ -1268,10 +1278,15 @@
   {
     "id": "E03-6-0113",
     "type": "comprehension",
-    "prompt": "¿Qué había dentro de la caja?",
-    "referenceAnswer": "Una llave y un billete de tren de 2012.",
+    "prompt": "¿Por qué es importante la fotografía de Lucía?",
+    "referenceAnswer": "Porque la caja desaparece y la fotografía conserva información sobre su contenido.",
     "grading": "self",
-    "chapterId": "C03"
+    "chapterId": "C03",
+    "answers": [
+      "Porque la caja desaparece y la fotografía conserva información sobre su contenido."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E03-6-0114",
@@ -1695,10 +1710,15 @@
   {
     "id": "E04-6-0151",
     "type": "comprehension",
-    "prompt": "¿De qué color era la libreta de Mateo?",
-    "referenceAnswer": "Roja.",
+    "prompt": "¿Para qué creen que Mateo utilizaba la libreta roja?",
+    "referenceAnswer": "Quizá para registrar los cambios de los documentos.",
     "grading": "self",
-    "chapterId": "C04"
+    "chapterId": "C04",
+    "answers": [
+      "Quizá para registrar los cambios de los documentos."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E04-6-0152",
@@ -2125,10 +2145,15 @@
   {
     "id": "E05-6-0189",
     "type": "comprehension",
-    "prompt": "¿Dónde encontró Lucía una copia?",
-    "referenceAnswer": "Debajo de la impresora.",
+    "prompt": "¿Por qué Elena pide que no utilicen el documento?",
+    "referenceAnswer": "Porque desconocen su versión.",
     "grading": "self",
-    "chapterId": "C05"
+    "chapterId": "C05",
+    "answers": [
+      "Porque desconocen su versión."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E05-6-0190",
@@ -2554,10 +2579,15 @@
   {
     "id": "E06-6-0227",
     "type": "comprehension",
-    "prompt": "¿Dónde había guardado Mateo una copia?",
-    "referenceAnswer": "En Madrid.",
+    "prompt": "¿Por qué Andrés no había contado antes lo sucedido?",
+    "referenceAnswer": "Porque pensaba que los documentos se habían perdido para siempre.",
     "grading": "self",
-    "chapterId": "C06"
+    "chapterId": "C06",
+    "answers": [
+      "Porque pensaba que los documentos se habían perdido para siempre."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E06-6-0228",
@@ -2979,10 +3009,15 @@
   {
     "id": "E07-6-0265",
     "type": "comprehension",
-    "prompt": "¿Quién los esperará en la estación?",
-    "referenceAnswer": "Clara, la hermana de Mateo.",
+    "prompt": "¿Qué llevarán Pablo y Lucía a Madrid?",
+    "referenceAnswer": "Las fotografías y los informes, además de la llave.",
     "grading": "self",
-    "chapterId": "C07"
+    "chapterId": "C07",
+    "answers": [
+      "Las fotografías y los informes, además de la llave."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E07-6-0266",
@@ -3405,10 +3440,15 @@
   {
     "id": "E08-6-0303",
     "type": "comprehension",
-    "prompt": "¿Qué encontraron dentro del armario?",
-    "referenceAnswer": "Una carta de Mateo.",
+    "prompt": "¿Fue intencionado el cambio del plano según la carta?",
+    "referenceAnswer": "No, fue el resultado de un error en la gestión de documentos.",
     "grading": "self",
-    "chapterId": "C08"
+    "chapterId": "C08",
+    "answers": [
+      "No, fue el resultado de un error en la gestión de documentos."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E08-6-0304",
@@ -3819,10 +3859,15 @@
   {
     "id": "E09-6-0341",
     "type": "comprehension",
-    "prompt": "¿Qué fecha deben revisar?",
-    "referenceAnswer": "La fecha de aprobación.",
+    "prompt": "¿Qué quiere Elena que identifique el equipo?",
+    "referenceAnswer": "Las debilidades del sistema, no solo el error de un documento.",
     "grading": "self",
-    "chapterId": "C09"
+    "chapterId": "C09",
+    "answers": [
+      "Las debilidades del sistema, no solo el error de un documento."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E09-6-0342",
@@ -4242,10 +4287,15 @@
   {
     "id": "E10-6-0379",
     "type": "comprehension",
-    "prompt": "¿Quién había enviado los mensajes?",
-    "referenceAnswer": "Andrés.",
+    "prompt": "¿Por qué Andrés tenía miedo de hablar?",
+    "referenceAnswer": "Porque temía perder su trabajo.",
     "grading": "self",
-    "chapterId": "C10"
+    "chapterId": "C10",
+    "answers": [
+      "Porque temía perder su trabajo."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E10-6-0380",
@@ -4672,10 +4722,15 @@
   {
     "id": "E11-6-0417",
     "type": "comprehension",
-    "prompt": "¿Qué propone implantar Lucía?",
-    "referenceAnswer": "Un registro digital.",
+    "prompt": "¿Por qué Pablo quiere que el acceso a las instrucciones sea sencillo?",
+    "referenceAnswer": "Para evitar que los operarios utilicen copias antiguas sin darse cuenta.",
     "grading": "self",
-    "chapterId": "C11"
+    "chapterId": "C11",
+    "answers": [
+      "Para evitar que los operarios utilicen copias antiguas sin darse cuenta."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E11-6-0418",
@@ -5087,10 +5142,15 @@
   {
     "id": "E12-6-0455",
     "type": "comprehension",
-    "prompt": "¿Quién llega con Clara?",
-    "referenceAnswer": "Mateo.",
+    "prompt": "¿Qué acuerda hacer el equipo dentro de unos meses?",
+    "referenceAnswer": "Reunirse de nuevo para evaluar los resultados.",
     "grading": "self",
-    "chapterId": "C12"
+    "chapterId": "C12",
+    "answers": [
+      "Reunirse de nuevo para evaluar los resultados."
+    ],
+    "hintIt": "Rileggi il capitolo e individua il passaggio pertinente.",
+    "explanationIt": "Confronta il significato della tua risposta con il modello: non è necessario usare le stesse parole."
   },
   {
     "id": "E12-6-0456",
