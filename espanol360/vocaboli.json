@@ -766,5 +766,485 @@
     "es": "de hecho",
     "it": "infatti",
     "week": 12
+  },
+  {
+    "id": "V121",
+    "es": "desayunar",
+    "it": "fare colazione",
+    "exampleEs": "Desayuno a las siete.",
+    "exampleIt": "Faccio colazione alle sette.",
+    "week": 1
+  },
+  {
+    "id": "V122",
+    "es": "acostarse",
+    "it": "andare a letto",
+    "exampleEs": "Me acuesto temprano.",
+    "exampleIt": "Vado a letto presto.",
+    "week": 1
+  },
+  {
+    "id": "V123",
+    "es": "ducharse",
+    "it": "farsi la doccia",
+    "exampleEs": "Me ducho antes de salir.",
+    "exampleIt": "Mi faccio la doccia prima di uscire.",
+    "week": 1
+  },
+  {
+    "id": "V124",
+    "es": "vestirse",
+    "it": "vestirsi",
+    "exampleEs": "Me visto rápidamente.",
+    "exampleIt": "Mi vesto rapidamente.",
+    "week": 1
+  },
+  {
+    "id": "V125",
+    "es": "merendar",
+    "it": "fare merenda",
+    "exampleEs": "Los niños meriendan en casa.",
+    "exampleIt": "I bambini fanno merenda a casa.",
+    "week": 1
+  },
+  {
+    "id": "V126",
+    "es": "cenar",
+    "it": "cenare",
+    "exampleEs": "Cenamos juntos.",
+    "exampleIt": "Ceniamo insieme.",
+    "week": 2
+  },
+  {
+    "id": "V127",
+    "es": "madrugar",
+    "it": "alzarsi presto",
+    "exampleEs": "Mañana tengo que madrugar.",
+    "exampleIt": "Domani devo alzarmi presto.",
+    "week": 2
+  },
+  {
+    "id": "V128",
+    "es": "descansar",
+    "it": "riposare",
+    "exampleEs": "Necesito descansar un rato.",
+    "exampleIt": "Ho bisogno di riposare un po'.",
+    "week": 2
+  },
+  {
+    "id": "V129",
+    "es": "despertarse",
+    "it": "svegliarsi",
+    "exampleEs": "Me despierto a las seis.",
+    "exampleIt": "Mi sveglio alle sei.",
+    "week": 2
+  },
+  {
+    "id": "V130",
+    "es": "quedarse",
+    "it": "rimanere",
+    "exampleEs": "Hoy me quedo en casa.",
+    "exampleIt": "Oggi rimango a casa.",
+    "week": 2
+  },
+  {
+    "id": "V131",
+    "es": "alquilar",
+    "it": "affittare",
+    "exampleEs": "Queremos alquilar un piso.",
+    "exampleIt": "Vogliamo affittare un appartamento.",
+    "week": 3
+  },
+  {
+    "id": "V132",
+    "es": "piso",
+    "it": "appartamento; piano",
+    "exampleEs": "Vivo en un piso pequeño.",
+    "exampleIt": "Vivo in un piccolo appartamento.",
+    "week": 3
+  },
+  {
+    "id": "V133",
+    "es": "mudarse",
+    "it": "trasferirsi",
+    "exampleEs": "Nos mudamos en junio.",
+    "exampleIt": "Ci trasferiamo a giugno.",
+    "week": 3
+  },
+  {
+    "id": "V134",
+    "es": "vecindario",
+    "it": "vicinato; quartiere",
+    "exampleEs": "El vecindario es tranquilo.",
+    "exampleIt": "Il quartiere è tranquillo.",
+    "week": 3
+  },
+  {
+    "id": "V135",
+    "es": "ascensor",
+    "it": "ascensore",
+    "exampleEs": "El ascensor no funciona.",
+    "exampleIt": "L'ascensore non funziona.",
+    "week": 3
+  },
+  {
+    "id": "V136",
+    "es": "escalera",
+    "it": "scala",
+    "exampleEs": "Subimos por la escalera.",
+    "exampleIt": "Saliamo per le scale.",
+    "week": 4
+  },
+  {
+    "id": "V137",
+    "es": "enchufe",
+    "it": "presa elettrica; spina",
+    "exampleEs": "Hay un enchufe junto a la cama.",
+    "exampleIt": "C'è una presa accanto al letto.",
+    "week": 4
+  },
+  {
+    "id": "V138",
+    "es": "grifo",
+    "it": "rubinetto",
+    "exampleEs": "Abre el grifo.",
+    "exampleIt": "Apri il rubinetto.",
+    "week": 4
+  },
+  {
+    "id": "V139",
+    "es": "fregadero",
+    "it": "lavello",
+    "exampleEs": "Los platos están en el fregadero.",
+    "exampleIt": "I piatti sono nel lavello.",
+    "week": 4
+  },
+  {
+    "id": "V140",
+    "es": "nevera",
+    "it": "frigorifero",
+    "exampleEs": "La leche está en la nevera.",
+    "exampleIt": "Il latte è nel frigorifero.",
+    "week": 4
+  },
+  {
+    "id": "V141",
+    "es": "acera",
+    "it": "marciapiede",
+    "exampleEs": "Camina por la acera.",
+    "exampleIt": "Cammina sul marciapiede.",
+    "week": 5
+  },
+  {
+    "id": "V142",
+    "es": "cruce",
+    "it": "incrocio",
+    "exampleEs": "Gira a la derecha en el cruce.",
+    "exampleIt": "Gira a destra all'incrocio.",
+    "week": 5
+  },
+  {
+    "id": "V143",
+    "es": "semáforo",
+    "it": "semaforo",
+    "exampleEs": "El semáforo está en rojo.",
+    "exampleIt": "Il semaforo è rosso.",
+    "week": 5
+  },
+  {
+    "id": "V144",
+    "es": "atasco",
+    "it": "ingorgo",
+    "exampleEs": "Hay un atasco en la carretera.",
+    "exampleIt": "C'è un ingorgo sulla strada.",
+    "week": 5
+  },
+  {
+    "id": "V145",
+    "es": "andén",
+    "it": "marciapiede ferroviario",
+    "exampleEs": "El tren sale del andén dos.",
+    "exampleIt": "Il treno parte dal binario due.",
+    "week": 5
+  },
+  {
+    "id": "V146",
+    "es": "trayecto",
+    "it": "tragitto",
+    "exampleEs": "El trayecto dura media hora.",
+    "exampleIt": "Il tragitto dura mezz'ora.",
+    "week": 6
+  },
+  {
+    "id": "V147",
+    "es": "abono",
+    "it": "abbonamento",
+    "exampleEs": "Tengo un abono de transporte.",
+    "exampleIt": "Ho un abbonamento ai trasporti.",
+    "week": 6
+  },
+  {
+    "id": "V148",
+    "es": "equipaje",
+    "it": "bagaglio",
+    "exampleEs": "¿Dónde está mi equipaje?",
+    "exampleIt": "Dov'è il mio bagaglio?",
+    "week": 6
+  },
+  {
+    "id": "V149",
+    "es": "alojamiento",
+    "it": "alloggio",
+    "exampleEs": "Buscamos alojamiento barato.",
+    "exampleIt": "Cerchiamo un alloggio economico.",
+    "week": 6
+  },
+  {
+    "id": "V150",
+    "es": "retraso",
+    "it": "ritardo",
+    "exampleEs": "El vuelo lleva retraso.",
+    "exampleIt": "Il volo è in ritardo.",
+    "week": 6
+  },
+  {
+    "id": "V151",
+    "es": "rebaja",
+    "it": "sconto; riduzione",
+    "exampleEs": "La chaqueta tiene una rebaja.",
+    "exampleIt": "La giacca è scontata.",
+    "week": 7
+  },
+  {
+    "id": "V152",
+    "es": "devolver",
+    "it": "restituire",
+    "exampleEs": "Quiero devolver estos zapatos.",
+    "exampleIt": "Voglio restituire queste scarpe.",
+    "week": 7
+  },
+  {
+    "id": "V153",
+    "es": "talla",
+    "it": "taglia",
+    "exampleEs": "¿Tiene una talla más grande?",
+    "exampleIt": "Ha una taglia più grande?",
+    "week": 7
+  },
+  {
+    "id": "V154",
+    "es": "efectivo",
+    "it": "contanti",
+    "exampleEs": "Pago en efectivo.",
+    "exampleIt": "Pago in contanti.",
+    "week": 7
+  },
+  {
+    "id": "V155",
+    "es": "recibo",
+    "it": "ricevuta",
+    "exampleEs": "Guarda el recibo.",
+    "exampleIt": "Conserva la ricevuta.",
+    "week": 7
+  },
+  {
+    "id": "V156",
+    "es": "cambio",
+    "it": "resto; cambio",
+    "exampleEs": "Aquí tiene su cambio.",
+    "exampleIt": "Ecco il suo resto.",
+    "week": 8
+  },
+  {
+    "id": "V157",
+    "es": "oferta",
+    "it": "offerta",
+    "exampleEs": "El aceite está de oferta.",
+    "exampleIt": "L'olio è in offerta.",
+    "week": 8
+  },
+  {
+    "id": "V158",
+    "es": "carrito",
+    "it": "carrello",
+    "exampleEs": "Coge un carrito.",
+    "exampleIt": "Prendi un carrello.",
+    "week": 8
+  },
+  {
+    "id": "V159",
+    "es": "mostrador",
+    "it": "bancone",
+    "exampleEs": "Paga en el mostrador.",
+    "exampleIt": "Paga al bancone.",
+    "week": 8
+  },
+  {
+    "id": "V160",
+    "es": "dependiente",
+    "it": "commesso",
+    "exampleEs": "Pregunta al dependiente.",
+    "exampleIt": "Chiedi al commesso.",
+    "week": 8
+  },
+  {
+    "id": "V161",
+    "es": "cita",
+    "it": "appuntamento",
+    "exampleEs": "Tengo cita con el médico.",
+    "exampleIt": "Ho un appuntamento dal medico.",
+    "week": 9
+  },
+  {
+    "id": "V162",
+    "es": "mareo",
+    "it": "capogiro",
+    "exampleEs": "Siento un poco de mareo.",
+    "exampleIt": "Ho un po' di capogiro.",
+    "week": 9
+  },
+  {
+    "id": "V163",
+    "es": "tos",
+    "it": "tosse",
+    "exampleEs": "Tengo tos desde ayer.",
+    "exampleIt": "Ho la tos da ieri.",
+    "week": 9
+  },
+  {
+    "id": "V164",
+    "es": "fiebre",
+    "it": "febbre",
+    "exampleEs": "El niño tiene fiebre.",
+    "exampleIt": "Il bambino ha la febbre.",
+    "week": 9
+  },
+  {
+    "id": "V165",
+    "es": "herida",
+    "it": "ferita",
+    "exampleEs": "La herida es pequeña.",
+    "exampleIt": "La ferita è piccola.",
+    "week": 9
+  },
+  {
+    "id": "V166",
+    "es": "receta",
+    "it": "ricetta medica; ricetta culinaria",
+    "exampleEs": "El médico me ha dado una receta.",
+    "exampleIt": "Il medico mi ha dato una ricetta.",
+    "week": 10
+  },
+  {
+    "id": "V167",
+    "es": "farmacia",
+    "it": "farmacia",
+    "exampleEs": "Hay una farmacia cerca.",
+    "exampleIt": "C'è una farmacia vicino.",
+    "week": 10
+  },
+  {
+    "id": "V168",
+    "es": "muela",
+    "it": "dente molare",
+    "exampleEs": "Me duele una muela.",
+    "exampleIt": "Mi fa male un molare.",
+    "week": 10
+  },
+  {
+    "id": "V169",
+    "es": "mejorarse",
+    "it": "migliorare; riprendersi",
+    "exampleEs": "Espero que te mejores pronto.",
+    "exampleIt": "Spero che tu ti riprenda presto.",
+    "week": 10
+  },
+  {
+    "id": "V170",
+    "es": "urgencias",
+    "it": "pronto soccorso",
+    "exampleEs": "Fuimos a urgencias.",
+    "exampleIt": "Siamo andati al pronto soccorso.",
+    "week": 10
+  },
+  {
+    "id": "V171",
+    "es": "sueldo",
+    "it": "stipendio",
+    "exampleEs": "Recibo el sueldo cada mes.",
+    "exampleIt": "Ricevo lo stipendio ogni mese.",
+    "week": 11
+  },
+  {
+    "id": "V172",
+    "es": "ahorrar",
+    "it": "risparmiare",
+    "exampleEs": "Intento ahorrar dinero.",
+    "exampleIt": "Cerco di risparmiare denaro.",
+    "week": 11
+  },
+  {
+    "id": "V173",
+    "es": "gastar",
+    "it": "spendere; consumare",
+    "exampleEs": "No quiero gastar demasiado.",
+    "exampleIt": "Non voglio spendere troppo.",
+    "week": 11
+  },
+  {
+    "id": "V174",
+    "es": "deuda",
+    "it": "debito",
+    "exampleEs": "Ya he pagado la deuda.",
+    "exampleIt": "Ho già pagato il debito.",
+    "week": 11
+  },
+  {
+    "id": "V175",
+    "es": "préstamo",
+    "it": "prestito",
+    "exampleEs": "Solicitó un préstamo.",
+    "exampleIt": "Ha richiesto un prestito.",
+    "week": 11
+  },
+  {
+    "id": "V176",
+    "es": "cuenta",
+    "it": "conto",
+    "exampleEs": "Tengo una cuenta bancaria.",
+    "exampleIt": "Ho un conto bancario.",
+    "week": 12
+  },
+  {
+    "id": "V177",
+    "es": "presupuesto",
+    "it": "preventivo; bilancio",
+    "exampleEs": "Pedimos un presupuesto.",
+    "exampleIt": "Chiediamo un preventivo.",
+    "week": 12
+  },
+  {
+    "id": "V178",
+    "es": "cuota",
+    "it": "rata; quota",
+    "exampleEs": "Pago una cuota mensual.",
+    "exampleIt": "Pago una rata mensile.",
+    "week": 12
+  },
+  {
+    "id": "V179",
+    "es": "ingreso",
+    "it": "entrata; ricovero",
+    "exampleEs": "Anoto todos mis ingresos.",
+    "exampleIt": "Registro tutte le mie entrate.",
+    "week": 12
+  },
+  {
+    "id": "V180",
+    "es": "gasto",
+    "it": "spesa",
+    "exampleEs": "Es un gasto necesario.",
+    "exampleIt": "È una spesa necessaria.",
+    "week": 12
   }
 ]
