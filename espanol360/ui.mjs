@@ -1,14 +1,21 @@
+import {cloudProgress,mergeProgress} from './sync.mjs';
 import {readImported,validatePackage,installPackage,downloadPackage} from './import.mjs';
 import {loadCourse,validateCourse,grade,recordAttempt,dueReviews,progressStore} from './engine.mjs';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;};
 const btn=(text,fn)=>{const n=el('button',text);n.type='button';n.onclick=fn;return n;};
-export async function mountSpanish(root,uid){
+export async function mountSpanish(root,uid,db,isActive=()=>root.isConnected){
  const store=progressStore(uid);let progress=store.read(),data=readImported(uid)||await loadCourse();
  if(!root.isConnected)return;
  let index=validateCourse(data),lesson=data.lezioni.find(l=>!progress.lessons[l.id])||data.lezioni[0];
  const layout=el('div','','academy-study'),nav=el('nav','','academy-outline'),stage=el('section','','academy-stage'),support=el('aside','','academy-notes');
  layout.append(nav,stage,support);root.replaceChildren(layout);
- const save=()=>{try{store.write(progress);}catch{support.append(el('p','Salvataggio locale non riuscito.'));}};
+ const syncStatus=el('p','Progressi locali');syncStatus.setAttribute('aria-live','polite');root.prepend(syncStatus);
+ const cloud=db?cloudProgress(db,uid,()=>root.isConnected&&isActive()):null;
+ let pending=Promise.resolve();
+ const sync=()=>{if(!cloud)return;pending=pending.catch(()=>{}).then(async()=>{if(!root.isConnected||!isActive())return;try{const remote=await cloud.write(progress);if(!root.isConnected||!isActive())return;progress=mergeProgress(remote,progress);store.write(progress);syncStatus.textContent='Progressi sincronizzati';}catch{syncStatus.textContent='Progressi locali · sincronizzazione non disponibile';}});};
+ const save=()=>{progress.updatedAt=Date.now();try{store.write(progress);}catch{syncStatus.textContent='Salvataggio locale non riuscito';}sync();};
+ if(cloud){try{const remote=await cloud.read();if(!root.isConnected||!isActive())return;if(remote){progress=mergeProgress(progress,remote);store.write(progress);}sync();}catch{syncStatus.textContent='Progressi locali · sincronizzazione non disponibile';}}
+ lesson=data.lezioni.find(l=>!progress.lessons[l.id])||data.lezioni[0];
  const clear=title=>{if(globalThis.speechSynthesis) speechSynthesis.cancel();stage.replaceChildren(el('h3',title));support.replaceChildren(el('h3','Supporto'));};
  const speak=(text,rate=0.85)=>{if(!globalThis.speechSynthesis||!globalThis.SpeechSynthesisUtterance){support.append(el('p','Sintesi vocale non disponibile.'));return;}const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang==='es-ES')||voices.find(v=>v.lang.startsWith('es'));if(!voice){support.append(el('p','Voce spagnola non disponibile.'));return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice.lang;u.voice=voice;u.rate=rate;speechSynthesis.speak(u);};
  function practice(ids,title,complete=()=>{}){
@@ -30,7 +37,7 @@ export async function mountSpanish(root,uid){
  function grammar(id){clear('Grammatica');for(const g of data.grammatica.filter(g=>!id||g.id===id)){stage.append(el('h4',g.title),el('p',g.explanationIt,'spanish-prose'));}}
  function verbs(){clear('Coniugazioni');const select=el('select');select.setAttribute('aria-label','Verbo');for(const v of data.verbos.verbos){const o=el('option',v.es+' — '+v.it);o.value=v.id;select.append(o);}const output=el('div');const render=()=>{const v=data.verbos.verbos.find(v=>v.id===select.value);output.replaceChildren(el('p','Participio: '+v.participio+' · Gerundio: '+v.gerundio));for(const [tense,forms] of Object.entries(v.forms)){const d=el('details');d.append(el('summary',tense));forms.forEach((f,i)=>d.append(el('p',data.verbos.personas[i]+': '+f)));output.append(d);}};select.onchange=render;stage.append(select,output);render();}
  function manage(){clear('Gestione contenuti');stage.append(el('p','Importazione locale: i progressi non vengono sostituiti.'),btn('Esporta contenuti',()=>downloadPackage(data)));const file=el('input');file.type='file';file.accept='.json,application/json';file.setAttribute('aria-label','Pacchetto JSON');const preview=el('div');file.onchange=async()=>{preview.replaceChildren();try{const f=file.files[0];if(!f)return;if(f.size>10000000)throw Error('Pacchetto troppo grande.');const pkg=JSON.parse(await f.text());const next=validatePackage(pkg);preview.append(el('p',next.lezioni.length+' lezioni · '+next.esercizi.length+' esercizi · '+next.vocaboli.length+' vocaboli'),btn('Conferma importazione',()=>{try{data=installPackage(uid,pkg,data);index=validateCourse(data);lesson=index.lezioni.get(lesson.id)||data.lezioni[0];daily();}catch(e){preview.append(el('p',e.message));}}));}catch(e){preview.append(el('p',e.message));}};stage.append(file,preview);}
- nav.append(btn('Gestione contenuti',manage));
+ nav.append(btn('Gestione contenuti',manage),btn('Sincronizza progressi',sync));
  nav.append(...[['Lezione quotidiana',daily],['Allenamento rapido',()=>practice(dueReviews(progress.reviews).filter(id=>index.esercizi.has(id)).slice(0,10).concat([]).length?dueReviews(progress.reviews).filter(id=>index.esercizi.has(id)).slice(0,10):(lesson.coreExerciseIds||lesson.exerciseIds).slice(0,5),'Allenamento rapido')],['Romanzo',()=>reader(progress.bookmark)],['Vocabolario',()=>words()],['Grammatica',()=>grammar()],['Coniugazioni',verbs],['Progressi',()=>{clear('Progressi');stage.append(el('p',Object.values(progress.lessons).filter(Boolean).length+' / '+data.lezioni.length+' lezioni completate'),el('p',dueReviews(progress.reviews).length+' esercizi da ripassare'),btn('Parole salvate',()=>words(progress.savedWords)));}]].map(([label,fn])=>btn(label,fn)));
  daily();
 }
