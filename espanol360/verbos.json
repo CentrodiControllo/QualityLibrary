@@ -2971,7 +2971,8 @@
           "hubierais escrito",
           "hubieran escrito"
         ]
-      }
+      },
+      "noteIt": "Participio irregolare: escrito."
     },
     {
       "id": "VB027",
@@ -3541,7 +3542,8 @@
           "hubierais sido",
           "hubieran sido"
         ]
-      }
+      },
+      "noteIt": "Identità, classificazione, origine e caratteristiche; non soltanto condizioni permanenti."
     },
     {
       "id": "VB032",
@@ -3655,7 +3657,8 @@
           "hubierais estado",
           "hubieran estado"
         ]
-      }
+      },
+      "noteIt": "Stati e posizione di persone e oggetti; la sede di un evento si esprime normalmente con ser."
     },
     {
       "id": "VB033",
@@ -3769,7 +3772,8 @@
           "hubierais ido",
           "hubieran ido"
         ]
-      }
+      },
+      "noteIt": "Ir a + infinito esprime spesso un'intenzione o un futuro prossimo."
     },
     {
       "id": "VB034",
@@ -3884,7 +3888,8 @@
           "hubieran habido"
         ]
       },
-      "notaIt": "Come verbo impersonale si usa alla terza persona singolare: hay, había, hubo, habrá, habría, haya. Le forme personali servono soprattutto come ausiliare."
+      "notaIt": "Come verbo impersonale si usa alla terza persona singolare: hay, había, hubo, habrá, habría, haya. Le forme personali servono soprattutto come ausiliare.",
+      "noteIt": "Come ausiliare: he hablado, hemos comido. Nell'uso impersonale esistenziale si usa la terza persona singolare: hay problemas, había problemas, hubo problemas, habrá problemas."
     },
     {
       "id": "VB035",
@@ -5024,7 +5029,8 @@
           "hubierais dado",
           "hubieran dado"
         ]
-      }
+      },
+      "noteIt": "Dé (congiuntivo) porta l'accento diacritico; di, dio e deis non lo portano."
     },
     {
       "id": "VB045",
@@ -5366,7 +5372,8 @@
           "hubierais oído",
           "hubieran oído"
         ]
-      }
+      },
+      "noteIt": "Attenzione agli accenti: oí, oíste, oíamos; futuro oiré."
     },
     {
       "id": "VB048",
@@ -7874,7 +7881,8 @@
           "hubierais huido",
           "hubieran huido"
         ]
-      }
+      },
+      "noteIt": "Le forme hui e huis si scrivono senza accento secondo l'ortografia attuale."
     },
     {
       "id": "VB070",
