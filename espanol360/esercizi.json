@@ -14898,5 +14898,126 @@
     "hintIt": "Leggi la frase di esempio e prova a ricavare il significato dal contesto.",
     "exampleEs": "Explícamelo sin rodeos.",
     "explanationIt": "Spiegamelo senza giri di parole."
+  },
+  {
+    "id": "EG-01",
+    "type": "cloze",
+    "prompt": "Cada mañana Marta ___ (desayunar) en casa.",
+    "answers": [
+      "desayuna"
+    ],
+    "explanationIt": "Presente: terza persona singolare di desayunar.",
+    "grammarId": "G01"
+  },
+  {
+    "id": "EG-02",
+    "type": "cloze",
+    "prompt": "Hoy nosotros ___ (terminar) el informe. Usa el pretérito perfecto.",
+    "answers": [
+      "hemos terminado"
+    ],
+    "explanationIt": "Haber al presente più participio.",
+    "grammarId": "G02"
+  },
+  {
+    "id": "EG-03",
+    "type": "cloze",
+    "prompt": "Ayer tú ___ (hacer) la compra.",
+    "answers": [
+      "hiciste"
+    ],
+    "explanationIt": "Indefinido irregolare di hacer.",
+    "grammarId": "G03"
+  },
+  {
+    "id": "EG-04",
+    "type": "cloze",
+    "prompt": "De niño, Pablo ___ (jugar) todos los días.",
+    "answers": [
+      "jugaba"
+    ],
+    "explanationIt": "Imperfetto per un'abitudine passata.",
+    "grammarId": "G04"
+  },
+  {
+    "id": "EG-05",
+    "type": "cloze",
+    "prompt": "Mientras yo ___ (leer), sonó el teléfono.",
+    "answers": [
+      "leía"
+    ],
+    "explanationIt": "Imperfetto per un'azione in corso nel passato.",
+    "grammarId": "G05"
+  },
+  {
+    "id": "EG-06",
+    "type": "cloze",
+    "prompt": "Cuando llegué, Ana ya ___ (salir). Usa el pluscuamperfecto.",
+    "answers": [
+      "había salido"
+    ],
+    "explanationIt": "Azione anteriore a un'altra azione passata.",
+    "grammarId": "G06"
+  },
+  {
+    "id": "EG-07",
+    "type": "cloze",
+    "prompt": "Mañana nosotros ___ (tener) más tiempo. Usa el futuro simple.",
+    "answers": [
+      "tendremos"
+    ],
+    "explanationIt": "Radice irregolare tendr-.",
+    "grammarId": "G07"
+  },
+  {
+    "id": "EG-08",
+    "type": "cloze",
+    "prompt": "En tu lugar, yo ___ (pedir) ayuda. Usa el condicional.",
+    "answers": [
+      "pediría"
+    ],
+    "explanationIt": "Condizionale per un consiglio.",
+    "grammarId": "G08"
+  },
+  {
+    "id": "EG-09",
+    "type": "cloze",
+    "prompt": "Espero que vosotros ___ (venir) mañana.",
+    "answers": [
+      "vengáis"
+    ],
+    "explanationIt": "Presente del congiuntivo dopo una speranza.",
+    "grammarId": "G09"
+  },
+  {
+    "id": "EG-10",
+    "type": "cloze",
+    "prompt": "Me alegra que tú ___ (aprobar) el examen. Usa el perfecto de subjuntivo.",
+    "answers": [
+      "hayas aprobado"
+    ],
+    "explanationIt": "Haber al congiuntivo più participio.",
+    "grammarId": "G10"
+  },
+  {
+    "id": "EG-11",
+    "type": "cloze",
+    "prompt": "Si yo ___ (tener) más tiempo, viajaría más.",
+    "answers": [
+      "tuviera",
+      "tuviese"
+    ],
+    "explanationIt": "Imperfetto del congiuntivo in un'ipotesi.",
+    "grammarId": "G11"
+  },
+  {
+    "id": "EG-12",
+    "type": "cloze",
+    "prompt": "Aunque ayer ___ (llover), salimos a pasear. Usa el indefinido.",
+    "answers": [
+      "llovió"
+    ],
+    "explanationIt": "Indicativo per un fatto realmente avvenuto.",
+    "grammarId": "G12"
   }
 ]
