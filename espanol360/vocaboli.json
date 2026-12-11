@@ -1726,5 +1726,485 @@
     "exampleEs": "Entiendo cada vez más.",
     "exampleIt": "Capisco sempre di più.",
     "week": 12
+  },
+  {
+    "id": "V241",
+    "es": "asignatura",
+    "it": "materia scolastica",
+    "exampleEs": "Mi asignatura favorita es historia.",
+    "exampleIt": "La mia materia preferita è storia.",
+    "week": 5
+  },
+  {
+    "id": "V242",
+    "es": "apuntes",
+    "it": "appunti",
+    "exampleEs": "Repaso mis apuntes.",
+    "exampleIt": "Ripasso i miei appunti.",
+    "week": 5
+  },
+  {
+    "id": "V243",
+    "es": "aprobar",
+    "it": "superare; approvare",
+    "exampleEs": "Espero aprobar el examen.",
+    "exampleIt": "Spero di superare l'esame.",
+    "week": 5
+  },
+  {
+    "id": "V244",
+    "es": "suspender",
+    "it": "non superare; sospendere",
+    "exampleEs": "Suspendió el examen de inglés.",
+    "exampleIt": "Non ha superato l'esame di inglese.",
+    "week": 5
+  },
+  {
+    "id": "V245",
+    "es": "matrícula",
+    "it": "iscrizione; targa",
+    "exampleEs": "La matrícula del curso es gratuita.",
+    "exampleIt": "L'iscrizione al corso è gratuita.",
+    "week": 5
+  },
+  {
+    "id": "V246",
+    "es": "beca",
+    "it": "borsa di studio",
+    "exampleEs": "Ha conseguido una beca.",
+    "exampleIt": "Ha ottenuto una borsa di studio.",
+    "week": 5
+  },
+  {
+    "id": "V247",
+    "es": "enseñanza",
+    "it": "insegnamento",
+    "exampleEs": "Se dedica a la enseñanza.",
+    "exampleIt": "Si dedica all'insegnamento.",
+    "week": 5
+  },
+  {
+    "id": "V248",
+    "es": "aprendizaje",
+    "it": "apprendimento",
+    "exampleEs": "La práctica facilita el aprendizaje.",
+    "exampleIt": "La pratica facilita l'apprendimento.",
+    "week": 5
+  },
+  {
+    "id": "V249",
+    "es": "destreza",
+    "it": "abilità",
+    "exampleEs": "Ha adquirido nuevas destrezas.",
+    "exampleIt": "Ha acquisito nuove abilità.",
+    "week": 6
+  },
+  {
+    "id": "V250",
+    "es": "redacción",
+    "it": "componimento; stesura",
+    "exampleEs": "Escribe una redacción breve.",
+    "exampleIt": "Scrivi un breve componimento.",
+    "week": 6
+  },
+  {
+    "id": "V251",
+    "es": "resumen",
+    "it": "riassunto",
+    "exampleEs": "Haz un resumen del texto.",
+    "exampleIt": "Fai un riassunto del testo.",
+    "week": 6
+  },
+  {
+    "id": "V252",
+    "es": "entregar",
+    "it": "consegnare",
+    "exampleEs": "Debes entregar el trabajo mañana.",
+    "exampleIt": "Devi consegnare il lavoro domani.",
+    "week": 6
+  },
+  {
+    "id": "V253",
+    "es": "repasar",
+    "it": "ripassare",
+    "exampleEs": "Voy a repasar los verbos.",
+    "exampleIt": "Ripasserò i verbi.",
+    "week": 6
+  },
+  {
+    "id": "V254",
+    "es": "pronunciación",
+    "it": "pronuncia",
+    "exampleEs": "Quiero mejorar mi pronunciación.",
+    "exampleIt": "Voglio migliorare la mia pronuncia.",
+    "week": 6
+  },
+  {
+    "id": "V255",
+    "es": "fluidez",
+    "it": "scioltezza",
+    "exampleEs": "Habla con mucha fluidez.",
+    "exampleIt": "Parla con molta scioltezza.",
+    "week": 6
+  },
+  {
+    "id": "V256",
+    "es": "empleo",
+    "it": "impiego",
+    "exampleEs": "Está buscando empleo.",
+    "exampleIt": "Sta cercando lavoro.",
+    "week": 6
+  },
+  {
+    "id": "V257",
+    "es": "entrevista",
+    "it": "colloquio; intervista",
+    "exampleEs": "Tengo una entrevista de trabajo.",
+    "exampleIt": "Ho un colloquio di lavoro.",
+    "week": 7
+  },
+  {
+    "id": "V258",
+    "es": "contrato",
+    "it": "contratto",
+    "exampleEs": "Firmamos el contrato ayer.",
+    "exampleIt": "Abbiamo firmato il contratto ieri.",
+    "week": 7
+  },
+  {
+    "id": "V259",
+    "es": "jornada",
+    "it": "giornata lavorativa",
+    "exampleEs": "Mi jornada empieza a las seis.",
+    "exampleIt": "La mia giornata lavorativa inizia alle sei.",
+    "week": 7
+  },
+  {
+    "id": "V260",
+    "es": "horario",
+    "it": "orario",
+    "exampleEs": "Han cambiado el horario.",
+    "exampleIt": "Hanno cambiato l'orario.",
+    "week": 7
+  },
+  {
+    "id": "V261",
+    "es": "plantilla",
+    "it": "organico; modello",
+    "exampleEs": "La empresa amplió su plantilla.",
+    "exampleIt": "L'azienda ha ampliato il proprio organico.",
+    "week": 7
+  },
+  {
+    "id": "V262",
+    "es": "despido",
+    "it": "licenziamento",
+    "exampleEs": "El despido fue inesperado.",
+    "exampleIt": "Il licenziamento è stato inaspettato.",
+    "week": 7
+  },
+  {
+    "id": "V263",
+    "es": "ascenso",
+    "it": "promozione; salita",
+    "exampleEs": "Ha conseguido un ascenso.",
+    "exampleIt": "Ha ottenuto una promozione.",
+    "week": 7
+  },
+  {
+    "id": "V264",
+    "es": "formación",
+    "it": "formazione",
+    "exampleEs": "Recibimos formación técnica.",
+    "exampleIt": "Riceviamo formazione tecnica.",
+    "week": 7
+  },
+  {
+    "id": "V265",
+    "es": "reunión",
+    "it": "riunione",
+    "exampleEs": "La reunión empieza a las nueve.",
+    "exampleIt": "La riunione inizia alle nove.",
+    "week": 8
+  },
+  {
+    "id": "V266",
+    "es": "acuerdo",
+    "it": "accordo",
+    "exampleEs": "Llegamos a un acuerdo.",
+    "exampleIt": "Siamo arrivati a un accordo.",
+    "week": 8
+  },
+  {
+    "id": "V267",
+    "es": "objetivo",
+    "it": "obiettivo",
+    "exampleEs": "Hemos alcanzado el objetivo.",
+    "exampleIt": "Abbiamo raggiunto l'obiettivo.",
+    "week": 8
+  },
+  {
+    "id": "V268",
+    "es": "rendimiento",
+    "it": "rendimento; prestazione",
+    "exampleEs": "Ha mejorado su rendimiento.",
+    "exampleIt": "Ha migliorato il suo rendimento.",
+    "week": 8
+  },
+  {
+    "id": "V269",
+    "es": "incidencia",
+    "it": "inconveniente; incidente",
+    "exampleEs": "Registramos una incidencia.",
+    "exampleIt": "Registriamo un inconveniente.",
+    "week": 8
+  },
+  {
+    "id": "V270",
+    "es": "residuo",
+    "it": "rifiuto; residuo",
+    "exampleEs": "Separamos los residuos.",
+    "exampleIt": "Separiamo i rifiuti.",
+    "week": 8
+  },
+  {
+    "id": "V271",
+    "es": "reciclar",
+    "it": "riciclare",
+    "exampleEs": "Reciclamos el papel.",
+    "exampleIt": "Ricicliamo la carta.",
+    "week": 8
+  },
+  {
+    "id": "V272",
+    "es": "contaminación",
+    "it": "inquinamento",
+    "exampleEs": "La contaminación afecta a la salud.",
+    "exampleIt": "L'inquinamento influisce sulla salute.",
+    "week": 8
+  },
+  {
+    "id": "V273",
+    "es": "sequía",
+    "it": "siccità",
+    "exampleEs": "La sequía afecta al campo.",
+    "exampleIt": "La siccità colpisce le campagne.",
+    "week": 9
+  },
+  {
+    "id": "V274",
+    "es": "inundación",
+    "it": "inondazione",
+    "exampleEs": "La inundación dañó varias casas.",
+    "exampleIt": "L'inondazione ha danneggiato diverse case.",
+    "week": 9
+  },
+  {
+    "id": "V275",
+    "es": "ahorro energético",
+    "it": "risparmio energetico",
+    "exampleEs": "Buscamos medidas de ahorro energético.",
+    "exampleIt": "Cerchiamo misure di risparmio energetico.",
+    "week": 9
+  },
+  {
+    "id": "V276",
+    "es": "renovable",
+    "it": "rinnovabile",
+    "exampleEs": "Utilizamos energía renovable.",
+    "exampleIt": "Utilizziamo energia rinnovabile.",
+    "week": 9
+  },
+  {
+    "id": "V277",
+    "es": "entorno",
+    "it": "ambiente; contesto",
+    "exampleEs": "Debemos proteger nuestro entorno.",
+    "exampleIt": "Dobbiamo proteggere il nostro ambiente.",
+    "week": 9
+  },
+  {
+    "id": "V278",
+    "es": "especie",
+    "it": "specie",
+    "exampleEs": "Es una especie protegida.",
+    "exampleIt": "È una specie protetta.",
+    "week": 9
+  },
+  {
+    "id": "V279",
+    "es": "bosque",
+    "it": "bosco; foresta",
+    "exampleEs": "Paseamos por el bosque.",
+    "exampleIt": "Passeggiamo nel bosco.",
+    "week": 9
+  },
+  {
+    "id": "V280",
+    "es": "huella",
+    "it": "impronta; traccia",
+    "exampleEs": "Queremos reducir nuestra huella de carbono.",
+    "exampleIt": "Vogliamo ridurre la nostra impronta di carbonio.",
+    "week": 9
+  },
+  {
+    "id": "V281",
+    "es": "consumo",
+    "it": "consumo",
+    "exampleEs": "Ha bajado el consumo de agua.",
+    "exampleIt": "È diminuito il consumo di acqua.",
+    "week": 10
+  },
+  {
+    "id": "V282",
+    "es": "desperdicio",
+    "it": "spreco",
+    "exampleEs": "Hay que evitar el desperdicio de alimentos.",
+    "exampleIt": "Bisogna evitare lo spreco alimentare.",
+    "week": 10
+  },
+  {
+    "id": "V283",
+    "es": "envase",
+    "it": "contenitore; confezione",
+    "exampleEs": "El envase es reciclable.",
+    "exampleIt": "La confezione è riciclabile.",
+    "week": 10
+  },
+  {
+    "id": "V284",
+    "es": "reutilizar",
+    "it": "riutilizzare",
+    "exampleEs": "Podemos reutilizar esta bolsa.",
+    "exampleIt": "Possiamo riutilizzare questa borsa.",
+    "week": 10
+  },
+  {
+    "id": "V285",
+    "es": "pantalla",
+    "it": "schermo",
+    "exampleEs": "La pantalla es demasiado pequeña.",
+    "exampleIt": "Lo schermo è troppo piccolo.",
+    "week": 10
+  },
+  {
+    "id": "V286",
+    "es": "teclado",
+    "it": "tastiera",
+    "exampleEs": "Necesito un teclado nuevo.",
+    "exampleIt": "Mi serve una tastiera nuova.",
+    "week": 10
+  },
+  {
+    "id": "V287",
+    "es": "ratón",
+    "it": "mouse; topo",
+    "exampleEs": "El ratón no funciona.",
+    "exampleIt": "Il mouse non funziona.",
+    "week": 10
+  },
+  {
+    "id": "V288",
+    "es": "contraseña",
+    "it": "password",
+    "exampleEs": "He olvidado mi contraseña.",
+    "exampleIt": "Ho dimenticato la password.",
+    "week": 10
+  },
+  {
+    "id": "V289",
+    "es": "usuario",
+    "it": "utente",
+    "exampleEs": "Cada usuario tiene una cuenta.",
+    "exampleIt": "Ogni utente ha un account.",
+    "week": 11
+  },
+  {
+    "id": "V290",
+    "es": "descargar",
+    "it": "scaricare",
+    "exampleEs": "Puedes descargar el archivo.",
+    "exampleIt": "Puoi scaricare il file.",
+    "week": 11
+  },
+  {
+    "id": "V291",
+    "es": "subir",
+    "it": "caricare; salire",
+    "exampleEs": "Voy a subir el documento.",
+    "exampleIt": "Caricherò il documento.",
+    "week": 11
+  },
+  {
+    "id": "V292",
+    "es": "adjunto",
+    "it": "allegato",
+    "exampleEs": "Te envío el archivo adjunto.",
+    "exampleIt": "Ti invio il file allegato.",
+    "week": 11
+  },
+  {
+    "id": "V293",
+    "es": "enlace",
+    "it": "collegamento; link",
+    "exampleEs": "Abre el enlace.",
+    "exampleIt": "Apri il link.",
+    "week": 11
+  },
+  {
+    "id": "V294",
+    "es": "navegador",
+    "it": "browser; navigatore",
+    "exampleEs": "Actualiza el navegador.",
+    "exampleIt": "Aggiorna il browser.",
+    "week": 11
+  },
+  {
+    "id": "V295",
+    "es": "ajustes",
+    "it": "impostazioni; regolazioni",
+    "exampleEs": "Abre los ajustes del teléfono.",
+    "exampleIt": "Apri le impostazioni del telefono.",
+    "week": 11
+  },
+  {
+    "id": "V296",
+    "es": "copia de seguridad",
+    "it": "copia di sicurezza",
+    "exampleEs": "Haz una copia de seguridad.",
+    "exampleIt": "Fai una copia di sicurezza.",
+    "week": 11
+  },
+  {
+    "id": "V297",
+    "es": "actualización",
+    "it": "aggiornamento",
+    "exampleEs": "Hay una actualización disponible.",
+    "exampleIt": "È disponibile un aggiornamento.",
+    "week": 12
+  },
+  {
+    "id": "V298",
+    "es": "conexión",
+    "it": "connessione",
+    "exampleEs": "La conexión es lenta.",
+    "exampleIt": "La connessione è lenta.",
+    "week": 12
+  },
+  {
+    "id": "V299",
+    "es": "almacenamiento",
+    "it": "archiviazione; immagazzinamento",
+    "exampleEs": "No queda espacio de almacenamiento.",
+    "exampleIt": "Non rimane spazio di archiviazione.",
+    "week": 12
+  },
+  {
+    "id": "V300",
+    "es": "dispositivo",
+    "it": "dispositivo",
+    "exampleEs": "Conecta el dispositivo.",
+    "exampleIt": "Collega il dispositivo.",
+    "week": 12
   }
 ]
