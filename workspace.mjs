@@ -1,3 +1,4 @@
+import { mountSpanish } from './espanol360/ui.mjs';
 import {
   collection, doc, getDocsFromServer, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc
 } from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js';
@@ -606,6 +607,31 @@ function renderGroup(group) {
     ...courseModules(item).flatMap(module => [module.title, ...module.lessons.map(lesson => lesson.title + ' ' + lesson.description)])
   ].some(value => readable(value).toLocaleLowerCase('it').includes(term)));
   if (!visible.length) container.textContent = uid ? 'Nessun risultato in questa sezione.' : 'Accedi per visualizzare questa sezione.';
+  if (group === 'courses' && uid && (!term || 'español 360° spagnolo'.includes(term))) {
+    if (!visible.length) container.replaceChildren();
+    const card = node('details', '', 'workspace-detail');
+    card.dataset.id = 'builtin-espanol360';
+    card.append(indexSummary('Español 360°', '72 lezioni · A2–B1', 'academy-course-summary'));
+    const host = node('div', '', 'spanish-course');
+    card.append(host);
+    const account = uid;
+    let loaded = false;
+    const start = async () => {
+      if (!card.open || loaded || uid !== account) return;
+      loaded = true;
+      host.textContent = 'Caricamento del corso…';
+      try { await mountSpanish(host, account); }
+      catch (error) {
+        if (uid !== account || !host.isConnected) return;
+        host.textContent = 'Impossibile aprire il corso: ' + error.message;
+        host.append(action('Riprova', () => { loaded = false; start(); }));
+      }
+    };
+    card.addEventListener('toggle', start);
+    container.append(card);
+    card.open = expanded.has(card.dataset.id);
+    if (card.open) start();
+  }
   for (const item of visible) {
     const detail = node('details', '', 'workspace-detail');
     detail.dataset.id = item.id;
