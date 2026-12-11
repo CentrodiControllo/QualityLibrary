@@ -3350,5 +3350,485 @@
     "exampleEs": "He extraviado mis documentos.",
     "exampleIt": "Ho smarrito i miei documenti.",
     "week": 5
+  },
+  {
+    "id": "V444",
+    "es": "harina",
+    "it": "farina",
+    "exampleEs": "Añade un poco de harina.",
+    "exampleIt": "Aggiungi un po' di farina.",
+    "week": 2
+  },
+  {
+    "id": "V445",
+    "es": "levadura",
+    "it": "lievito",
+    "exampleEs": "Necesitamos levadura para el pan.",
+    "exampleIt": "Ci serve il lievito per il pane.",
+    "week": 2
+  },
+  {
+    "id": "V446",
+    "es": "masa",
+    "it": "impasto; massa",
+    "exampleEs": "Deja reposar la masa.",
+    "exampleIt": "Lascia riposare l'impasto.",
+    "week": 2
+  },
+  {
+    "id": "V447",
+    "es": "aceite",
+    "it": "olio",
+    "exampleEs": "Calienta el aceite.",
+    "exampleIt": "Scalda l'olio.",
+    "week": 2
+  },
+  {
+    "id": "V448",
+    "es": "vinagre",
+    "it": "aceto",
+    "exampleEs": "Añade unas gotas de vinagre.",
+    "exampleIt": "Aggiungi qualche goccia di aceto.",
+    "week": 2
+  },
+  {
+    "id": "V449",
+    "es": "sal",
+    "it": "sale",
+    "exampleEs": "La sopa necesita sal.",
+    "exampleIt": "La zuppa ha bisogno di sale.",
+    "week": 2
+  },
+  {
+    "id": "V450",
+    "es": "pimienta",
+    "it": "pepe",
+    "exampleEs": "Añade pimienta al gusto.",
+    "exampleIt": "Aggiungi pepe a piacere.",
+    "week": 3
+  },
+  {
+    "id": "V451",
+    "es": "ajo",
+    "it": "aglio",
+    "exampleEs": "Pica dos dientes de ajo.",
+    "exampleIt": "Trita due spicchi d'aglio.",
+    "week": 3
+  },
+  {
+    "id": "V452",
+    "es": "cebolla",
+    "it": "cipolla",
+    "exampleEs": "Corta la cebolla.",
+    "exampleIt": "Taglia la cipolla.",
+    "week": 3
+  },
+  {
+    "id": "V453",
+    "es": "calabacín",
+    "it": "zucchina",
+    "exampleEs": "Cocina el calabacín a la plancha.",
+    "exampleIt": "Cuoci la zucchina alla piastra.",
+    "week": 3
+  },
+  {
+    "id": "V454",
+    "es": "berenjena",
+    "it": "melanzana",
+    "exampleEs": "Asamos las berenjenas.",
+    "exampleIt": "Arrostiamo le melanzane.",
+    "week": 3
+  },
+  {
+    "id": "V455",
+    "es": "zanahoria",
+    "it": "carota",
+    "exampleEs": "Pela las zanahorias.",
+    "exampleIt": "Sbuccia le carote.",
+    "week": 3
+  },
+  {
+    "id": "V456",
+    "es": "judías verdes",
+    "it": "fagiolini",
+    "exampleEs": "Comemos judías verdes.",
+    "exampleIt": "Mangiamo fagiolini.",
+    "week": 4
+  },
+  {
+    "id": "V457",
+    "es": "garbanzo",
+    "it": "cece",
+    "exampleEs": "Preparo una ensalada de garbanzos.",
+    "exampleIt": "Preparo un'insalata di ceci.",
+    "week": 4
+  },
+  {
+    "id": "V458",
+    "es": "lenteja",
+    "it": "lenticchia",
+    "exampleEs": "Hoy comemos lentejas.",
+    "exampleIt": "Oggi mangiamo lenticchie.",
+    "week": 4
+  },
+  {
+    "id": "V459",
+    "es": "guisante",
+    "it": "pisello",
+    "exampleEs": "Añade los guisantes al arroz.",
+    "exampleIt": "Aggiungi i piselli al riso.",
+    "week": 4
+  },
+  {
+    "id": "V460",
+    "es": "melocotón",
+    "it": "pesca",
+    "exampleEs": "Compré dos melocotones.",
+    "exampleIt": "Ho comprato due pesche.",
+    "week": 4
+  },
+  {
+    "id": "V461",
+    "es": "fresa",
+    "it": "fragola",
+    "exampleEs": "Las fresas están maduras.",
+    "exampleIt": "Le fragole sono mature.",
+    "week": 4
+  },
+  {
+    "id": "V462",
+    "es": "sandía",
+    "it": "anguria",
+    "exampleEs": "La sandía está fresca.",
+    "exampleIt": "L'anguria è fresca.",
+    "week": 5
+  },
+  {
+    "id": "V463",
+    "es": "uva",
+    "it": "uva; acino",
+    "exampleEs": "Me gustan las uvas.",
+    "exampleIt": "Mi piace l'uva.",
+    "week": 5
+  },
+  {
+    "id": "V464",
+    "es": "ternera",
+    "it": "carne di vitello",
+    "exampleEs": "Pedí un filete de ternera.",
+    "exampleIt": "Ho ordinato una bistecca di vitello.",
+    "week": 5
+  },
+  {
+    "id": "V465",
+    "es": "cerdo",
+    "it": "maiale",
+    "exampleEs": "No como carne de cerdo.",
+    "exampleIt": "Non mangio carne di maiale.",
+    "week": 5
+  },
+  {
+    "id": "V466",
+    "es": "cordero",
+    "it": "agnello",
+    "exampleEs": "Prepararon cordero al horno.",
+    "exampleIt": "Hanno preparato agnello al forno.",
+    "week": 5
+  },
+  {
+    "id": "V467",
+    "es": "merluza",
+    "it": "nasello",
+    "exampleEs": "La merluza está muy rica.",
+    "exampleIt": "Il nasello è molto buono.",
+    "week": 5
+  },
+  {
+    "id": "V468",
+    "es": "bacalao",
+    "it": "merluzzo; baccalà",
+    "exampleEs": "Compramos bacalao salado.",
+    "exampleIt": "Abbiamo comprato baccalà.",
+    "week": 6
+  },
+  {
+    "id": "V469",
+    "es": "gamba",
+    "it": "gambero",
+    "exampleEs": "La ensalada lleva gambas.",
+    "exampleIt": "L'insalata contiene gamberi.",
+    "week": 6
+  },
+  {
+    "id": "V470",
+    "es": "mejillón",
+    "it": "cozza",
+    "exampleEs": "Pedimos mejillones al vapor.",
+    "exampleIt": "Abbiamo ordinato cozze al vapore.",
+    "week": 6
+  },
+  {
+    "id": "V471",
+    "es": "nata",
+    "it": "panna",
+    "exampleEs": "Añade nata a la salsa.",
+    "exampleIt": "Aggiungi panna alla salsa.",
+    "week": 6
+  },
+  {
+    "id": "V472",
+    "es": "mantequilla",
+    "it": "burro",
+    "exampleEs": "Unta el pan con mantequilla.",
+    "exampleIt": "Spalma il burro sul pane.",
+    "week": 6
+  },
+  {
+    "id": "V473",
+    "es": "cuajada",
+    "it": "cagliata",
+    "exampleEs": "Tomé una cuajada de postre.",
+    "exampleIt": "Ho mangiato una cagliata come dessert.",
+    "week": 6
+  },
+  {
+    "id": "V474",
+    "es": "hervir",
+    "it": "bollire",
+    "exampleEs": "Deja hervir el agua.",
+    "exampleIt": "Lascia bollire l'acqua.",
+    "week": 7
+  },
+  {
+    "id": "V475",
+    "es": "freír",
+    "it": "friggere",
+    "exampleEs": "Vamos a freír las patatas.",
+    "exampleIt": "Friggeremo le patate.",
+    "week": 7
+  },
+  {
+    "id": "V476",
+    "es": "asar",
+    "it": "arrostire",
+    "exampleEs": "Asamos el pollo.",
+    "exampleIt": "Arrostiamo il pollo.",
+    "week": 7
+  },
+  {
+    "id": "V477",
+    "es": "hornear",
+    "it": "cuocere al forno",
+    "exampleEs": "Hay que hornear el pan.",
+    "exampleIt": "Bisogna cuocere il pane al forno.",
+    "week": 7
+  },
+  {
+    "id": "V478",
+    "es": "pelar",
+    "it": "sbucciare",
+    "exampleEs": "Pela la manzana.",
+    "exampleIt": "Sbuccia la mela.",
+    "week": 7
+  },
+  {
+    "id": "V479",
+    "es": "trocear",
+    "it": "tagliare a pezzi",
+    "exampleEs": "Trocea las verduras.",
+    "exampleIt": "Taglia le verdure a pezzi.",
+    "week": 7
+  },
+  {
+    "id": "V480",
+    "es": "mezclar",
+    "it": "mescolare",
+    "exampleEs": "Mezcla todos los ingredientes.",
+    "exampleIt": "Mescola tutti gli ingredienti.",
+    "week": 8
+  },
+  {
+    "id": "V481",
+    "es": "batir",
+    "it": "sbattere; montare",
+    "exampleEs": "Bate los huevos.",
+    "exampleIt": "Sbatti le uova.",
+    "week": 8
+  },
+  {
+    "id": "V482",
+    "es": "escurrir",
+    "it": "scolare",
+    "exampleEs": "Escurre la pasta.",
+    "exampleIt": "Scola la pasta.",
+    "week": 8
+  },
+  {
+    "id": "V483",
+    "es": "sartén",
+    "it": "padella",
+    "exampleEs": "Pon la sartén al fuego.",
+    "exampleIt": "Metti la padella sul fuoco.",
+    "week": 8
+  },
+  {
+    "id": "V484",
+    "es": "olla",
+    "it": "pentola",
+    "exampleEs": "La sopa está en la olla.",
+    "exampleIt": "La zuppa è nella pentola.",
+    "week": 8
+  },
+  {
+    "id": "V485",
+    "es": "cazo",
+    "it": "pentolino",
+    "exampleEs": "Calienta la leche en un cazo.",
+    "exampleIt": "Scalda il latte in un pentolino.",
+    "week": 8
+  },
+  {
+    "id": "V486",
+    "es": "cuchara",
+    "it": "cucchiaio",
+    "exampleEs": "Necesito una cuchara.",
+    "exampleIt": "Mi serve un cucchiaio.",
+    "week": 9
+  },
+  {
+    "id": "V487",
+    "es": "tenedor",
+    "it": "forchetta",
+    "exampleEs": "Falta un tenedor.",
+    "exampleIt": "Manca una forchetta.",
+    "week": 9
+  },
+  {
+    "id": "V488",
+    "es": "cuchillo",
+    "it": "coltello",
+    "exampleEs": "Usa un cuchillo limpio.",
+    "exampleIt": "Usa un coltello pulito.",
+    "week": 9
+  },
+  {
+    "id": "V489",
+    "es": "servilleta",
+    "it": "tovagliolo",
+    "exampleEs": "¿Me trae una servilleta?",
+    "exampleIt": "Mi porta un tovagliolo?",
+    "week": 9
+  },
+  {
+    "id": "V490",
+    "es": "mantel",
+    "it": "tovaglia",
+    "exampleEs": "Pon el mantel en la mesa.",
+    "exampleIt": "Metti la tovaglia sul tavolo.",
+    "week": 9
+  },
+  {
+    "id": "V491",
+    "es": "ración",
+    "it": "porzione",
+    "exampleEs": "Pedimos una ración de patatas.",
+    "exampleIt": "Abbiamo ordinato una porzione di patate.",
+    "week": 9
+  },
+  {
+    "id": "V492",
+    "es": "entrante",
+    "it": "antipasto",
+    "exampleEs": "Elegimos una ensalada de entrante.",
+    "exampleIt": "Abbiamo scelto un'insalata come antipasto.",
+    "week": 10
+  },
+  {
+    "id": "V493",
+    "es": "postre",
+    "it": "dessert",
+    "exampleEs": "¿Qué hay de postre?",
+    "exampleIt": "Che cosa c'è per dessert?",
+    "week": 10
+  },
+  {
+    "id": "V494",
+    "es": "camarero",
+    "it": "cameriere",
+    "exampleEs": "El camarero nos trajo la carta.",
+    "exampleIt": "Il cameriere ci ha portato il menù.",
+    "week": 10
+  },
+  {
+    "id": "V495",
+    "es": "carta",
+    "it": "menù; lettera",
+    "exampleEs": "¿Nos trae la carta?",
+    "exampleIt": "Ci porta il menù?",
+    "week": 10
+  },
+  {
+    "id": "V496",
+    "es": "menú del día",
+    "it": "menù del giorno",
+    "exampleEs": "El menú del día cuesta doce euros.",
+    "exampleIt": "Il menù del giorno costa dodici euro.",
+    "week": 10
+  },
+  {
+    "id": "V497",
+    "es": "propina",
+    "it": "mancia",
+    "exampleEs": "Dejamos una propina.",
+    "exampleIt": "Abbiamo lasciato una mancia.",
+    "week": 10
+  },
+  {
+    "id": "V498",
+    "es": "sobras",
+    "it": "avanzi",
+    "exampleEs": "Guardamos las sobras en la nevera.",
+    "exampleIt": "Conserviamo gli avanzi in frigorifero.",
+    "week": 11
+  },
+  {
+    "id": "V499",
+    "es": "picante",
+    "it": "piccante",
+    "exampleEs": "Esta salsa es muy picante.",
+    "exampleIt": "Questa salsa è molto piccante.",
+    "week": 11
+  },
+  {
+    "id": "V500",
+    "es": "soso",
+    "it": "insipido",
+    "exampleEs": "El arroz está un poco soso.",
+    "exampleIt": "Il riso è un po' insipido.",
+    "week": 11
+  },
+  {
+    "id": "V501",
+    "es": "maduro",
+    "it": "maturo",
+    "exampleEs": "El tomate está maduro.",
+    "exampleIt": "Il pomodoro è maturo.",
+    "week": 11
+  },
+  {
+    "id": "V502",
+    "es": "crudo",
+    "it": "crudo",
+    "exampleEs": "El pollo todavía está crudo.",
+    "exampleIt": "Il pollo è ancora crudo.",
+    "week": 11
+  },
+  {
+    "id": "V503",
+    "es": "al punto",
+    "it": "al punto giusto; cottura media della carne",
+    "exampleEs": "Quiero la carne al punto.",
+    "exampleIt": "Vorrei la carne a cottura media.",
+    "week": 11
   }
 ]
