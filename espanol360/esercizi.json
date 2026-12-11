@@ -5283,7 +5283,8 @@
         "explanationIt": "Presente plurale."
       }
     ],
-    "chapterId": "C01"
+    "chapterId": "C01",
+    "instructionIt": "Completa al presente indicativo."
   },
   {
     "id": "E02-3-0458",
@@ -5333,7 +5334,8 @@
         "explanationIt": "Participio resuelto."
       }
     ],
-    "chapterId": "C02"
+    "chapterId": "C02",
+    "instructionIt": "Completa al pretérito perfecto compuesto."
   },
   {
     "id": "E03-3-0459",
@@ -5383,7 +5385,8 @@
         "explanationIt": "Evento concluso."
       }
     ],
-    "chapterId": "C03"
+    "chapterId": "C03",
+    "instructionIt": "Completa al pretérito indefinido."
   },
   {
     "id": "E04-3-0460",
@@ -5433,7 +5436,8 @@
         "explanationIt": "Imperfetto irregolare."
       }
     ],
-    "chapterId": "C04"
+    "chapterId": "C04",
+    "instructionIt": "Completa al pretérito imperfecto."
   },
   {
     "id": "E05-3-0461",
@@ -5483,7 +5487,8 @@
         "explanationIt": "Evento che interrompe."
       }
     ],
-    "chapterId": "C05"
+    "chapterId": "C05",
+    "instructionIt": "Completa scegliendo la forma verbale adatta al contesto; confronta il significato con le soluzioni."
   },
   {
     "id": "E06-3-0462",
@@ -5533,7 +5538,8 @@
         "explanationIt": "Causa precedente."
       }
     ],
-    "chapterId": "C06"
+    "chapterId": "C06",
+    "instructionIt": "Completa al pluscuamperfecto."
   },
   {
     "id": "E07-3-0463",
@@ -5583,7 +5589,8 @@
         "explanationIt": "Completamento futuro."
       }
     ],
-    "chapterId": "C07"
+    "chapterId": "C07",
+    "instructionIt": "Usa il futuro semplice o composto."
   },
   {
     "id": "E08-3-0464",
@@ -5633,7 +5640,8 @@
         "explanationIt": "Azione non realizzata."
       }
     ],
-    "chapterId": "C08"
+    "chapterId": "C08",
+    "instructionIt": "Usa il condizionale semplice o composto."
   },
   {
     "id": "E09-3-0465",
@@ -5683,7 +5691,8 @@
         "explanationIt": "Desiderio."
       }
     ],
-    "chapterId": "C09"
+    "chapterId": "C09",
+    "instructionIt": "Usa il presente de subjuntivo."
   },
   {
     "id": "E10-3-0466",
@@ -5707,14 +5716,16 @@
       {
         "prompt": "Ayer pidió que yo ___ (revisar) el plano.",
         "answers": [
-          "revisara"
+          "revisara",
+          "revisase"
         ],
         "explanationIt": "Imperfecto dopo richiesta passata."
       },
       {
         "prompt": "Quería que nosotros ___ (hacer) la prueba.",
         "answers": [
-          "hiciéramos"
+          "hiciéramos",
+          "hiciésemos"
         ],
         "explanationIt": "Imperfecto."
       },
@@ -5728,12 +5739,14 @@
       {
         "prompt": "Si tú ___ (tener) tiempo, podrías ayudar.",
         "answers": [
-          "tuvieras"
+          "tuvieras",
+          "tuvieses"
         ],
         "explanationIt": "Ipotesi."
       }
     ],
-    "chapterId": "C10"
+    "chapterId": "C10",
+    "instructionIt": "Completa scegliendo la forma verbale adatta al contesto; confronta il significato con le soluzioni."
   },
   {
     "id": "E11-3-0467",
@@ -5743,7 +5756,8 @@
       {
         "prompt": "Si yo ___ (saber) la verdad entonces, habría hablado.",
         "answers": [
-          "hubiera sabido"
+          "hubiera sabido",
+          "hubiese sabido"
         ],
         "explanationIt": "Ipotesi passata."
       },
@@ -5757,21 +5771,24 @@
       {
         "prompt": "Si nosotros ___ (tener) tiempo, viajaríamos.",
         "answers": [
-          "tuviéramos"
+          "tuviéramos",
+          "tuviésemos"
         ],
         "explanationIt": "Ipotesi presente."
       },
       {
         "prompt": "Si ellos hubieran revisado el plano, no ___ (cometer) el error.",
         "answers": [
-          "habrían cometido"
+          "habrían cometido",
+          "hubieran cometido"
         ],
         "explanationIt": "Conseguenza ipotetica passata."
       },
       {
         "prompt": "Si ella ___ (venir) ayer, habría visto la prueba.",
         "answers": [
-          "hubiera venido"
+          "hubiera venido",
+          "hubiese venido"
         ],
         "explanationIt": "Condizione irreale passata."
       },
@@ -5783,7 +5800,8 @@
         "explanationIt": "Condizionale."
       }
     ],
-    "chapterId": "C11"
+    "chapterId": "C11",
+    "instructionIt": "Completa scegliendo la forma verbale adatta al contesto; confronta il significato con le soluzioni."
   },
   {
     "id": "E12-3-0468",
@@ -5828,12 +5846,14 @@
       {
         "prompt": "Si lo hubiera sabido, te lo ___ (decir).",
         "answers": [
-          "habría dicho"
+          "habría dicho",
+          "hubiera dicho"
         ],
         "explanationIt": "Ipotesi passata."
       }
     ],
-    "chapterId": "C12"
+    "chapterId": "C12",
+    "instructionIt": "Completa scegliendo la forma verbale adatta al contesto; confronta il significato con le soluzioni."
   },
   {
     "id": "EV-V121",
