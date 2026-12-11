@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "title": "Español 360°",
+  "level": "A2–B1",
+  "weeks": 12,
+  "lessonCount": 72,
+  "reviewIntervalsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "modes": [
+    "daily",
+    "quick",
+    "reading"
+  ],
+  "locale": "es-ES"
+}
