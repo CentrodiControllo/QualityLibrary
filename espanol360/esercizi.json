@@ -7022,16 +7022,16 @@
   {
     "id": "EV-V435",
     "type": "translation",
-    "prompt": "turno de espera",
+    "prompt": "esperar el turno",
     "answers": [
-      "turno di attesa"
+      "aspettare il proprio turno"
     ],
     "direction": "es-it",
     "vocabId": "V435",
     "grading": "self_or_exact",
     "hintIt": "Leggi la frase di esempio e prova a ricavare il significato dal contesto.",
-    "exampleEs": "Espera a que llegue tu turno de espera.",
-    "explanationIt": "Aspetta che arrivi il tuo turno."
+    "exampleEs": "Hay que esperar el turno.",
+    "explanationIt": "Bisogna aspettare il proprio turno."
   },
   {
     "id": "EV-V436",
@@ -10034,7 +10034,7 @@
     "type": "translation",
     "prompt": "avergonzado",
     "answers": [
-      "imbarazzato; vergognoso"
+      "imbarazzato; che si vergogna"
     ],
     "direction": "es-it",
     "vocabId": "V741",
@@ -10048,7 +10048,7 @@
     "type": "translation",
     "prompt": "constipado",
     "answers": [
-      "raffreddato"
+      "raffreddato (uso comune in Spagna)"
     ],
     "direction": "es-it",
     "vocabId": "V742",
@@ -10062,14 +10062,14 @@
     "type": "translation",
     "prompt": "éxito rotundo",
     "answers": [
-      "successo completo"
+      "successo clamoroso; pieno successo"
     ],
     "direction": "es-it",
     "vocabId": "V743",
     "grading": "self_or_exact",
     "hintIt": "Leggi la frase di esempio e prova a ricavare il significato dal contesto.",
     "exampleEs": "La iniciativa fue un éxito rotundo.",
-    "explanationIt": "L'iniziativa è stata un successo completo."
+    "explanationIt": "L'iniziativa è stata un pieno successo."
   },
   {
     "id": "EV-V744",
@@ -10818,7 +10818,7 @@
     "type": "translation",
     "prompt": "siquiera",
     "answers": [
-      "almeno; neppure in frasi negative"
+      "almeno; perfino (ni siquiera: neppure)"
     ],
     "direction": "es-it",
     "vocabId": "V589",
