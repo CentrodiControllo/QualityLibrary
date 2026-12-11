@@ -5270,5 +5270,453 @@
     "exampleEs": "Pulsa el interruptor.",
     "exampleIt": "Premi l'interruttore.",
     "week": 11
+  },
+  {
+    "id": "V684",
+    "es": "ciudadanía",
+    "it": "cittadinanza",
+    "exampleEs": "La ciudadanía participó en el debate.",
+    "exampleIt": "La cittadinanza ha partecipato al dibattito.",
+    "week": 7
+  },
+  {
+    "id": "V685",
+    "es": "derecho",
+    "it": "diritto",
+    "exampleEs": "Todos tienen derecho a estudiar.",
+    "exampleIt": "Tutti hanno diritto a studiare.",
+    "week": 7
+  },
+  {
+    "id": "V686",
+    "es": "deber",
+    "it": "dovere",
+    "exampleEs": "Es nuestro deber respetar las normas.",
+    "exampleIt": "È nostro dovere rispettare le regole.",
+    "week": 7
+  },
+  {
+    "id": "V687",
+    "es": "igualdad",
+    "it": "uguaglianza",
+    "exampleEs": "Defendemos la igualdad de oportunidades.",
+    "exampleIt": "Difendiamo le pari opportunità.",
+    "week": 7
+  },
+  {
+    "id": "V688",
+    "es": "desigualdad",
+    "it": "disuguaglianza",
+    "exampleEs": "Debemos reducir la desigualdad.",
+    "exampleIt": "Dobbiamo ridurre la disuguaglianza.",
+    "week": 7
+  },
+  {
+    "id": "V689",
+    "es": "libertad",
+    "it": "libertà",
+    "exampleEs": "Valoramos la libertad de expresión.",
+    "exampleIt": "Apprezziamo la libertà di espressione.",
+    "week": 7
+  },
+  {
+    "id": "V690",
+    "es": "convivencia",
+    "it": "convivenza",
+    "exampleEs": "El respeto facilita la convivencia.",
+    "exampleIt": "Il rispetto facilita la convivenza.",
+    "week": 7
+  },
+  {
+    "id": "V691",
+    "es": "asociación",
+    "it": "associazione",
+    "exampleEs": "Colabora con una asociación local.",
+    "exampleIt": "Collabora con un'associazione locale.",
+    "week": 7
+  },
+  {
+    "id": "V692",
+    "es": "voluntariado",
+    "it": "volontariato",
+    "exampleEs": "Hace voluntariado los sábados.",
+    "exampleIt": "Fa volontariato il sabato.",
+    "week": 7
+  },
+  {
+    "id": "V693",
+    "es": "solidaridad",
+    "it": "solidarietà",
+    "exampleEs": "Mostraron mucha solidaridad.",
+    "exampleIt": "Hanno mostrato molta solidarietà.",
+    "week": 7
+  },
+  {
+    "id": "V694",
+    "es": "donación",
+    "it": "donazione",
+    "exampleEs": "Recibieron una donación.",
+    "exampleIt": "Hanno ricevuto una donazione.",
+    "week": 8
+  },
+  {
+    "id": "V695",
+    "es": "vivienda",
+    "it": "abitazione",
+    "exampleEs": "Buscan una vivienda asequible.",
+    "exampleIt": "Cercano un'abitazione economicamente accessibile.",
+    "week": 8
+  },
+  {
+    "id": "V696",
+    "es": "población",
+    "it": "popolazione",
+    "exampleEs": "La población está creciendo.",
+    "exampleIt": "La popolazione sta crescendo.",
+    "week": 8
+  },
+  {
+    "id": "V697",
+    "es": "habitante",
+    "it": "abitante",
+    "exampleEs": "El pueblo tiene mil habitantes.",
+    "exampleIt": "Il paese ha mille abitanti.",
+    "week": 8
+  },
+  {
+    "id": "V698",
+    "es": "encuesta",
+    "it": "sondaggio",
+    "exampleEs": "Participé en una encuesta.",
+    "exampleIt": "Ho partecipato a un sondaggio.",
+    "week": 8
+  },
+  {
+    "id": "V699",
+    "es": "noticia",
+    "it": "notizia",
+    "exampleEs": "He leído una noticia interesante.",
+    "exampleIt": "Ho letto una notizia interessante.",
+    "week": 8
+  },
+  {
+    "id": "V700",
+    "es": "titular",
+    "it": "titolo di notizia; titolare",
+    "exampleEs": "El titular llamó mi atención.",
+    "exampleIt": "Il titolo ha attirato la mia attenzione.",
+    "week": 8
+  },
+  {
+    "id": "V701",
+    "es": "prensa",
+    "it": "stampa",
+    "exampleEs": "La prensa informó del suceso.",
+    "exampleIt": "La stampa ha riferito l'accaduto.",
+    "week": 8
+  },
+  {
+    "id": "V702",
+    "es": "periodista",
+    "it": "giornalista",
+    "exampleEs": "La periodista entrevistó al alcalde.",
+    "exampleIt": "La giornalista ha intervistato il sindaco.",
+    "week": 8
+  },
+  {
+    "id": "V703",
+    "es": "reportaje",
+    "it": "reportage; servizio giornalistico",
+    "exampleEs": "Vimos un reportaje sobre el clima.",
+    "exampleIt": "Abbiamo visto un servizio sul clima.",
+    "week": 8
+  },
+  {
+    "id": "V704",
+    "es": "fuente",
+    "it": "fonte; fontana",
+    "exampleEs": "Comprueba la fuente de la noticia.",
+    "exampleIt": "Controlla la fonte della notizia.",
+    "week": 9
+  },
+  {
+    "id": "V705",
+    "es": "difundir",
+    "it": "diffondere",
+    "exampleEs": "No difundas información falsa.",
+    "exampleIt": "Non diffondere informazioni false.",
+    "week": 9
+  },
+  {
+    "id": "V706",
+    "es": "desmentir",
+    "it": "smentire",
+    "exampleEs": "El portavoz desmintió el rumor.",
+    "exampleIt": "Il portavoce ha smentito la voce.",
+    "week": 9
+  },
+  {
+    "id": "V707",
+    "es": "rumor",
+    "it": "voce; diceria",
+    "exampleEs": "Circula un rumor por el barrio.",
+    "exampleIt": "Circola una voce nel quartiere.",
+    "week": 9
+  },
+  {
+    "id": "V708",
+    "es": "suceso",
+    "it": "evento; fatto di cronaca",
+    "exampleEs": "La policía investiga el suceso.",
+    "exampleIt": "La polizia indaga sull'accaduto.",
+    "week": 9
+  },
+  {
+    "id": "V709",
+    "es": "acontecimiento",
+    "it": "avvenimento",
+    "exampleEs": "Fue un acontecimiento importante.",
+    "exampleIt": "È stato un avvenimento importante.",
+    "week": 9
+  },
+  {
+    "id": "V710",
+    "es": "actualidad",
+    "it": "attualità",
+    "exampleEs": "Me interesan los temas de actualidad.",
+    "exampleIt": "Mi interessano i temi di attualità.",
+    "week": 9
+  },
+  {
+    "id": "V711",
+    "es": "debate",
+    "it": "dibattito",
+    "exampleEs": "Participamos en un debate.",
+    "exampleIt": "Abbiamo partecipato a un dibattito.",
+    "week": 9
+  },
+  {
+    "id": "V712",
+    "es": "postura",
+    "it": "posizione; atteggiamento",
+    "exampleEs": "Entiendo tu postura.",
+    "exampleIt": "Capisco la tua posizione.",
+    "week": 9
+  },
+  {
+    "id": "V713",
+    "es": "punto de vista",
+    "it": "punto di vista",
+    "exampleEs": "Desde mi punto de vista, es útil.",
+    "exampleIt": "Dal mio punto di vista è utile.",
+    "week": 9
+  },
+  {
+    "id": "V714",
+    "es": "ventaja",
+    "it": "vantaggio",
+    "exampleEs": "Tiene muchas ventajas.",
+    "exampleIt": "Ha molti vantaggi.",
+    "week": 10
+  },
+  {
+    "id": "V715",
+    "es": "desventaja",
+    "it": "svantaggio",
+    "exampleEs": "Debemos valorar las desventajas.",
+    "exampleIt": "Dobbiamo valutare gli svantaggi.",
+    "week": 10
+  },
+  {
+    "id": "V716",
+    "es": "inconveniente",
+    "it": "inconveniente; svantaggio",
+    "exampleEs": "El precio es el principal inconveniente.",
+    "exampleIt": "Il prezzo è il principale inconveniente.",
+    "week": 10
+  },
+  {
+    "id": "V717",
+    "es": "beneficio",
+    "it": "beneficio; profitto",
+    "exampleEs": "La medida aporta beneficios.",
+    "exampleIt": "La misura apporta benefici.",
+    "week": 10
+  },
+  {
+    "id": "V718",
+    "es": "perjuicio",
+    "it": "danno; pregiudizio",
+    "exampleEs": "La decisión causó perjuicios.",
+    "exampleIt": "La decisione ha causato danni.",
+    "week": 10
+  },
+  {
+    "id": "V719",
+    "es": "consecuencia",
+    "it": "conseguenza",
+    "exampleEs": "Debemos pensar en las consecuencias.",
+    "exampleIt": "Dobbiamo pensare alle conseguenze.",
+    "week": 10
+  },
+  {
+    "id": "V720",
+    "es": "motivo",
+    "it": "motivo",
+    "exampleEs": "¿Cuál fue el motivo del cambio?",
+    "exampleIt": "Qual è stato il motivo del cambiamento?",
+    "week": 10
+  },
+  {
+    "id": "V721",
+    "es": "finalidad",
+    "it": "finalità",
+    "exampleEs": "La finalidad es mejorar el servicio.",
+    "exampleIt": "La finalità è migliorare il servizio.",
+    "week": 10
+  },
+  {
+    "id": "V722",
+    "es": "propuesta",
+    "it": "proposta",
+    "exampleEs": "Estudiaremos tu propuesta.",
+    "exampleIt": "Studieremo la tua proposta.",
+    "week": 10
+  },
+  {
+    "id": "V723",
+    "es": "sugerencia",
+    "it": "suggerimento",
+    "exampleEs": "Gracias por la sugerencia.",
+    "exampleIt": "Grazie per il suggerimento.",
+    "week": 10
+  },
+  {
+    "id": "V724",
+    "es": "criterio",
+    "it": "criterio",
+    "exampleEs": "Aplica el mismo criterio.",
+    "exampleIt": "Applica lo stesso criterio.",
+    "week": 11
+  },
+  {
+    "id": "V725",
+    "es": "valorar",
+    "it": "valutare; apprezzare",
+    "exampleEs": "Hay que valorar todas las opciones.",
+    "exampleIt": "Bisogna valutare tutte le opzioni.",
+    "week": 11
+  },
+  {
+    "id": "V726",
+    "es": "plantear",
+    "it": "porre; prospettare",
+    "exampleEs": "Quiero plantear una pregunta.",
+    "exampleIt": "Voglio porre una domanda.",
+    "week": 11
+  },
+  {
+    "id": "V727",
+    "es": "justificar",
+    "it": "giustificare",
+    "exampleEs": "Debes justificar tu respuesta.",
+    "exampleIt": "Devi giustificare la tua risposta.",
+    "week": 11
+  },
+  {
+    "id": "V728",
+    "es": "demostrar",
+    "it": "dimostrare",
+    "exampleEs": "Los datos demuestran la mejora.",
+    "exampleIt": "I dati dimostrano il miglioramento.",
+    "week": 11
+  },
+  {
+    "id": "V729",
+    "es": "afirmar",
+    "it": "affermare",
+    "exampleEs": "No puedo afirmar que sea cierto.",
+    "exampleIt": "Non posso affermare che sia vero.",
+    "week": 11
+  },
+  {
+    "id": "V730",
+    "es": "negar",
+    "it": "negare",
+    "exampleEs": "Negó haber recibido el mensaje.",
+    "exampleIt": "Ha negato di aver ricevuto il messaggio.",
+    "week": 11
+  },
+  {
+    "id": "V731",
+    "es": "admitir",
+    "it": "ammettere",
+    "exampleEs": "Admitió que se había equivocado.",
+    "exampleIt": "Ha ammesso di essersi sbagliato.",
+    "week": 11
+  },
+  {
+    "id": "V732",
+    "es": "convencer",
+    "it": "convincere",
+    "exampleEs": "Intentó convencerme.",
+    "exampleIt": "Ha cercato di convincermi.",
+    "week": 11
+  },
+  {
+    "id": "V733",
+    "es": "dudar",
+    "it": "dubitare; esitare",
+    "exampleEs": "Dudo que venga hoy.",
+    "exampleIt": "Dubito che venga oggi.",
+    "week": 11
+  },
+  {
+    "id": "V734",
+    "es": "suponer",
+    "it": "supporre",
+    "exampleEs": "Supongo que llegará pronto.",
+    "exampleIt": "Suppongo che arriverà presto.",
+    "week": 12
+  },
+  {
+    "id": "V735",
+    "es": "considerar",
+    "it": "considerare",
+    "exampleEs": "Considero que es una buena idea.",
+    "exampleIt": "Ritengo che sia una buona idea.",
+    "week": 12
+  },
+  {
+    "id": "V736",
+    "es": "destacar",
+    "it": "evidenziare; distinguersi",
+    "exampleEs": "Quiero destacar dos aspectos.",
+    "exampleIt": "Voglio evidenziare due aspetti.",
+    "week": 12
+  },
+  {
+    "id": "V737",
+    "es": "concluir",
+    "it": "concludere",
+    "exampleEs": "Podemos concluir que ha mejorado.",
+    "exampleIt": "Possiamo concludere che è migliorato.",
+    "week": 12
+  },
+  {
+    "id": "V738",
+    "es": "sin duda",
+    "it": "senza dubbio",
+    "exampleEs": "Es, sin duda, una buena oportunidad.",
+    "exampleIt": "È senza dubbio una buona opportunità.",
+    "week": 12
+  },
+  {
+    "id": "V739",
+    "es": "en definitiva",
+    "it": "in definitiva",
+    "exampleEs": "En definitiva, necesitamos más tiempo.",
+    "exampleIt": "In definitiva, ci serve più tempo.",
+    "week": 12
   }
 ]
