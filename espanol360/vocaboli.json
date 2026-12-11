@@ -1,0 +1,770 @@
+[
+  {
+    "id": "V001",
+    "es": "levantarse",
+    "it": "alzarsi",
+    "week": 1
+  },
+  {
+    "id": "V002",
+    "es": "puesto",
+    "it": "posto di lavoro",
+    "week": 1,
+    "meaningsIt": "posto; posizione; postazione",
+    "exampleEs": "He conseguido un puesto en calidad.",
+    "exampleIt": "Ho ottenuto un posto nel reparto qualità."
+  },
+  {
+    "id": "V003",
+    "es": "carpeta",
+    "it": "cartella",
+    "week": 1
+  },
+  {
+    "id": "V004",
+    "es": "plano",
+    "it": "disegno tecnico",
+    "week": 1,
+    "meaningsIt": "disegno tecnico; pianta; piano geometrico",
+    "exampleEs": "Revisa el plano de la pieza.",
+    "exampleIt": "Controlla il disegno tecnico del pezzo."
+  },
+  {
+    "id": "V005",
+    "es": "tirar",
+    "it": "buttare",
+    "week": 1,
+    "meaningsIt": "buttare; lanciare; tirare",
+    "exampleEs": "No tires el documento.",
+    "exampleIt": "Non buttare il documento."
+  },
+  {
+    "id": "V006",
+    "es": "turno",
+    "it": "turno",
+    "week": 1
+  },
+  {
+    "id": "V007",
+    "es": "montaje",
+    "it": "montaggio",
+    "week": 1
+  },
+  {
+    "id": "V008",
+    "es": "pieza",
+    "it": "pezzo",
+    "week": 1
+  },
+  {
+    "id": "V009",
+    "es": "desde hace",
+    "it": "da (tempo)",
+    "week": 1
+  },
+  {
+    "id": "V010",
+    "es": "junto a",
+    "it": "accanto a",
+    "week": 1
+  },
+  {
+    "id": "V011",
+    "es": "almacén",
+    "it": "magazzino",
+    "week": 2
+  },
+  {
+    "id": "V012",
+    "es": "caja",
+    "it": "scatola",
+    "week": 2
+  },
+  {
+    "id": "V013",
+    "es": "archivo",
+    "it": "archivio",
+    "week": 2
+  },
+  {
+    "id": "V014",
+    "es": "herramienta",
+    "it": "attrezzo",
+    "week": 2
+  },
+  {
+    "id": "V015",
+    "es": "llave",
+    "it": "chiave",
+    "week": 2,
+    "meaningsIt": "chiave; rubinetto; chiave per dadi",
+    "exampleEs": "Cierra la llave del agua.",
+    "exampleIt": "Chiudi il rubinetto dell'acqua."
+  },
+  {
+    "id": "V016",
+    "es": "destornillador",
+    "it": "cacciavite",
+    "week": 2
+  },
+  {
+    "id": "V017",
+    "es": "apretar",
+    "it": "stringere",
+    "week": 2
+  },
+  {
+    "id": "V018",
+    "es": "aflojar",
+    "it": "allentare",
+    "week": 2
+  },
+  {
+    "id": "V019",
+    "es": "ya",
+    "it": "già",
+    "week": 2
+  },
+  {
+    "id": "V020",
+    "es": "todavía",
+    "it": "ancora",
+    "week": 2
+  },
+  {
+    "id": "V021",
+    "es": "estantería",
+    "it": "scaffale",
+    "week": 3
+  },
+  {
+    "id": "V022",
+    "es": "billete",
+    "it": "biglietto",
+    "week": 3,
+    "meaningsIt": "biglietto; banconota",
+    "exampleEs": "Compré un billete de tren.",
+    "exampleIt": "Ho comprato un biglietto del treno."
+  },
+  {
+    "id": "V023",
+    "es": "alarma",
+    "it": "allarme",
+    "week": 3
+  },
+  {
+    "id": "V024",
+    "es": "taller",
+    "it": "officina",
+    "week": 3
+  },
+  {
+    "id": "V025",
+    "es": "avería",
+    "it": "guasto",
+    "week": 3
+  },
+  {
+    "id": "V026",
+    "es": "reparar",
+    "it": "riparare",
+    "week": 3
+  },
+  {
+    "id": "V027",
+    "es": "sensor",
+    "it": "sensore",
+    "week": 3
+  },
+  {
+    "id": "V028",
+    "es": "de repente",
+    "it": "all’improvviso",
+    "week": 3
+  },
+  {
+    "id": "V029",
+    "es": "volver",
+    "it": "tornare",
+    "week": 3
+  },
+  {
+    "id": "V030",
+    "es": "ayer",
+    "it": "ieri",
+    "week": 3
+  },
+  {
+    "id": "V031",
+    "es": "libreta",
+    "it": "taccuino",
+    "week": 4
+  },
+  {
+    "id": "V032",
+    "es": "guardar",
+    "it": "conservare",
+    "week": 4
+  },
+  {
+    "id": "V033",
+    "es": "informe",
+    "it": "rapporto",
+    "week": 4
+  },
+  {
+    "id": "V034",
+    "es": "desconocido",
+    "it": "sconosciuto",
+    "week": 4
+  },
+  {
+    "id": "V035",
+    "es": "broma",
+    "it": "scherzo",
+    "week": 4
+  },
+  {
+    "id": "V036",
+    "es": "reconocer",
+    "it": "riconoscere",
+    "week": 4
+  },
+  {
+    "id": "V037",
+    "es": "soler",
+    "it": "essere solito",
+    "week": 4,
+    "meaningsIt": "essere solito; fare abitualmente",
+    "exampleEs": "Suelo levantarme temprano.",
+    "exampleIt": "Di solito mi alzo presto."
+  },
+  {
+    "id": "V038",
+    "es": "antes",
+    "it": "prima",
+    "week": 4
+  },
+  {
+    "id": "V039",
+    "es": "mientras",
+    "it": "mentre",
+    "week": 4
+  },
+  {
+    "id": "V040",
+    "es": "siempre",
+    "it": "sempre",
+    "week": 4
+  },
+  {
+    "id": "V041",
+    "es": "medida",
+    "it": "misura",
+    "week": 5
+  },
+  {
+    "id": "V042",
+    "es": "impresora",
+    "it": "stampante",
+    "week": 5
+  },
+  {
+    "id": "V043",
+    "es": "copia",
+    "it": "copia",
+    "week": 5
+  },
+  {
+    "id": "V044",
+    "es": "serie",
+    "it": "serie",
+    "week": 5
+  },
+  {
+    "id": "V045",
+    "es": "holgura",
+    "it": "gioco meccanico",
+    "week": 5
+  },
+  {
+    "id": "V046",
+    "es": "calibre",
+    "it": "calibro",
+    "week": 5,
+    "meaningsIt": "calibro; diametro nominale",
+    "exampleEs": "Mide la pieza con el calibre.",
+    "exampleIt": "Misura il pezzo con il calibro."
+  },
+  {
+    "id": "V047",
+    "es": "sin embargo",
+    "it": "tuttavia",
+    "week": 5
+  },
+  {
+    "id": "V048",
+    "es": "por fin",
+    "it": "finalmente",
+    "week": 5
+  },
+  {
+    "id": "V049",
+    "es": "comparar",
+    "it": "confrontare",
+    "week": 5
+  },
+  {
+    "id": "V050",
+    "es": "debajo de",
+    "it": "sotto",
+    "week": 5
+  },
+  {
+    "id": "V051",
+    "es": "defecto",
+    "it": "difetto",
+    "week": 6
+  },
+  {
+    "id": "V052",
+    "es": "sustituir",
+    "it": "sostituire",
+    "week": 6
+  },
+  {
+    "id": "V053",
+    "es": "prueba",
+    "it": "prova",
+    "week": 6,
+    "meaningsIt": "prova; test; evidenza",
+    "exampleEs": "Tenemos que hacer una prueba.",
+    "exampleIt": "Dobbiamo fare una prova."
+  },
+  {
+    "id": "V054",
+    "es": "armario",
+    "it": "armadio",
+    "week": 6
+  },
+  {
+    "id": "V055",
+    "es": "coincidir",
+    "it": "coincidere",
+    "week": 6
+  },
+  {
+    "id": "V056",
+    "es": "dirección",
+    "it": "direzione",
+    "week": 6,
+    "meaningsIt": "direzione; indirizzo; direzione aziendale",
+    "exampleEs": "¿Cuál es tu dirección?",
+    "exampleIt": "Qual è il tuo indirizzo?"
+  },
+  {
+    "id": "V057",
+    "es": "causa",
+    "it": "causa",
+    "week": 6
+  },
+  {
+    "id": "V058",
+    "es": "entonces",
+    "it": "allora",
+    "week": 6
+  },
+  {
+    "id": "V059",
+    "es": "antes de",
+    "it": "prima di",
+    "week": 6
+  },
+  {
+    "id": "V060",
+    "es": "diseñar",
+    "it": "progettare",
+    "week": 6
+  },
+  {
+    "id": "V061",
+    "es": "viaje",
+    "it": "viaggio",
+    "week": 7
+  },
+  {
+    "id": "V062",
+    "es": "estación",
+    "it": "stazione",
+    "week": 7
+  },
+  {
+    "id": "V063",
+    "es": "permiso",
+    "it": "permesso",
+    "week": 7
+  },
+  {
+    "id": "V064",
+    "es": "plazo",
+    "it": "termine",
+    "week": 7,
+    "meaningsIt": "termine; scadenza; periodo concesso",
+    "exampleEs": "El plazo termina mañana.",
+    "exampleIt": "Il termine scade domani."
+  },
+  {
+    "id": "V065",
+    "es": "entrega",
+    "it": "consegna",
+    "week": 7
+  },
+  {
+    "id": "V066",
+    "es": "prever",
+    "it": "prevedere",
+    "week": 7
+  },
+  {
+    "id": "V067",
+    "es": "planificar",
+    "it": "pianificare",
+    "week": 7
+  },
+  {
+    "id": "V068",
+    "es": "próximo",
+    "it": "prossimo",
+    "week": 7
+  },
+  {
+    "id": "V069",
+    "es": "al llegar",
+    "it": "all’arrivo",
+    "week": 7
+  },
+  {
+    "id": "V070",
+    "es": "aunque",
+    "it": "anche se",
+    "week": 7
+  },
+  {
+    "id": "V071",
+    "es": "aconsejar",
+    "it": "consigliare",
+    "week": 8
+  },
+  {
+    "id": "V072",
+    "es": "acusar",
+    "it": "accusare",
+    "week": 8
+  },
+  {
+    "id": "V073",
+    "es": "encajar",
+    "it": "incastrarsi",
+    "week": 8,
+    "meaningsIt": "incastrarsi; combaciare; adattarsi",
+    "exampleEs": "La pieza no encaja.",
+    "exampleIt": "Il pezzo non si incastra."
+  },
+  {
+    "id": "V074",
+    "es": "gestión",
+    "it": "gestione",
+    "week": 8
+  },
+  {
+    "id": "V075",
+    "es": "intencionado",
+    "it": "intenzionale",
+    "week": 8
+  },
+  {
+    "id": "V076",
+    "es": "preferir",
+    "it": "preferire",
+    "week": 8
+  },
+  {
+    "id": "V077",
+    "es": "en lugar de",
+    "it": "invece di",
+    "week": 8
+  },
+  {
+    "id": "V078",
+    "es": "sino",
+    "it": "bensì",
+    "week": 8,
+    "meaningsIt": "bensì; ma (dopo negazione)",
+    "exampleEs": "No es rojo, sino azul.",
+    "exampleIt": "Non è rosso, bensì blu."
+  },
+  {
+    "id": "V079",
+    "es": "cerrado",
+    "it": "chiuso",
+    "week": 8
+  },
+  {
+    "id": "V080",
+    "es": "error",
+    "it": "errore",
+    "week": 8
+  },
+  {
+    "id": "V081",
+    "es": "convocar",
+    "it": "convocare",
+    "week": 9
+  },
+  {
+    "id": "V082",
+    "es": "culpar",
+    "it": "incolpare",
+    "week": 9
+  },
+  {
+    "id": "V083",
+    "es": "castigar",
+    "it": "punire",
+    "week": 9
+  },
+  {
+    "id": "V084",
+    "es": "aprobación",
+    "it": "approvazione",
+    "week": 9
+  },
+  {
+    "id": "V085",
+    "es": "versión",
+    "it": "versione",
+    "week": 9
+  },
+  {
+    "id": "V086",
+    "es": "asegurar",
+    "it": "assicurare",
+    "week": 9
+  },
+  {
+    "id": "V087",
+    "es": "duda",
+    "it": "dubbio",
+    "week": 9
+  },
+  {
+    "id": "V088",
+    "es": "para que",
+    "it": "affinché",
+    "week": 9
+  },
+  {
+    "id": "V089",
+    "es": "ojalá",
+    "it": "magari",
+    "week": 9,
+    "meaningsIt": "magari; speriamo che",
+    "exampleEs": "Ojalá apruebes el examen.",
+    "exampleIt": "Speriamo che tu superi l'esame."
+  },
+  {
+    "id": "V090",
+    "es": "mejora",
+    "it": "miglioramento",
+    "week": 9
+  },
+  {
+    "id": "V091",
+    "es": "registro",
+    "it": "registro",
+    "week": 10
+  },
+  {
+    "id": "V092",
+    "es": "hecho",
+    "it": "fatto",
+    "week": 10
+  },
+  {
+    "id": "V093",
+    "es": "conclusión",
+    "it": "conclusione",
+    "week": 10
+  },
+  {
+    "id": "V094",
+    "es": "confesar",
+    "it": "confessare",
+    "week": 10
+  },
+  {
+    "id": "V095",
+    "es": "investigar",
+    "it": "indagare",
+    "week": 10
+  },
+  {
+    "id": "V096",
+    "es": "evitar",
+    "it": "evitare",
+    "week": 10
+  },
+  {
+    "id": "V097",
+    "es": "ocurrir",
+    "it": "accadere",
+    "week": 10
+  },
+  {
+    "id": "V098",
+    "es": "pausa",
+    "it": "pausa",
+    "week": 10
+  },
+  {
+    "id": "V099",
+    "es": "intención",
+    "it": "intenzione",
+    "week": 10
+  },
+  {
+    "id": "V100",
+    "es": "proponer",
+    "it": "proporre",
+    "week": 10
+  },
+  {
+    "id": "V101",
+    "es": "implantar",
+    "it": "implementare",
+    "week": 11
+  },
+  {
+    "id": "V102",
+    "es": "responsable",
+    "it": "responsabile",
+    "week": 11
+  },
+  {
+    "id": "V103",
+    "es": "aliviado",
+    "it": "sollevato",
+    "week": 11
+  },
+  {
+    "id": "V104",
+    "es": "quizá",
+    "it": "forse",
+    "week": 11
+  },
+  {
+    "id": "V105",
+    "es": "trazabilidad",
+    "it": "tracciabilità",
+    "week": 11
+  },
+  {
+    "id": "V106",
+    "es": "acción correctiva",
+    "it": "azione correttiva",
+    "week": 11
+  },
+  {
+    "id": "V107",
+    "es": "riesgo",
+    "it": "rischio",
+    "week": 11
+  },
+  {
+    "id": "V108",
+    "es": "requisito",
+    "it": "requisito",
+    "week": 11
+  },
+  {
+    "id": "V109",
+    "es": "siempre que",
+    "it": "purché",
+    "week": 11,
+    "meaningsIt": "purché; ogni volta che",
+    "exampleEs": "Puedes venir siempre que avises.",
+    "exampleIt": "Puoi venire purché tu avvisi."
+  },
+  {
+    "id": "V110",
+    "es": "detectar",
+    "it": "rilevare",
+    "week": 11
+  },
+  {
+    "id": "V111",
+    "es": "pendiente",
+    "it": "in sospeso",
+    "week": 12,
+    "meaningsIt": "in sospeso; pendente; attento a",
+    "exampleEs": "La tarea sigue pendiente.",
+    "exampleIt": "L'attività è ancora in sospeso."
+  },
+  {
+    "id": "V112",
+    "es": "satisfecho",
+    "it": "soddisfatto",
+    "week": 12
+  },
+  {
+    "id": "V113",
+    "es": "delito",
+    "it": "reato",
+    "week": 12
+  },
+  {
+    "id": "V114",
+    "es": "resultado",
+    "it": "risultato",
+    "week": 12
+  },
+  {
+    "id": "V115",
+    "es": "seguimiento",
+    "it": "monitoraggio",
+    "week": 12
+  },
+  {
+    "id": "V116",
+    "es": "auditoría",
+    "it": "audit",
+    "week": 12
+  },
+  {
+    "id": "V117",
+    "es": "hallazgo",
+    "it": "rilievo",
+    "week": 12
+  },
+  {
+    "id": "V118",
+    "es": "cumplir",
+    "it": "rispettare",
+    "week": 12,
+    "meaningsIt": "rispettare; adempiere; compiere",
+    "exampleEs": "Debemos cumplir los requisitos.",
+    "exampleIt": "Dobbiamo rispettare i requisiti."
+  },
+  {
+    "id": "V119",
+    "es": "por lo tanto",
+    "it": "pertanto",
+    "week": 12
+  },
+  {
+    "id": "V120",
+    "es": "de hecho",
+    "it": "infatti",
+    "week": 12
+  }
+]
