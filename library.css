@@ -524,3 +524,14 @@ body[data-view="backup"] #search {display:none}
   .reader-pages button {padding:.3rem .48rem}
   .toolbar-actions #search {min-width:min(100%,13rem)}
 }
+
+/* Español 360° — scoped Academy styling */
+.spanish-course { --spanish-accent: #9F3655; min-width: 0; }
+.spanish-course .academy-outline { display:flex; flex-direction:column; gap:.5rem; }
+.spanish-course .academy-stage, .spanish-course .academy-notes { min-width:0; overflow-wrap:anywhere; }
+.spanish-course .academy-stage > button, .spanish-course .academy-notes > button { margin:.3rem .3rem .3rem 0; }
+.spanish-course textarea, .spanish-course select, .spanish-course input { box-sizing:border-box; max-width:100%; width:100%; margin:.5rem 0; }
+.spanish-course .spanish-prose { white-space:pre-wrap; line-height:1.75; }
+.spanish-course h3 { color:var(--spanish-accent); }
+.spanish-course button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+@media(max-width:760px){.spanish-course .academy-study {display:flex;flex-direction:column;} .spanish-course .academy-outline {flex-direction:row;flex-wrap:wrap;} .spanish-course .academy-outline button {flex:1 1 125px;} }
