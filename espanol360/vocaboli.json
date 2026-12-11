@@ -1246,5 +1246,485 @@
     "exampleEs": "Es un gasto necesario.",
     "exampleIt": "È una spesa necessaria.",
     "week": 12
+  },
+  {
+    "id": "V181",
+    "es": "parecer",
+    "it": "sembrare",
+    "exampleEs": "Me parece interesante.",
+    "exampleIt": "Mi sembra interessante.",
+    "week": 5
+  },
+  {
+    "id": "V182",
+    "es": "opinar",
+    "it": "esprimere un'opinione",
+    "exampleEs": "¿Qué opinas del curso?",
+    "exampleIt": "Che cosa pensi del corso?",
+    "week": 5
+  },
+  {
+    "id": "V183",
+    "es": "estar de acuerdo",
+    "it": "essere d'accordo",
+    "exampleEs": "Estoy de acuerdo contigo.",
+    "exampleIt": "Sono d'accordo con te.",
+    "week": 5
+  },
+  {
+    "id": "V184",
+    "es": "discrepar",
+    "it": "essere in disaccordo",
+    "exampleEs": "Discrepo de esa opinión.",
+    "exampleIt": "Non condivido quell'opinione.",
+    "week": 5
+  },
+  {
+    "id": "V185",
+    "es": "aclarar",
+    "it": "chiarire",
+    "exampleEs": "Quiero aclarar una duda.",
+    "exampleIt": "Voglio chiarire un dubbio.",
+    "week": 5
+  },
+  {
+    "id": "V186",
+    "es": "explicar",
+    "it": "spiegare",
+    "exampleEs": "¿Puedes explicarlo otra vez?",
+    "exampleIt": "Puoi spiegarlo di nuovo?",
+    "week": 5
+  },
+  {
+    "id": "V187",
+    "es": "entender",
+    "it": "capire",
+    "exampleEs": "No entiendo esta frase.",
+    "exampleIt": "Non capisco questa frase.",
+    "week": 5
+  },
+  {
+    "id": "V188",
+    "es": "equivocarse",
+    "it": "sbagliarsi",
+    "exampleEs": "Todos podemos equivocarnos.",
+    "exampleIt": "Tutti possiamo sbagliarci.",
+    "week": 5
+  },
+  {
+    "id": "V189",
+    "es": "darse cuenta",
+    "it": "rendersi conto",
+    "exampleEs": "Me di cuenta del problema.",
+    "exampleIt": "Mi sono reso conto del problema.",
+    "week": 6
+  },
+  {
+    "id": "V190",
+    "es": "tener en cuenta",
+    "it": "tenere conto",
+    "exampleEs": "Ten en cuenta el precio.",
+    "exampleIt": "Tieni conto del prezzo.",
+    "week": 6
+  },
+  {
+    "id": "V191",
+    "es": "acordarse de",
+    "it": "ricordarsi di",
+    "exampleEs": "Me acuerdo de aquel día.",
+    "exampleIt": "Mi ricordo di quel giorno.",
+    "week": 6
+  },
+  {
+    "id": "V192",
+    "es": "olvidarse de",
+    "it": "dimenticarsi di",
+    "exampleEs": "Me olvidé de llamar.",
+    "exampleIt": "Mi sono dimenticato di chiamare.",
+    "week": 6
+  },
+  {
+    "id": "V193",
+    "es": "enterarse de",
+    "it": "venire a sapere",
+    "exampleEs": "Me enteré de la noticia ayer.",
+    "exampleIt": "Ho saputo la notizia ieri.",
+    "week": 6
+  },
+  {
+    "id": "V194",
+    "es": "averiguar",
+    "it": "scoprire; accertare",
+    "exampleEs": "Voy a averiguar qué pasó.",
+    "exampleIt": "Scoprirò che cosa è successo.",
+    "week": 6
+  },
+  {
+    "id": "V195",
+    "es": "contar",
+    "it": "raccontare; contare",
+    "exampleEs": "Cuéntame lo que pasó.",
+    "exampleIt": "Raccontami che cosa è successo.",
+    "week": 6
+  },
+  {
+    "id": "V196",
+    "es": "solicitar",
+    "it": "richiedere",
+    "exampleEs": "Quiero solicitar información.",
+    "exampleIt": "Vorrei richiedere informazioni.",
+    "week": 6
+  },
+  {
+    "id": "V197",
+    "es": "pedir",
+    "it": "chiedere",
+    "exampleEs": "Voy a pedir ayuda.",
+    "exampleIt": "Chiederò aiuto.",
+    "week": 7
+  },
+  {
+    "id": "V198",
+    "es": "preguntar",
+    "it": "domandare",
+    "exampleEs": "Pregúntale dónde vive.",
+    "exampleIt": "Chiedigli dove abita.",
+    "week": 7
+  },
+  {
+    "id": "V199",
+    "es": "responder",
+    "it": "rispondere",
+    "exampleEs": "Todavía no ha respondido.",
+    "exampleIt": "Non ha ancora risposto.",
+    "week": 7
+  },
+  {
+    "id": "V200",
+    "es": "avisar",
+    "it": "avvisare",
+    "exampleEs": "Avísame cuando llegues.",
+    "exampleIt": "Avvisami quando arrivi.",
+    "week": 7
+  },
+  {
+    "id": "V201",
+    "es": "aprovechar",
+    "it": "approfittare; sfruttare",
+    "exampleEs": "Aprovecha el tiempo libre.",
+    "exampleIt": "Sfrutta il tempo libero.",
+    "week": 7
+  },
+  {
+    "id": "V202",
+    "es": "conseguir",
+    "it": "ottenere; riuscire a",
+    "exampleEs": "Conseguí terminar a tiempo.",
+    "exampleIt": "Sono riuscito a finire in tempo.",
+    "week": 7
+  },
+  {
+    "id": "V203",
+    "es": "lograr",
+    "it": "riuscire a; raggiungere",
+    "exampleEs": "Logró superar el examen.",
+    "exampleIt": "È riuscito a superare l'esame.",
+    "week": 7
+  },
+  {
+    "id": "V204",
+    "es": "intentar",
+    "it": "tentare",
+    "exampleEs": "Intentaré hacerlo mejor.",
+    "exampleIt": "Cercherò di farlo meglio.",
+    "week": 7
+  },
+  {
+    "id": "V205",
+    "es": "esforzarse",
+    "it": "impegnarsi",
+    "exampleEs": "Se esfuerza por aprender.",
+    "exampleIt": "Si impegna per imparare.",
+    "week": 8
+  },
+  {
+    "id": "V206",
+    "es": "atreverse",
+    "it": "osare",
+    "exampleEs": "No me atrevo a preguntar.",
+    "exampleIt": "Non oso chiedere.",
+    "week": 8
+  },
+  {
+    "id": "V207",
+    "es": "acostumbrarse a",
+    "it": "abituarsi a",
+    "exampleEs": "Me estoy acostumbrando al horario.",
+    "exampleIt": "Mi sto abituando all'orario.",
+    "week": 8
+  },
+  {
+    "id": "V208",
+    "es": "echar de menos",
+    "it": "sentire la mancanza",
+    "exampleEs": "Echo de menos a mis amigos.",
+    "exampleIt": "Mi mancano i miei amici.",
+    "week": 8
+  },
+  {
+    "id": "V209",
+    "es": "llevarse bien",
+    "it": "andare d'accordo",
+    "exampleEs": "Nos llevamos bien.",
+    "exampleIt": "Andiamo d'accordo.",
+    "week": 8
+  },
+  {
+    "id": "V210",
+    "es": "quedar con",
+    "it": "darsi appuntamento con",
+    "exampleEs": "He quedado con Ana.",
+    "exampleIt": "Mi sono dato appuntamento con Ana.",
+    "week": 8
+  },
+  {
+    "id": "V211",
+    "es": "amistad",
+    "it": "amicizia",
+    "exampleEs": "Valoro mucho nuestra amistad.",
+    "exampleIt": "Tengo molto alla nostra amicizia.",
+    "week": 8
+  },
+  {
+    "id": "V212",
+    "es": "confianza",
+    "it": "fiducia",
+    "exampleEs": "Tengo confianza en ti.",
+    "exampleIt": "Ho fiducia in te.",
+    "week": 8
+  },
+  {
+    "id": "V213",
+    "es": "vergüenza",
+    "it": "vergogna; imbarazzo",
+    "exampleEs": "Me da vergüenza hablar.",
+    "exampleIt": "Mi imbarazza parlare.",
+    "week": 9
+  },
+  {
+    "id": "V214",
+    "es": "orgullo",
+    "it": "orgoglio",
+    "exampleEs": "Siento orgullo por mi trabajo.",
+    "exampleIt": "Sono orgoglioso del mio lavoro.",
+    "week": 9
+  },
+  {
+    "id": "V215",
+    "es": "ilusión",
+    "it": "entusiasmo; speranza; illusione",
+    "exampleEs": "Me hace ilusión viajar.",
+    "exampleIt": "Mi entusiasma l'idea di viaggiare.",
+    "week": 9
+  },
+  {
+    "id": "V216",
+    "es": "ganas",
+    "it": "voglia",
+    "exampleEs": "Tengo ganas de salir.",
+    "exampleIt": "Ho voglia di uscire.",
+    "week": 9
+  },
+  {
+    "id": "V217",
+    "es": "ánimo",
+    "it": "animo; incoraggiamento",
+    "exampleEs": "¡Ánimo, tú puedes!",
+    "exampleIt": "Coraggio, ce la puoi fare!",
+    "week": 9
+  },
+  {
+    "id": "V218",
+    "es": "preocupación",
+    "it": "preoccupazione",
+    "exampleEs": "Entiendo tu preocupación.",
+    "exampleIt": "Capisco la tua preoccupazione.",
+    "week": 9
+  },
+  {
+    "id": "V219",
+    "es": "sorpresa",
+    "it": "sorpresa",
+    "exampleEs": "Fue una gran sorpresa.",
+    "exampleIt": "È stata una grande sorpresa.",
+    "week": 9
+  },
+  {
+    "id": "V220",
+    "es": "decepción",
+    "it": "delusione",
+    "exampleEs": "Sentí una gran decepción.",
+    "exampleIt": "Ho provato una grande delusione.",
+    "week": 9
+  },
+  {
+    "id": "V221",
+    "es": "además",
+    "it": "inoltre",
+    "exampleEs": "Además, es bastante barato.",
+    "exampleIt": "Inoltre è abbastanza economico.",
+    "week": 10
+  },
+  {
+    "id": "V222",
+    "es": "en cambio",
+    "it": "invece",
+    "exampleEs": "Yo trabajo; ella, en cambio, estudia.",
+    "exampleIt": "Io lavoro; lei invece studia.",
+    "week": 10
+  },
+  {
+    "id": "V223",
+    "es": "por eso",
+    "it": "per questo",
+    "exampleEs": "Estaba cansado, por eso me fui.",
+    "exampleIt": "Ero stanco, per questo me ne sono andato.",
+    "week": 10
+  },
+  {
+    "id": "V224",
+    "es": "por ejemplo",
+    "it": "per esempio",
+    "exampleEs": "Puedes leer, por ejemplo, una novela.",
+    "exampleIt": "Puoi leggere, per esempio, un romanzo.",
+    "week": 10
+  },
+  {
+    "id": "V225",
+    "es": "a pesar de",
+    "it": "nonostante",
+    "exampleEs": "Salimos a pesar de la lluvia.",
+    "exampleIt": "Siamo usciti nonostante la pioggia.",
+    "week": 10
+  },
+  {
+    "id": "V226",
+    "es": "debido a",
+    "it": "a causa di",
+    "exampleEs": "El tren se retrasó debido a la nieve.",
+    "exampleIt": "Il treno ha avuto un ritardo a causa della neve.",
+    "week": 10
+  },
+  {
+    "id": "V227",
+    "es": "en cuanto",
+    "it": "non appena",
+    "exampleEs": "Te llamaré en cuanto llegue.",
+    "exampleIt": "Ti chiamerò non appena arriverò.",
+    "week": 10
+  },
+  {
+    "id": "V228",
+    "es": "a menos que",
+    "it": "a meno che",
+    "exampleEs": "Iré a menos que llueva.",
+    "exampleIt": "Andrò a meno che piova.",
+    "week": 10
+  },
+  {
+    "id": "V229",
+    "es": "con tal de que",
+    "it": "a condizione che",
+    "exampleEs": "Acepto con tal de que me ayudes.",
+    "exampleIt": "Accetto a condizione che tu mi aiuti.",
+    "week": 11
+  },
+  {
+    "id": "V230",
+    "es": "por si acaso",
+    "it": "per sicurezza; non si sa mai",
+    "exampleEs": "Lleva un paraguas por si acaso.",
+    "exampleIt": "Porta un ombrello per sicurezza.",
+    "week": 11
+  },
+  {
+    "id": "V231",
+    "es": "en realidad",
+    "it": "in realtà",
+    "exampleEs": "En realidad, no lo sabía.",
+    "exampleIt": "In realtà non lo sapevo.",
+    "week": 11
+  },
+  {
+    "id": "V232",
+    "es": "al parecer",
+    "it": "a quanto pare",
+    "exampleEs": "Al parecer, todo está bien.",
+    "exampleIt": "A quanto pare va tutto bene.",
+    "week": 11
+  },
+  {
+    "id": "V233",
+    "es": "desde luego",
+    "it": "certamente",
+    "exampleEs": "Desde luego que puedes venir.",
+    "exampleIt": "Certamente puoi venire.",
+    "week": 11
+  },
+  {
+    "id": "V234",
+    "es": "tal vez",
+    "it": "forse",
+    "exampleEs": "Tal vez llegue tarde.",
+    "exampleIt": "Forse arriverò tardi.",
+    "week": 11
+  },
+  {
+    "id": "V235",
+    "es": "en resumen",
+    "it": "in sintesi",
+    "exampleEs": "En resumen, necesitamos más tiempo.",
+    "exampleIt": "In sintesi, abbiamo bisogno di più tempo.",
+    "week": 11
+  },
+  {
+    "id": "V236",
+    "es": "por un lado",
+    "it": "da un lato",
+    "exampleEs": "Por un lado, me gusta la idea.",
+    "exampleIt": "Da un lato mi piace l'idea.",
+    "week": 11
+  },
+  {
+    "id": "V237",
+    "es": "por otro lado",
+    "it": "dall'altro lato",
+    "exampleEs": "Por otro lado, es cara.",
+    "exampleIt": "Dall'altro lato, è costosa.",
+    "week": 12
+  },
+  {
+    "id": "V238",
+    "es": "a menudo",
+    "it": "spesso",
+    "exampleEs": "Voy allí a menudo.",
+    "exampleIt": "Ci vado spesso.",
+    "week": 12
+  },
+  {
+    "id": "V239",
+    "es": "de vez en cuando",
+    "it": "ogni tanto",
+    "exampleEs": "Cocino de vez en cuando.",
+    "exampleIt": "Cucino ogni tanto.",
+    "week": 12
+  },
+  {
+    "id": "V240",
+    "es": "cada vez más",
+    "it": "sempre di più",
+    "exampleEs": "Entiendo cada vez más.",
+    "exampleIt": "Capisco sempre di più.",
+    "week": 12
   }
 ]
