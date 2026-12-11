@@ -115,3 +115,25 @@ Gestione contenuti permette di esportare un pacchetto JSON schemaVersion 1 e imp
 - Verificati conteggi, riferimenti, duplicati e campi obbligatori; nessuna anomalia rilevata nei controlli eseguiti.
 - GitHub Actions run 48832955900: test motore, sintassi e prova Chromium isolata a 1440, 720 e 390 px superati. Non equivale a collaudo integrale dell'app o a verifica su dispositivo fisico.
 - Da completare: verifica ultima revisione, integrazione Academy completa, Firebase reale e regole, ripristino importazione, revisione didattica indipendente, prova offline e Fold, autorizzazione alla pubblicazione.
+
+## Español 360° — integrazione Academy (11 dicembre 2026)
+
+Stato: ramo di sviluppo, non pubblicato. Backup del codice: `backup-pre-espanol360-20261211`.
+Modulo interno con 72 lezioni, 1160 esercizi, 800 vocaboli con esempi bilingui, 12 unità grammaticali, 12 capitoli e 100 verbi (13 tempi). Livello A2 verso B1; nessuna garanzia di certificazione.
+
+### Architettura e amministrazione
+- `espanol360/engine.mjs`: validazione, correzione, ripasso a 1/3/7/14/30 giorni, progressi locali per UID.
+- `ui.mjs`: lezione, ripasso, romanzo, vocabolario, grammatica, coniugazioni e gestione contenuti.
+- `import.mjs`: pacchetto completo schemaVersion 1, anteprima, esportazione e backup locale prima della sostituzione; gli ID esistenti sono preservati per i cinque archivi principali. Ripristino grafico del backup ancora da implementare.
+- `sync.mjs`: sincronizzazione prevista in libraries/{uid}/spanishProgress/espanol360; autorizzazioni Firestore reali non verificate. Nessuna modifica alle regole. In caso di errore rimane il salvataggio locale.
+- `workspace.mjs`, `library.css`, `sw.js`: integrazione Academy, pannelli responsive e cache statica.
+- I contenuti statici sono pubblici nel repository; non inserire dati personali o aziendali. Gli import locali non sono sincronizzati.
+
+### Manuale utente
+Aprire Academy > Español 360°. Selezionare Lezione quotidiana, Allenamento rapido o Romanzo. Scegliere la lezione, consultare grammatica e vocaboli, avviare gli esercizi. Verifica controlla le risposte chiuse; per quelle aperte confrontare il modello e autovalutarsi. Suggerimento e soluzione registrano l'aiuto. Nel romanzo si può scegliere il capitolo, mostrare la traduzione, salvare il segnalibro, regolare carattere, tema e velocità della voce (se disponibile). Su schermi piccoli usare Menu corso e Supporto. La posizione della sessione interrotta è locale. In Progressi consultare completamenti e parole salvate. Sincronizza progressi riprova il collegamento cloud.
+
+### Registro e collaudo
+- Superati: controlli strutturali dei JSON, riferimenti, test Node e smoke test Chromium a 1440, 720 e 390 px (run 48832955900).
+- Il test browser usa un modulo isolato e Firebase simulato, non l'intera Academy né un account reale.
+- Da completare: verifica ultima revisione del codice, integrazione completa, autorizzazioni e sincronizzazione reale, ripristino import, verifica offline, prova Fold fisico, revisione linguistica completa e approvazione pubblicazione.
+- Nessun dato di produzione modificato. Non unire a main senza autorizzazione.
