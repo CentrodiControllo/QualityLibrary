@@ -537,3 +537,5 @@ body[data-view="backup"] #search {display:none}
 @media(max-width:760px){.spanish-course .academy-study {display:flex;flex-direction:column;} .spanish-course .academy-outline {flex-direction:row;flex-wrap:wrap;} .spanish-course .academy-outline button {flex:1 1 125px;} }
 
 .spanish-reader-page{padding:1rem;border-radius:12px;line-height:1.75;overflow-wrap:anywhere}.spanish-reader-page[data-reader-theme=light]{background:#faf7f1;color:#262125}.spanish-reader-page[data-reader-theme=dark]{background:#211c23;color:#f4edf1}.spanish-reader-page .spanish-prose{color:inherit}.spanish-reader-page [hidden]{display:none!important}
+
+.spanish-mobile-controls{display:none}@media(max-width:760px){.spanish-mobile-controls{display:flex;gap:.5rem;flex-wrap:wrap;margin:.5rem 0}.spanish-layout.academy-study{display:flex;flex-direction:column;min-width:0}.spanish-layout:not(.spanish-menu-open)>.academy-outline,.spanish-layout:not(.spanish-help-open)>.academy-notes{display:none}.spanish-layout>.academy-stage{width:100%;min-width:0;box-sizing:border-box}.spanish-layout>.academy-outline,.spanish-layout>.academy-notes{width:100%;box-sizing:border-box}}
