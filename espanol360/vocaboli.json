@@ -5718,5 +5718,461 @@
     "exampleEs": "En definitiva, necesitamos más tiempo.",
     "exampleIt": "In definitiva, ci serve più tempo.",
     "week": 12
+  },
+  {
+    "id": "V740",
+    "es": "embarazada",
+    "it": "incinta",
+    "exampleEs": "Está embarazada de cinco meses.",
+    "exampleIt": "È incinta di cinque mesi.",
+    "week": 7
+  },
+  {
+    "id": "V741",
+    "es": "avergonzado",
+    "it": "imbarazzato; vergognoso",
+    "exampleEs": "Se sintió avergonzado por su error.",
+    "exampleIt": "Si è sentito in imbarazzo per il suo errore.",
+    "week": 7
+  },
+  {
+    "id": "V742",
+    "es": "constipado",
+    "it": "raffreddato",
+    "exampleEs": "Estoy constipado desde ayer.",
+    "exampleIt": "Sono raffreddato da ieri.",
+    "week": 7
+  },
+  {
+    "id": "V743",
+    "es": "éxito rotundo",
+    "it": "successo completo",
+    "exampleEs": "La iniciativa fue un éxito rotundo.",
+    "exampleIt": "L'iniziativa è stata un successo completo.",
+    "week": 7
+  },
+  {
+    "id": "V744",
+    "es": "largo",
+    "it": "lungo",
+    "exampleEs": "El viaje fue largo.",
+    "exampleIt": "Il viaggio è stato lungo.",
+    "week": 7
+  },
+  {
+    "id": "V745",
+    "es": "ancho",
+    "it": "largo; ampio",
+    "exampleEs": "El pasillo es ancho.",
+    "exampleIt": "Il corridoio è largo.",
+    "week": 7
+  },
+  {
+    "id": "V746",
+    "es": "burro",
+    "it": "asino",
+    "exampleEs": "El burro lleva una carga.",
+    "exampleIt": "L'asino trasporta un carico.",
+    "week": 7
+  },
+  {
+    "id": "V747",
+    "es": "caldo",
+    "it": "brodo",
+    "exampleEs": "Preparé un caldo de verduras.",
+    "exampleIt": "Ho preparato un brodo vegetale.",
+    "week": 7
+  },
+  {
+    "id": "V748",
+    "es": "ropa",
+    "it": "vestiti; abbigliamento",
+    "exampleEs": "Tengo que lavar la ropa.",
+    "exampleIt": "Devo lavare i vestiti.",
+    "week": 7
+  },
+  {
+    "id": "V749",
+    "es": "trapo",
+    "it": "straccio",
+    "exampleEs": "Limpia la mesa con un trapo.",
+    "exampleIt": "Pulisci il tavolo con uno straccio.",
+    "week": 7
+  },
+  {
+    "id": "V750",
+    "es": "oficina",
+    "it": "ufficio",
+    "exampleEs": "Trabajo en una oficina.",
+    "exampleIt": "Lavoro in un ufficio.",
+    "week": 7
+  },
+  {
+    "id": "V751",
+    "es": "sensible",
+    "it": "sensibile",
+    "exampleEs": "Es sensible a las críticas.",
+    "exampleIt": "È sensibile alle critiche.",
+    "week": 8
+  },
+  {
+    "id": "V752",
+    "es": "sensato",
+    "it": "ragionevole; assennato",
+    "exampleEs": "Me parece un consejo sensato.",
+    "exampleIt": "Mi sembra un consiglio ragionevole.",
+    "week": 8
+  },
+  {
+    "id": "V753",
+    "es": "molestar",
+    "it": "disturbare; infastidire",
+    "exampleEs": "Perdona por molestarte.",
+    "exampleIt": "Scusa se ti disturbo.",
+    "week": 8
+  },
+  {
+    "id": "V754",
+    "es": "darse cuenta de",
+    "it": "rendersi conto di",
+    "exampleEs": "Me di cuenta del error.",
+    "exampleIt": "Mi sono reso conto dell'errore.",
+    "week": 8
+  },
+  {
+    "id": "V755",
+    "es": "tener ganas de",
+    "it": "avere voglia di",
+    "exampleEs": "Tengo ganas de salir.",
+    "exampleIt": "Ho voglia di uscire.",
+    "week": 8
+  },
+  {
+    "id": "V756",
+    "es": "hacer falta",
+    "it": "essere necessario; servire",
+    "exampleEs": "Hace falta más tiempo.",
+    "exampleIt": "Serve più tempo.",
+    "week": 8
+  },
+  {
+    "id": "V757",
+    "es": "dar igual",
+    "it": "essere indifferente",
+    "exampleEs": "Me da igual el color.",
+    "exampleIt": "Il colore mi è indifferente.",
+    "week": 8
+  },
+  {
+    "id": "V758",
+    "es": "valer la pena",
+    "it": "valere la pena",
+    "exampleEs": "Vale la pena intentarlo.",
+    "exampleIt": "Vale la pena provarci.",
+    "week": 8
+  },
+  {
+    "id": "V759",
+    "es": "ponerse de acuerdo",
+    "it": "mettersi d'accordo",
+    "exampleEs": "Nos pusimos de acuerdo ayer.",
+    "exampleIt": "Ci siamo messi d'accordo ieri.",
+    "week": 8
+  },
+  {
+    "id": "V760",
+    "es": "quedarse sin",
+    "it": "rimanere senza",
+    "exampleEs": "Nos quedamos sin gasolina.",
+    "exampleIt": "Siamo rimasti senza benzina.",
+    "week": 8
+  },
+  {
+    "id": "V761",
+    "es": "salir adelante",
+    "it": "farcela; andare avanti",
+    "exampleEs": "Lograron salir adelante.",
+    "exampleIt": "Sono riusciti a farcela.",
+    "week": 8
+  },
+  {
+    "id": "V762",
+    "es": "llevar a cabo",
+    "it": "realizzare; portare a termine",
+    "exampleEs": "Llevamos a cabo el proyecto.",
+    "exampleIt": "Abbiamo realizzato il progetto.",
+    "week": 9
+  },
+  {
+    "id": "V763",
+    "es": "enseguida",
+    "it": "subito",
+    "exampleEs": "Te llamo enseguida.",
+    "exampleIt": "Ti chiamo subito.",
+    "week": 9
+  },
+  {
+    "id": "V764",
+    "es": "a propósito",
+    "it": "di proposito; a proposito",
+    "exampleEs": "Lo hizo a propósito.",
+    "exampleIt": "L'ha fatto di proposito.",
+    "week": 9
+  },
+  {
+    "id": "V765",
+    "es": "por casualidad",
+    "it": "per caso",
+    "exampleEs": "Nos encontramos por casualidad.",
+    "exampleIt": "Ci siamo incontrati per caso.",
+    "week": 9
+  },
+  {
+    "id": "V766",
+    "es": "de todos modos",
+    "it": "in ogni caso",
+    "exampleEs": "De todos modos, iré mañana.",
+    "exampleIt": "In ogni caso, andrò domani.",
+    "week": 9
+  },
+  {
+    "id": "V767",
+    "es": "al fin y al cabo",
+    "it": "in fin dei conti",
+    "exampleEs": "Al fin y al cabo, somos amigos.",
+    "exampleIt": "In fin dei conti, siamo amici.",
+    "week": 9
+  },
+  {
+    "id": "V768",
+    "es": "poco a poco",
+    "it": "a poco a poco",
+    "exampleEs": "Mejoramos poco a poco.",
+    "exampleIt": "Miglioriamo a poco a poco.",
+    "week": 9
+  },
+  {
+    "id": "V769",
+    "es": "cuanto antes",
+    "it": "il prima possibile",
+    "exampleEs": "Ven cuanto antes.",
+    "exampleIt": "Vieni il prima possibile.",
+    "week": 9
+  },
+  {
+    "id": "V770",
+    "es": "a tiempo",
+    "it": "in tempo",
+    "exampleEs": "Llegamos a tiempo.",
+    "exampleIt": "Siamo arrivati in tempo.",
+    "week": 9
+  },
+  {
+    "id": "V771",
+    "es": "de antemano",
+    "it": "in anticipo",
+    "exampleEs": "Gracias de antemano.",
+    "exampleIt": "Grazie in anticipo.",
+    "week": 9
+  },
+  {
+    "id": "V772",
+    "es": "por adelantado",
+    "it": "anticipatamente",
+    "exampleEs": "Pagamos por adelantado.",
+    "exampleIt": "Paghiamo in anticipo.",
+    "week": 9
+  },
+  {
+    "id": "V773",
+    "es": "a la larga",
+    "it": "a lungo andare",
+    "exampleEs": "A la larga, ahorrarás dinero.",
+    "exampleIt": "A lungo andare risparmierai denaro.",
+    "week": 10
+  },
+  {
+    "id": "V774",
+    "es": "a corto plazo",
+    "it": "a breve termine",
+    "exampleEs": "Es una solución a corto plazo.",
+    "exampleIt": "È una soluzione a breve termine.",
+    "week": 10
+  },
+  {
+    "id": "V775",
+    "es": "a oscuras",
+    "it": "al buio",
+    "exampleEs": "Nos quedamos a oscuras.",
+    "exampleIt": "Siamo rimasti al buio.",
+    "week": 10
+  },
+  {
+    "id": "V776",
+    "es": "en voz alta",
+    "it": "ad alta voce",
+    "exampleEs": "Lee el texto en voz alta.",
+    "exampleIt": "Leggi il testo ad alta voce.",
+    "week": 10
+  },
+  {
+    "id": "V777",
+    "es": "a solas",
+    "it": "da soli; in privato",
+    "exampleEs": "Quiero hablar contigo a solas.",
+    "exampleIt": "Voglio parlarti in privato.",
+    "week": 10
+  },
+  {
+    "id": "V778",
+    "es": "de memoria",
+    "it": "a memoria",
+    "exampleEs": "Se sabe el poema de memoria.",
+    "exampleIt": "Sa la poesia a memoria.",
+    "week": 10
+  },
+  {
+    "id": "V779",
+    "es": "por escrito",
+    "it": "per iscritto",
+    "exampleEs": "Confirma la fecha por escrito.",
+    "exampleIt": "Conferma la data per iscritto.",
+    "week": 10
+  },
+  {
+    "id": "V780",
+    "es": "en efectivo",
+    "it": "in contanti",
+    "exampleEs": "Prefiero pagar en efectivo.",
+    "exampleIt": "Preferisco pagare in contanti.",
+    "week": 10
+  },
+  {
+    "id": "V781",
+    "es": "a plazos",
+    "it": "a rate",
+    "exampleEs": "Compramos el sofá a plazos.",
+    "exampleIt": "Abbiamo comprato il divano a rate.",
+    "week": 10
+  },
+  {
+    "id": "V782",
+    "es": "sin querer",
+    "it": "involontariamente",
+    "exampleEs": "Rompí el vaso sin querer.",
+    "exampleIt": "Ho rotto il bicchiere senza volerlo.",
+    "week": 10
+  },
+  {
+    "id": "V783",
+    "es": "a medias",
+    "it": "a metà; incompletamente",
+    "exampleEs": "Dejó el trabajo a medias.",
+    "exampleIt": "Ha lasciato il lavoro a metà.",
+    "week": 10
+  },
+  {
+    "id": "V784",
+    "es": "al revés",
+    "it": "al contrario; alla rovescia",
+    "exampleEs": "Te has puesto la camiseta al revés.",
+    "exampleIt": "Hai messo la maglietta al contrario.",
+    "week": 11
+  },
+  {
+    "id": "V785",
+    "es": "de pie",
+    "it": "in piedi",
+    "exampleEs": "Estuvimos de pie una hora.",
+    "exampleIt": "Siamo rimasti in piedi un'ora.",
+    "week": 11
+  },
+  {
+    "id": "V786",
+    "es": "a mano",
+    "it": "a mano; a portata di mano",
+    "exampleEs": "Escribí la carta a mano.",
+    "exampleIt": "Ho scritto la lettera a mano.",
+    "week": 11
+  },
+  {
+    "id": "V787",
+    "es": "por separado",
+    "it": "separatamente",
+    "exampleEs": "Pagamos por separado.",
+    "exampleIt": "Paghiamo separatamente.",
+    "week": 11
+  },
+  {
+    "id": "V788",
+    "es": "en común",
+    "it": "in comune",
+    "exampleEs": "Tenemos mucho en común.",
+    "exampleIt": "Abbiamo molto in comune.",
+    "week": 11
+  },
+  {
+    "id": "V789",
+    "es": "a la vez",
+    "it": "contemporaneamente",
+    "exampleEs": "No habléis todos a la vez.",
+    "exampleIt": "Non parlate tutti contemporaneamente.",
+    "week": 11
+  },
+  {
+    "id": "V790",
+    "es": "de sobra",
+    "it": "in abbondanza; più che a sufficienza",
+    "exampleEs": "Tenemos tiempo de sobra.",
+    "exampleIt": "Abbiamo tempo in abbondanza.",
+    "week": 11
+  },
+  {
+    "id": "V791",
+    "es": "a duras penas",
+    "it": "a fatica",
+    "exampleEs": "Llegó a duras penas.",
+    "exampleIt": "È arrivato a fatica.",
+    "week": 11
+  },
+  {
+    "id": "V792",
+    "es": "en vano",
+    "it": "invano",
+    "exampleEs": "Lo intentamos en vano.",
+    "exampleIt": "Ci abbiamo provato invano.",
+    "week": 11
+  },
+  {
+    "id": "V793",
+    "es": "de golpe",
+    "it": "di colpo",
+    "exampleEs": "Se levantó de golpe.",
+    "exampleIt": "Si è alzato di colpo.",
+    "week": 11
+  },
+  {
+    "id": "V794",
+    "es": "a escondidas",
+    "it": "di nascosto",
+    "exampleEs": "Prepararon la sorpresa a escondidas.",
+    "exampleIt": "Hanno preparato la sorpresa di nascosto.",
+    "week": 11
+  },
+  {
+    "id": "V795",
+    "es": "a continuación",
+    "it": "di seguito; successivamente",
+    "exampleEs": "A continuación, lee el diálogo.",
+    "exampleIt": "Successivamente, leggi il dialogo.",
+    "week": 12
+  },
+  {
+    "id": "V796",
+    "es": "por consiguiente",
+    "it": "di conseguenza",
+    "exampleEs": "No hay plazas; por consiguiente, esperaremos.",
+    "exampleIt": "Non ci sono posti; di conseguenza aspetteremo.",
+    "week": 12
   }
 ]
