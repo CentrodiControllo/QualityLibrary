@@ -30,3 +30,8 @@ assert.equal(readBackup('a',storage).lezioni[0].title,changed.lezioni[0].title);
 assert.equal(progressStore('a',storage).read().lessons.L1,true);
 assert.throws(()=>restoreBackup('b',data,storage));
 console.log('Backup restoration checks passed');
+
+const {mergeProgress}=await import('./merge.mjs');
+const merged=mergeProgress({lessons:{L1:true},savedWords:['V1'],bookmark:'C5',bookmarkUpdatedAt:200,updatedAt:200,reviews:{E1:{updatedAt:200,attempts:2}}},{lessons:{L2:true},savedWords:['V2'],bookmark:'C2',bookmarkUpdatedAt:100,updatedAt:300,reviews:{E1:{updatedAt:100,attempts:1}}});
+assert.deepEqual(merged.lessons,{L1:true,L2:true});assert.deepEqual(merged.savedWords,['V1','V2']);assert.equal(merged.bookmark,'C5');assert.equal(merged.reviews.E1.attempts,2);
+console.log('Progress merge checks passed');
