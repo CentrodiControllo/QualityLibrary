@@ -6174,5 +6174,37 @@
     "exampleEs": "No hay plazas; por consiguiente, esperaremos.",
     "exampleIt": "Non ci sono posti; di conseguenza aspetteremo.",
     "week": 12
+  },
+  {
+    "id": "V797",
+    "es": "a tientas",
+    "it": "a tentoni",
+    "exampleEs": "Buscó el interruptor a tientas.",
+    "exampleIt": "Ha cercato l'interruttore a tentoni.",
+    "week": 12
+  },
+  {
+    "id": "V798",
+    "es": "de puntillas",
+    "it": "in punta di piedi",
+    "exampleEs": "Entró de puntillas.",
+    "exampleIt": "È entrato in punta di piedi.",
+    "week": 12
+  },
+  {
+    "id": "V799",
+    "es": "a regañadientes",
+    "it": "controvoglia",
+    "exampleEs": "Aceptó a regañadientes.",
+    "exampleIt": "Ha accettato controvoglia.",
+    "week": 12
+  },
+  {
+    "id": "V800",
+    "es": "sin rodeos",
+    "it": "senza giri di parole",
+    "exampleEs": "Explícamelo sin rodeos.",
+    "exampleIt": "Spiegamelo senza giri di parole.",
+    "week": 12
   }
 ]
