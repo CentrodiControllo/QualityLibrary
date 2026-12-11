@@ -8,7 +8,7 @@ export async function mountSpanish(root,uid,db,isActive=()=>root.isConnected){
  if(!root.isConnected)return;
  let index=validateCourse(data),lesson=data.lezioni.find(l=>!progress.lessons[l.id])||data.lezioni[0];
  const layout=el('div','','academy-study'),nav=el('nav','','academy-outline'),stage=el('section','','academy-stage'),support=el('aside','','academy-notes');
- layout.append(nav,stage,support);root.replaceChildren(layout);
+ const controls=el('div','','spanish-mobile-controls');const menu=btn('Menu corso',()=>{layout.classList.toggle('spanish-menu-open');menu.setAttribute('aria-expanded',String(layout.classList.contains('spanish-menu-open')));});const help=btn('Supporto',()=>{layout.classList.toggle('spanish-help-open');help.setAttribute('aria-expanded',String(layout.classList.contains('spanish-help-open')));});menu.setAttribute('aria-expanded','false');help.setAttribute('aria-expanded','false');controls.append(menu,help);layout.classList.add('spanish-layout');layout.append(nav,stage,support);root.replaceChildren(controls,layout);nav.addEventListener('click',e=>{if(e.target.closest('button')){layout.classList.remove('spanish-menu-open');menu.setAttribute('aria-expanded','false');}});
  const syncStatus=el('p','Progressi locali');syncStatus.setAttribute('aria-live','polite');root.prepend(syncStatus);
  const cloud=db?cloudProgress(db,uid,()=>root.isConnected&&isActive()):null;
  let pending=Promise.resolve();
@@ -19,7 +19,7 @@ export async function mountSpanish(root,uid,db,isActive=()=>root.isConnected){
  const clear=title=>{if(globalThis.speechSynthesis) speechSynthesis.cancel();stage.replaceChildren(el('h3',title));support.replaceChildren(el('h3','Supporto'));};
  const speak=(text,rate=0.85)=>{if(!globalThis.speechSynthesis||!globalThis.SpeechSynthesisUtterance){support.append(el('p','Sintesi vocale non disponibile.'));return;}const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang==='es-ES')||voices.find(v=>v.lang.startsWith('es'));if(!voice){support.append(el('p','Voce spagnola non disponibile.'));return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice.lang;u.voice=voice;u.rate=rate;speechSynthesis.speak(u);};
  function practice(ids,title,complete=()=>{}){
- let pos=0;function show(){clear(title);if(pos>=ids.length){stage.append(el('p','Sessione terminata.'),btn('Torna alla lezione',daily));complete();return;}
+ const sessionKey=JSON.stringify(ids);const cursorKey='qualitylibrary.espanol360.cursor.'+encodeURIComponent(uid);let pos=0;try{const saved=JSON.parse(localStorage.getItem(cursorKey)||'null');if(saved?.key===sessionKey&&Number.isInteger(saved.pos)&&saved.pos>=0&&saved.pos<ids.length)pos=saved.pos;}catch{}function show(){try{if(pos<ids.length)localStorage.setItem(cursorKey,JSON.stringify({key:sessionKey,pos}));else localStorage.removeItem(cursorKey);}catch{}clear(title);if(pos>=ids.length){stage.append(el('p','Sessione terminata.'),btn('Torna alla lezione',daily));complete();return;}
  const e=index.esercizi.get(ids[pos]);stage.append(el('p',(pos+1)+' / '+ids.length),el('p',e.instructionIt||''),el('h4',e.prompt||'Ascolta e trascrivi.'));
  if(e.tokens)stage.append(el('p',e.tokens.join(' · ')));
  if(e.items)for(const item of e.items)stage.append(el('p',typeof item==='string'?item:item.prompt||JSON.stringify(item)));
