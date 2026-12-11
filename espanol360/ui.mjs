@@ -45,7 +45,7 @@ export async function mountSpanish(root,uid,db,isActive=()=>root.isConnected){
  const toggle=btn(readerTranslation?'Nascondi traduzione':'Mostra traduzione',()=>{readerTranslation=!readerTranslation;translation.hidden=!readerTranslation;toggle.textContent=readerTranslation?'Nascondi traduzione':'Mostra traduzione';});
  const speed=el('select');speed.setAttribute('aria-label','Velocità lettura');
  for(const rate of [.65,.85,1,1.15]){const o=el('option',rate+'×');o.value=String(rate);speed.append(o);}speed.value=String(readerRate);speed.onchange=()=>{readerRate=Number(speed.value);};
- const bookmark=btn(progress.bookmark===c.id?'Segnalibro salvato':'Salva segnalibro',()=>{progress.bookmark=c.id;save();bookmark.textContent='Segnalibro salvato';});
+ const bookmark=btn(progress.bookmark===c.id?'Segnalibro salvato':'Salva segnalibro',()=>{progress.bookmark=c.id;progress.bookmarkUpdatedAt=Date.now();save();bookmark.textContent='Segnalibro salvato';});
  const pos=data.romanzo.indexOf(c);
  stage.append(select,el('h4',c.title),toggle,page,btn('Ascolta',()=>speak(c.es,readerRate)),btn('Ferma audio',()=>globalThis.speechSynthesis?.cancel()),bookmark);
  if(pos>0)stage.append(btn('Capitolo precedente',()=>reader(data.romanzo[pos-1].id)));
