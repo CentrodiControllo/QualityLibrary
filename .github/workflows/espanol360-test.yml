@@ -6,13 +6,13 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: find . -name '*.mjs' -exec node --check {} \;
+      - run: find . -name '*.mjs' -print0 | xargs -0 -n1 node --check
       - run: node --check sw.js
       - run: node espanol360/test-engine.mjs
 
