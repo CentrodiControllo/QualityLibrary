@@ -127,16 +127,18 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "resistente.",
-      "material",
       "un",
-      "es",
       "acero",
+      "material",
+      "es",
       "El"
     ],
     "answers": [
       "El acero es un material resistente."
     ],
-    "explanationIt": "Caratteristica."
+    "explanationIt": "Caratteristica.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E01-3-0013",
@@ -272,7 +274,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E01-5-0025",
@@ -338,7 +341,8 @@
     "answers": [
       "Pablo trabaja en una fábrica desde hace veinte años."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E01-5-0031",
@@ -349,7 +353,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E01-6-0032",
@@ -430,7 +435,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E02-1-0039",
@@ -560,16 +566,18 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "informe.",
-      "el",
       "escrito",
-      "han",
       "ellos",
+      "el",
+      "han",
       "Hoy"
     ],
     "answers": [
       "Hoy ellos han escrito el informe."
     ],
-    "explanationIt": "Participio irregolare."
+    "explanationIt": "Participio irregolare.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E02-3-0051",
@@ -705,7 +713,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E02-5-0063",
@@ -771,7 +780,8 @@
     "answers": [
       "Esta semana Pablo ha conocido a Lucía, una ingeniera de calidad."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E02-5-0069",
@@ -782,7 +792,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E02-6-0070",
@@ -863,7 +874,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E03-1-0077",
@@ -993,17 +1005,19 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "Madrid.",
-      "a",
       "vinieron",
-      "ellos",
       "pasado",
-      "año",
-      "El"
+      "El",
+      "a",
+      "ellos",
+      "año"
     ],
     "answers": [
       "El año pasado ellos vinieron a Madrid."
     ],
-    "explanationIt": "Radice vin-."
+    "explanationIt": "Radice vin-.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E03-3-0089",
@@ -1139,7 +1153,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E03-5-0101",
@@ -1205,7 +1220,8 @@
     "answers": [
       "Ayer Pablo y Lucía fueron al almacén."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E03-5-0107",
@@ -1216,7 +1232,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E03-6-0108",
@@ -1297,7 +1314,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E04-1-0115",
@@ -1427,16 +1445,18 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "teléfono.",
-      "el",
       "sonó",
-      "cuando",
       "leía",
+      "el",
+      "cuando",
       "Ella"
     ],
     "answers": [
       "Ella leía cuando sonó el teléfono."
     ],
-    "explanationIt": "Azione in corso."
+    "explanationIt": "Azione in corso.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E04-3-0127",
@@ -1571,7 +1591,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E04-5-0139",
@@ -1637,7 +1658,8 @@
     "answers": [
       "Cuando Andrés era joven, trabajaba en la misma fábrica con un ingeniero llamado Mateo."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E04-5-0145",
@@ -1648,7 +1670,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E04-6-0146",
@@ -1729,7 +1752,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E05-1-0153",
@@ -1859,17 +1883,19 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "día.",
-      "cada",
       "bien",
-      "funcionaba",
       "línea",
-      "la",
-      "Antes"
+      "Antes",
+      "cada",
+      "funcionaba",
+      "la"
     ],
     "answers": [
       "Antes la línea funcionaba bien cada día."
     ],
-    "explanationIt": "Abitudine."
+    "explanationIt": "Abitudine.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E05-3-0165",
@@ -2006,7 +2032,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E05-5-0177",
@@ -2072,7 +2099,8 @@
     "answers": [
       "Pablo estaba revisando las medidas del plano cuando Elena entró en la oficina."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E05-5-0183",
@@ -2083,7 +2111,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E05-6-0184",
@@ -2164,7 +2193,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E06-1-0191",
@@ -2294,18 +2324,20 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "llegamos.",
-      "cuando",
       "puerta",
-      "la",
       "abierto",
-      "había",
       "ya",
+      "cuando",
+      "la",
+      "había",
       "Ella"
     ],
     "answers": [
       "Ella ya había abierto la puerta cuando llegamos."
     ],
-    "explanationIt": "Anteriorità."
+    "explanationIt": "Anteriorità.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E06-3-0203",
@@ -2440,7 +2472,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E06-5-0215",
@@ -2506,7 +2539,8 @@
     "answers": [
       "Andrés decidió contar la verdad."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E06-5-0221",
@@ -2517,7 +2551,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E06-6-0222",
@@ -2598,7 +2633,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E07-1-0229",
@@ -2728,14 +2764,16 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "mañana.",
-      "tiempo",
       "tendrás",
+      "tiempo",
       "Tú"
     ],
     "answers": [
       "Tú tendrás tiempo mañana."
     ],
-    "explanationIt": "Radice tendr-."
+    "explanationIt": "Radice tendr-.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E07-3-0241",
@@ -2870,7 +2908,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E07-5-0253",
@@ -2936,7 +2975,8 @@
     "answers": [
       "El próximo lunes Pablo viajará a Madrid con Lucía."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E07-5-0259",
@@ -2947,7 +2987,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E07-6-0260",
@@ -3028,7 +3069,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E08-1-0267",
@@ -3158,15 +3200,17 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "calidad.",
-      "en",
       "trabajar",
-      "preferiría",
-      "Ella"
+      "Ella",
+      "en",
+      "preferiría"
     ],
     "answers": [
       "Ella preferiría trabajar en calidad."
     ],
-    "explanationIt": "Desiderio."
+    "explanationIt": "Desiderio.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E08-3-0279",
@@ -3301,7 +3345,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E08-5-0291",
@@ -3367,7 +3412,8 @@
     "answers": [
       "Clara explicó que su hermano nunca quiso acusar a nadie sin pruebas."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E08-5-0297",
@@ -3378,7 +3424,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E08-6-0298",
@@ -3459,7 +3506,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E09-1-0305",
@@ -3585,15 +3633,17 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "terminar.",
-      "podamos",
       "nosotros",
-      "que",
-      "Espero"
+      "Espero",
+      "podamos",
+      "que"
     ],
     "answers": [
       "Espero que nosotros podamos terminar."
     ],
-    "explanationIt": "Speranza."
+    "explanationIt": "Speranza.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E09-3-0317",
@@ -3724,7 +3774,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E09-5-0329",
@@ -3788,7 +3839,8 @@
     "answers": [
       "De vuelta en la fábrica, Lucía pide que Elena convoque una reunión."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E09-5-0335",
@@ -3799,7 +3851,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E09-6-0336",
@@ -3878,7 +3931,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E10-1-0343",
@@ -4005,16 +4059,18 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "prueba.",
-      "la",
       "hiciéramos",
-      "nosotros",
       "que",
+      "la",
+      "nosotros",
       "Quería"
     ],
     "answers": [
       "Quería que nosotros hiciéramos la prueba."
     ],
-    "explanationIt": "Imperfecto."
+    "explanationIt": "Imperfecto.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E10-3-0355",
@@ -4149,7 +4205,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E10-5-0367",
@@ -4213,7 +4270,8 @@
     "answers": [
       "Elena se alegra de que Pablo y Lucía hayan encontrado la carta."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E10-5-0373",
@@ -4224,7 +4282,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E10-6-0374",
@@ -4306,7 +4365,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E11-1-0381",
@@ -4436,21 +4496,23 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "error.",
-      "el",
       "cometido",
-      "habrían",
       "no",
-      "plano,",
       "el",
-      "revisado",
       "hubieran",
-      "ellos",
-      "Si"
+      "Si",
+      "el",
+      "habrían",
+      "plano,",
+      "revisado",
+      "ellos"
     ],
     "answers": [
       "Si ellos hubieran revisado el plano, no habrían cometido el error."
     ],
-    "explanationIt": "Conseguenza ipotetica passata."
+    "explanationIt": "Conseguenza ipotetica passata.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E11-3-0393",
@@ -4584,7 +4646,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E11-5-0405",
@@ -4650,7 +4713,8 @@
     "answers": [
       "Si la empresa hubiera controlado las versiones de los planos en 2012, el error no habría llegado a producción."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E11-5-0411",
@@ -4661,7 +4725,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E11-6-0412",
@@ -4741,7 +4806,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E12-1-0419",
@@ -4867,15 +4933,17 @@
     "prompt": "Ricostruisci la frase",
     "tokens": [
       "resultados.",
-      "los",
       "presentaré",
-      "yo",
-      "Mañana"
+      "Mañana",
+      "los",
+      "yo"
     ],
     "answers": [
       "Mañana yo presentaré los resultados."
     ],
-    "explanationIt": "Futuro."
+    "explanationIt": "Futuro.",
+    "grading": "self_or_exact",
+    "instructionIt": "Usa tutte le parole una sola volta. Sono possibili anche ordini grammaticalmente corretti diversi dal modello."
   },
   {
     "id": "E12-3-0431",
@@ -5007,7 +5075,8 @@
       "Usa almeno due termini tecnici",
       "Controlla persona e tempo verbale",
       "Scrivi 3–5 frasi"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E12-5-0443",
@@ -5071,7 +5140,8 @@
     "answers": [
       "El día de la presentación, Clara llega acompañada de un hombre mayor."
     ],
-    "locale": "es-ES"
+    "locale": "es-ES",
+    "instructionIt": "Ascolta e trascrivi la frase, includendo accenti e punteggiatura."
   },
   {
     "id": "E12-5-0449",
@@ -5082,7 +5152,8 @@
       "Scrivi 4–6 frasi",
       "Usa il tempo della settimana",
       "Usa almeno un connettivo"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E12-6-0450",
@@ -5161,7 +5232,8 @@
       "Coerenza",
       "Lessico",
       "Coniugazione"
-    ]
+    ],
+    "instructionIt": "Scrivi 3–5 frasi in spagnolo, rispettando la consegna. Controlla tempi verbali, concordanze, accenti e chiarezza."
   },
   {
     "id": "E01-3-0457",
