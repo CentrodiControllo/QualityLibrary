@@ -2,7 +2,7 @@ import {
   auth, db, registerLibrary, openCatalogPdf, clearPdf, restoreFolders,
   navigatePdf, zoomPdf, findPdfPages, makeCoverFromPdf, downloadCatalogHtml
 } from './prototype.mjs?v=reader-dock-1';
-import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs?v=library-covers-1';
+import { startWorkspace, setWorkspaceUser, setWorkspaceDocuments, trashDocument, smallImage } from './workspace.mjs?v=espanol360-4';
 import { onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js';
 import {
   collection, doc, getDocFromServer, onSnapshot, runTransaction, updateDoc, setDoc, serverTimestamp
@@ -28,7 +28,22 @@ let currentPage;
 let bookmarks = [];
 let searchGeneration = 0;
 startWorkspace({ db, openDocument: read });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+ let previousController = navigator.serviceWorker.controller;
+ navigator.serviceWorker.addEventListener('controllerchange', () => {
+   if (previousController && !document.getElementById('ql-update-notice')) {
+     const notice = document.createElement('button');
+     notice.id = 'ql-update-notice';
+     notice.type = 'button';
+     notice.textContent = 'Nuova versione disponibile — Aggiorna';
+     notice.style.cssText = 'position:fixed;bottom:16px;right:16px;z-index:10000;padding:12px;background:#80334B;color:white;border:1px solid white;border-radius:12px';
+     notice.onclick = () => location.reload();
+     document.body.append(notice);
+   }
+   previousController = navigator.serviceWorker.controller;
+ });
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg => reg.update()).catch(() => {});
+}
 
 function node(tag, label, className) {
   const element = document.createElement(tag);
