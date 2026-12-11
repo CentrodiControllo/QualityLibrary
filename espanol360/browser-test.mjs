@@ -17,6 +17,14 @@ try{
  await page.getByRole('textbox',{name:'Risposta'}).fill('test');
  await page.getByRole('button',{name:'Verifica',exact:true}).click();
  assert.equal(await page.locator('.academy-stage textarea').count(),1);
+ if(width<=760)await page.getByRole('button',{name:'Menu corso',exact:true}).click();
+ await page.getByRole('button',{name:'Allenamento DELE B1',exact:true}).click();
+ await page.getByRole('heading',{name:'Allenamento DELE B1'}).waitFor();
+ assert.equal(await page.locator('.academy-stage details').count(),4);
+ await page.getByText('Comprensión de lectura',{exact:true}).click();
+ await page.getByRole('textbox',{name:'¿Cuándo empieza el nuevo horario?'}).fill('En abril.');
+ await page.getByRole('button',{name:'Mostra modello e autovaluta'}).first().click();
+ await page.getByText('¿Cuándo empieza el nuevo horario? — En abril.',{exact:true}).waitFor();
  await page.close();
  }
 }finally{await browser.close();}
