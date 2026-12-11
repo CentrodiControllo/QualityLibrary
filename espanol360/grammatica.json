@@ -1,0 +1,62 @@
+[
+  {
+    "id": "G01",
+    "title": "Presente, ser y estar",
+    "explanationIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.\n\nSer esprime identità, origine, professione e caratteristiche: Soy italiano. Estar esprime stati e posizione: Estoy cansado; Madrid está en España. La sede di un evento usa ser: La reunión es en Madrid. Non basta distinguere permanente e temporaneo: Está muerto; Es joven. Presente: hablar: hablo, hablas, habla, hablamos, habláis, hablan; comer: como, comes, come, comemos, coméis, comen; vivir: vivo, vives, vive, vivimos, vivís, viven."
+  },
+  {
+    "id": "G02",
+    "title": "Pretérito perfecto",
+    "explanationIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.\n\nIl participio con haber è invariabile: Las he visto. Oggi: Hoy he trabajado; ieri: Ayer trabajé. Questa distinzione è frequente in gran parte della Spagna, ma varia regionalmente. Participi regolari -ado e -ido; non usare tener al posto di haber."
+  },
+  {
+    "id": "G03",
+    "title": "Pretérito indefinido",
+    "explanationIt": "Descrive eventi conclusi in un periodo passato delimitato. Regolari: -é/-aste/-ó/-amos/-asteis/-aron; -í/-iste/-ió/-imos/-isteis/-ieron. Irregolari: fui, tuve, hice, pude, dije, vine.\n\nAnche detto pretérito perfecto simple. Hablar: hablé, hablaste, habló, hablamos, hablasteis, hablaron. Comer: comí, comiste, comió, comimos, comisteis, comieron. Ser e ir condividono fui, fuiste, fue, fuimos, fuisteis, fueron. Hacer: hice, hiciste, hizo, hicimos, hicisteis, hicieron. Esempio: Ayer terminé el informe."
+  },
+  {
+    "id": "G04",
+    "title": "Pretérito imperfecto",
+    "explanationIt": "Descrive abitudini, sfondo e azioni in corso nel passato. -aba per -ar; -ía per -er/-ir. Irregolari: era, iba, veía.\n\nHablar: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban. Comer: comía, comías, comía, comíamos, comíais, comían. Vivir segue le stesse desinenze di comer. Esempio: Antes trabajaba por la tarde. Non implica necessariamente che l'azione sia terminata."
+  },
+  {
+    "id": "G05",
+    "title": "Pasados en contraste y gerundio",
+    "explanationIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.\n\nMientras revisaba el informe, sonó el teléfono. Estaba revisando mette in rilievo l'azione in corso. Gerundi: hablando, comiendo, viviendo; irregolari leyendo, durmiendo, diciendo, yendo. Non usare il gerundio come aggettivo generico. Hoy he revisado tres informes (uso frequente in Spagna)."
+  },
+  {
+    "id": "G06",
+    "title": "Pluscuamperfecto",
+    "explanationIt": "Había, habías, había, habíamos, habíais, habían + participio: evento precedente a un altro momento passato.\n\nCuando llegué, Lucía ya había salido. L'anteriorità è rispetto a un riferimento passato, non semplicemente a oggi. Il participio non concorda con il soggetto o l'oggetto."
+  },
+  {
+    "id": "G07",
+    "title": "Futuro simple y compuesto",
+    "explanationIt": "Infinito + é, ás, á, emos, éis, án; radici irregolari tendr-, har-, podr-, dir-, sal-, vendr-. Futuro composto: habré + participio, azione completata entro un momento futuro.\n\nHablaré, hablarás, hablará, hablaremos, hablaréis, hablarán. Altre radici: habr-, sabr-, querr-, pondr-, valdr-, cabr-. Mañana revisaré el informe. Para el viernes habré terminado. Il futuro può anche indicare una supposizione: Estará en casa."
+  },
+  {
+    "id": "G08",
+    "title": "Condicional simple y compuesto",
+    "explanationIt": "Infinito + ía, ías, ía, íamos, íais, ían; stesse radici irregolari del futuro. Habría + participio per ipotesi passate.\n\nMe gustaría aprender español (desiderio cortese). Si tuviera tiempo, viajaría (ipotesi). Si hubiera tenido tiempo, habría viajado (ipotesi passata). Il condizionale esprime anche futuro nel passato: Dijo que vendría."
+  },
+  {
+    "id": "G09",
+    "title": "Presente de subjuntivo",
+    "explanationIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir.\n\nHablar: hable, hables, hable, hablemos, habléis, hablen; comer: coma, comas, coma, comamos, comáis, coman. Irregolari: sea, esté, vaya, haya, sepa, dé. Creo que viene (indicativo); no creo que venga (subjuntivo). Quiero estudiar (stesso soggetto); quiero que estudies (soggetti diversi)."
+  },
+  {
+    "id": "G10",
+    "title": "Perfecto e imperfecto de subjuntivo",
+    "explanationIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi.\n\nMe alegra que hayas venido. Quería que vinieras o vinieses. Hablar: hablara, hablaras, hablara, habláramos, hablarais, hablaran; alternativa hablase, hablases, hablase, hablásemos, hablaseis, hablasen. Le due serie sono normalmente equivalenti in questi contesti."
+  },
+  {
+    "id": "G11",
+    "title": "Hipótesis y pluscuamperfecto de subjuntivo",
+    "explanationIt": "Si + presente → futuro possibile; si + imperfecto de subjuntivo → condicional; si + hubiera/hubiese + participio → habría + participio.\n\nSi tengo tiempo, iré. Si tengo tiempo, voy. Si tienes tiempo, llámame. La principale può essere futuro, presente o imperativo. Si tuviera tiempo, iría. Si hubiera tenido tiempo, habría ido. Evitare *si tendría tiempo nelle normali condizioni ipotetiche. È possibile anche hubiera ido nella principale dell'ultima struttura."
+  },
+  {
+    "id": "G12",
+    "title": "Consolidación B1",
+    "explanationIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises.\n\nAunque estoy cansado, estudio (fatto noto); aunque esté cansado, estudiaré (circostanza ipotetica o non rilevante). A pesar de estar cansado, estudio; a pesar de que estoy cansado, estudio. Imperativo afirmativo tú: habla, come, vive; vosotros: hablad, comed, vivid. Negativo: no hables, no comas, no vivas; no habléis, no comáis, no viváis. Irregolari tú: di, haz, ve, pon, sal, sé, ten, ven."
+  }
+]
