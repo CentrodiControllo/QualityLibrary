@@ -620,7 +620,7 @@ function renderGroup(group) {
       if (!card.open || loaded || uid !== account) return;
       loaded = true;
       host.textContent = 'Caricamento del corso…';
-      try { await mountSpanish(host, account); }
+      try { await mountSpanish(host, account, options.db, () => uid === account); }
       catch (error) {
         if (uid !== account || !host.isConnected) return;
         host.textContent = 'Impossibile aprire il corso: ' + error.message;
