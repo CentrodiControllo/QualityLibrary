@@ -4790,5 +4790,485 @@
     "exampleEs": "Tenemos otra alternativa.",
     "exampleIt": "Abbiamo un'altra alternativa.",
     "week": 12
+  },
+  {
+    "id": "V624",
+    "es": "amplio",
+    "it": "ampio",
+    "exampleEs": "El salón es amplio.",
+    "exampleIt": "Il soggiorno è ampio.",
+    "week": 2
+  },
+  {
+    "id": "V625",
+    "es": "estrecho",
+    "it": "stretto",
+    "exampleEs": "La calle es estrecha.",
+    "exampleIt": "La strada è stretta.",
+    "week": 2
+  },
+  {
+    "id": "V626",
+    "es": "hondo",
+    "it": "profondo",
+    "exampleEs": "El pozo es hondo.",
+    "exampleIt": "Il pozzo è profondo.",
+    "week": 2
+  },
+  {
+    "id": "V627",
+    "es": "llano",
+    "it": "pianeggiante; piatto",
+    "exampleEs": "El terreno es llano.",
+    "exampleIt": "Il terreno è pianeggiante.",
+    "week": 2
+  },
+  {
+    "id": "V628",
+    "es": "empinado",
+    "it": "ripido",
+    "exampleEs": "El camino es empinado.",
+    "exampleIt": "Il sentiero è ripido.",
+    "week": 2
+  },
+  {
+    "id": "V629",
+    "es": "lejano",
+    "it": "lontano",
+    "exampleEs": "Vimos un pueblo lejano.",
+    "exampleIt": "Abbiamo visto un paese lontano.",
+    "week": 2
+  },
+  {
+    "id": "V630",
+    "es": "húmedo",
+    "it": "umido",
+    "exampleEs": "El suelo está húmedo.",
+    "exampleIt": "Il pavimento è umido.",
+    "week": 3
+  },
+  {
+    "id": "V631",
+    "es": "seco",
+    "it": "secco; asciutto",
+    "exampleEs": "El suelo está seco.",
+    "exampleIt": "Il pavimento è asciutto.",
+    "week": 3
+  },
+  {
+    "id": "V632",
+    "es": "suave",
+    "it": "morbido; delicato",
+    "exampleEs": "La tela es suave.",
+    "exampleIt": "Il tessuto è morbido.",
+    "week": 3
+  },
+  {
+    "id": "V633",
+    "es": "áspero",
+    "it": "ruvido",
+    "exampleEs": "El papel es áspero.",
+    "exampleIt": "La carta è ruvida.",
+    "week": 3
+  },
+  {
+    "id": "V634",
+    "es": "liso",
+    "it": "liscio",
+    "exampleEs": "La superficie es lisa.",
+    "exampleIt": "La superficie è liscia.",
+    "week": 3
+  },
+  {
+    "id": "V635",
+    "es": "rugoso",
+    "it": "rugoso",
+    "exampleEs": "El material es rugoso.",
+    "exampleIt": "Il materiale è rugoso.",
+    "week": 3
+  },
+  {
+    "id": "V636",
+    "es": "ligero",
+    "it": "leggero",
+    "exampleEs": "El bolso es ligero.",
+    "exampleIt": "La borsa è leggera.",
+    "week": 4
+  },
+  {
+    "id": "V637",
+    "es": "pesado",
+    "it": "pesante",
+    "exampleEs": "El paquete es pesado.",
+    "exampleIt": "Il pacco è pesante.",
+    "week": 4
+  },
+  {
+    "id": "V638",
+    "es": "frágil",
+    "it": "fragile",
+    "exampleEs": "El cristal es frágil.",
+    "exampleIt": "Il vetro è fragile.",
+    "week": 4
+  },
+  {
+    "id": "V639",
+    "es": "resistente",
+    "it": "resistente",
+    "exampleEs": "La tela es resistente.",
+    "exampleIt": "Il tessuto è resistente.",
+    "week": 4
+  },
+  {
+    "id": "V640",
+    "es": "brillante",
+    "it": "brillante",
+    "exampleEs": "El metal es brillante.",
+    "exampleIt": "Il metallo è brillante.",
+    "week": 4
+  },
+  {
+    "id": "V641",
+    "es": "opaco",
+    "it": "opaco",
+    "exampleEs": "El vidrio es opaco.",
+    "exampleIt": "Il vetro è opaco.",
+    "week": 4
+  },
+  {
+    "id": "V642",
+    "es": "suelto",
+    "it": "allentato; sciolto",
+    "exampleEs": "El tornillo está suelto.",
+    "exampleIt": "La vite è allentata.",
+    "week": 5
+  },
+  {
+    "id": "V643",
+    "es": "ajustado",
+    "it": "aderente; regolato",
+    "exampleEs": "El pantalón es ajustado.",
+    "exampleIt": "I pantaloni sono aderenti.",
+    "week": 5
+  },
+  {
+    "id": "V644",
+    "es": "redondo",
+    "it": "rotondo",
+    "exampleEs": "El espejo es redondo.",
+    "exampleIt": "Lo specchio è rotondo.",
+    "week": 5
+  },
+  {
+    "id": "V645",
+    "es": "cuadrado",
+    "it": "quadrato",
+    "exampleEs": "El marco es cuadrado.",
+    "exampleIt": "La cornice è quadrata.",
+    "week": 5
+  },
+  {
+    "id": "V646",
+    "es": "torcido",
+    "it": "storto",
+    "exampleEs": "El cuadro está torcido.",
+    "exampleIt": "Il quadro è storto.",
+    "week": 5
+  },
+  {
+    "id": "V647",
+    "es": "recto",
+    "it": "dritto",
+    "exampleEs": "Sigue recto.",
+    "exampleIt": "Prosegui dritto.",
+    "week": 5
+  },
+  {
+    "id": "V648",
+    "es": "doblar",
+    "it": "piegare; svoltare",
+    "exampleEs": "Dobla a la izquierda.",
+    "exampleIt": "Svolta a sinistra.",
+    "week": 6
+  },
+  {
+    "id": "V649",
+    "es": "envolver",
+    "it": "avvolgere; incartare",
+    "exampleEs": "Voy a envolver el regalo.",
+    "exampleIt": "Incarterò il regalo.",
+    "week": 6
+  },
+  {
+    "id": "V650",
+    "es": "atar",
+    "it": "legare",
+    "exampleEs": "Ata los cordones.",
+    "exampleIt": "Allaccia i lacci.",
+    "week": 6
+  },
+  {
+    "id": "V651",
+    "es": "desatar",
+    "it": "slegare",
+    "exampleEs": "Desata el nudo.",
+    "exampleIt": "Sciogli il nodo.",
+    "week": 6
+  },
+  {
+    "id": "V652",
+    "es": "colgar",
+    "it": "appendere",
+    "exampleEs": "Cuelga el abrigo.",
+    "exampleIt": "Appendi il cappotto.",
+    "week": 6
+  },
+  {
+    "id": "V653",
+    "es": "sujetar",
+    "it": "tenere fermo; fissare",
+    "exampleEs": "Sujeta la puerta.",
+    "exampleIt": "Tieni ferma la porta.",
+    "week": 6
+  },
+  {
+    "id": "V654",
+    "es": "empujar",
+    "it": "spingere",
+    "exampleEs": "Empuja la puerta.",
+    "exampleIt": "Spingi la porta.",
+    "week": 7
+  },
+  {
+    "id": "V655",
+    "es": "arrastrar",
+    "it": "trascinare",
+    "exampleEs": "No arrastres la silla.",
+    "exampleIt": "Non trascinare la sedia.",
+    "week": 7
+  },
+  {
+    "id": "V656",
+    "es": "levantar",
+    "it": "sollevare",
+    "exampleEs": "Levanta la caja.",
+    "exampleIt": "Solleva la scatola.",
+    "week": 7
+  },
+  {
+    "id": "V657",
+    "es": "soltar",
+    "it": "lasciare andare",
+    "exampleEs": "Suelta mi mano.",
+    "exampleIt": "Lascia la mia mano.",
+    "week": 7
+  },
+  {
+    "id": "V658",
+    "es": "recoger",
+    "it": "raccogliere; ritirare",
+    "exampleEs": "Voy a recoger el paquete.",
+    "exampleIt": "Andrò a ritirare il pacco.",
+    "week": 7
+  },
+  {
+    "id": "V659",
+    "es": "derramar",
+    "it": "versare accidentalmente",
+    "exampleEs": "Derramó el café.",
+    "exampleIt": "Ha rovesciato il caffè.",
+    "week": 7
+  },
+  {
+    "id": "V660",
+    "es": "manchar",
+    "it": "macchiare",
+    "exampleEs": "No manches la camisa.",
+    "exampleIt": "Non macchiare la camicia.",
+    "week": 8
+  },
+  {
+    "id": "V661",
+    "es": "limpiar",
+    "it": "pulire",
+    "exampleEs": "Limpia la mesa.",
+    "exampleIt": "Pulisci il tavolo.",
+    "week": 8
+  },
+  {
+    "id": "V662",
+    "es": "barrer",
+    "it": "spazzare",
+    "exampleEs": "Barro el suelo cada día.",
+    "exampleIt": "Spazzo il pavimento ogni giorno.",
+    "week": 8
+  },
+  {
+    "id": "V663",
+    "es": "fregar",
+    "it": "lavare; strofinare",
+    "exampleEs": "Friego los platos.",
+    "exampleIt": "Lavo i piatti.",
+    "week": 8
+  },
+  {
+    "id": "V664",
+    "es": "polvo",
+    "it": "polvere",
+    "exampleEs": "Hay polvo en la mesa.",
+    "exampleIt": "C'è polvere sul tavolo.",
+    "week": 8
+  },
+  {
+    "id": "V665",
+    "es": "basura",
+    "it": "spazzatura",
+    "exampleEs": "Saca la basura.",
+    "exampleIt": "Porta fuori la spazzatura.",
+    "week": 8
+  },
+  {
+    "id": "V666",
+    "es": "cubierta",
+    "it": "copertura",
+    "exampleEs": "La cubierta protege el equipo.",
+    "exampleIt": "La copertura protegge l'attrezzatura.",
+    "week": 9
+  },
+  {
+    "id": "V667",
+    "es": "tejado",
+    "it": "tetto",
+    "exampleEs": "Repararon el tejado.",
+    "exampleIt": "Hanno riparato il tetto.",
+    "week": 9
+  },
+  {
+    "id": "V668",
+    "es": "pared",
+    "it": "parete",
+    "exampleEs": "Pintamos la pared.",
+    "exampleIt": "Dipingiamo la parete.",
+    "week": 9
+  },
+  {
+    "id": "V669",
+    "es": "techo",
+    "it": "soffitto; tetto",
+    "exampleEs": "El techo es alto.",
+    "exampleIt": "Il soffitto è alto.",
+    "week": 9
+  },
+  {
+    "id": "V670",
+    "es": "suelo",
+    "it": "pavimento; terreno",
+    "exampleEs": "El suelo está limpio.",
+    "exampleIt": "Il pavimento è pulito.",
+    "week": 9
+  },
+  {
+    "id": "V671",
+    "es": "alfombra",
+    "it": "tappeto",
+    "exampleEs": "Compramos una alfombra.",
+    "exampleIt": "Abbiamo comprato un tappeto.",
+    "week": 9
+  },
+  {
+    "id": "V672",
+    "es": "cortina",
+    "it": "tenda",
+    "exampleEs": "Abre las cortinas.",
+    "exampleIt": "Apri le tende.",
+    "week": 10
+  },
+  {
+    "id": "V673",
+    "es": "persiana",
+    "it": "tapparella; persiana",
+    "exampleEs": "Baja la persiana.",
+    "exampleIt": "Abbassa la tapparella.",
+    "week": 10
+  },
+  {
+    "id": "V674",
+    "es": "cajón",
+    "it": "cassetto",
+    "exampleEs": "Está en el cajón.",
+    "exampleIt": "È nel cassetto.",
+    "week": 10
+  },
+  {
+    "id": "V675",
+    "es": "estante",
+    "it": "ripiano; scaffale",
+    "exampleEs": "Pon el libro en el estante.",
+    "exampleIt": "Metti il libro sul ripiano.",
+    "week": 10
+  },
+  {
+    "id": "V676",
+    "es": "almohada",
+    "it": "cuscino",
+    "exampleEs": "Necesito otra almohada.",
+    "exampleIt": "Mi serve un altro cuscino.",
+    "week": 10
+  },
+  {
+    "id": "V677",
+    "es": "manta",
+    "it": "coperta",
+    "exampleEs": "Tengo una manta de lana.",
+    "exampleIt": "Ho una coperta di lana.",
+    "week": 10
+  },
+  {
+    "id": "V678",
+    "es": "sábana",
+    "it": "lenzuolo",
+    "exampleEs": "Cambia las sábanas.",
+    "exampleIt": "Cambia le lenzuola.",
+    "week": 11
+  },
+  {
+    "id": "V679",
+    "es": "colchón",
+    "it": "materasso",
+    "exampleEs": "El colchón es cómodo.",
+    "exampleIt": "Il materasso è comodo.",
+    "week": 11
+  },
+  {
+    "id": "V680",
+    "es": "toalla",
+    "it": "asciugamano",
+    "exampleEs": "Trae una toalla limpia.",
+    "exampleIt": "Porta un asciugamano pulito.",
+    "week": 11
+  },
+  {
+    "id": "V681",
+    "es": "espejo",
+    "it": "specchio",
+    "exampleEs": "Se miró en el espejo.",
+    "exampleIt": "Si è guardato allo specchio.",
+    "week": 11
+  },
+  {
+    "id": "V682",
+    "es": "bombilla",
+    "it": "lampadina",
+    "exampleEs": "Cambia la bombilla.",
+    "exampleIt": "Cambia la lampadina.",
+    "week": 11
+  },
+  {
+    "id": "V683",
+    "es": "interruptor",
+    "it": "interruttore",
+    "exampleEs": "Pulsa el interruptor.",
+    "exampleIt": "Premi l'interruttore.",
+    "week": 11
   }
 ]
