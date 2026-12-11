@@ -2,12 +2,12 @@
   {
     "id": "G01",
     "title": "Presente, ser y estar",
-    "explanationIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.\n\nSer esprime identità, origine, professione e caratteristiche: Soy italiano. Estar esprime stati e posizione: Estoy cansado; Madrid está en España. La sede di un evento usa ser: La reunión es en Madrid. Non basta distinguere permanente e temporaneo: Está muerto; Es joven. Presente: hablar: hablo, hablas, habla, hablamos, habláis, hablan; comer: como, comes, come, comemos, coméis, comen; vivir: vivo, vives, vive, vivimos, vivís, viven."
+    "explanationIt": "Il presente descrive abitudini e fatti. Ser identifica o caratterizza; estar indica posizione o stato. Tener, hacer, ir e conocer hanno forme irregolari.\n\nSer esprime identità, origine, professione e caratteristiche: Soy italiano. Estar esprime stati e posizione: Estoy cansado; Madrid está en España. La sede di un evento usa ser: La reunión es en Madrid. Non basta distinguere permanente e temporaneo: Está muerto; Es joven. Presente: hablar: hablo, hablas, habla, hablamos, habláis, hablan; comer: como, comes, come, comemos, coméis, comen; vivir: vivo, vives, vive, vivimos, vivís, viven.\n\nLa professione senza qualificazioni normalmente non richiede articolo: Soy técnico. Con una qualificazione: Soy un técnico experimentado."
   },
   {
     "id": "G02",
     "title": "Pretérito perfecto",
-    "explanationIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.\n\nIl participio con haber è invariabile: Las he visto. Oggi: Hoy he trabajado; ieri: Ayer trabajé. Questa distinzione è frequente in gran parte della Spagna, ma varia regionalmente. Participi regolari -ado e -ido; non usare tener al posto di haber."
+    "explanationIt": "Haber al presente + participio: he, has, ha, hemos, habéis, han. In Spagna è frequente con periodi ancora aperti. Participi irregolari: hecho, visto, escrito, puesto, abierto, roto, dicho.\n\nIl participio con haber è invariabile: Las he visto. Oggi: Hoy he trabajado; ieri: Ayer trabajé. Questa distinzione è frequente in gran parte della Spagna, ma varia regionalmente. Participi regolari -ado e -ido; non usare tener al posto di haber.\n\nConfronta: He vivido aquí durante diez años (il contesto può indicare che vivo ancora qui) e Viví allí durante diez años (periodo concluso)."
   },
   {
     "id": "G03",
@@ -22,7 +22,7 @@
   {
     "id": "G05",
     "title": "Pasados en contraste y gerundio",
-    "explanationIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.\n\nMientras revisaba el informe, sonó el teléfono. Estaba revisando mette in rilievo l'azione in corso. Gerundi: hablando, comiendo, viviendo; irregolari leyendo, durmiendo, diciendo, yendo. Non usare il gerundio come aggettivo generico. Hoy he revisado tres informes (uso frequente in Spagna)."
+    "explanationIt": "Imperfecto per sfondo, indefinido per evento; estar + gerundio mette in evidenza lo svolgimento. Perfecto collega al presente.\n\nMientras revisaba el informe, sonó el teléfono. Estaba revisando mette in rilievo l'azione in corso. Gerundi: hablando, comiendo, viviendo; irregolari leyendo, durmiendo, diciendo, yendo. Non usare il gerundio come aggettivo generico. Hoy he revisado tres informes (uso frequente in Spagna).\n\nIl gerundio esprime normalmente simultaneità o anteriorità rispetto al verbo principale; evita di usarlo per un evento successivo e indipendente. Estar + gerundio non è obbligatorio per ogni azione in corso."
   },
   {
     "id": "G06",
@@ -42,12 +42,12 @@
   {
     "id": "G09",
     "title": "Presente de subjuntivo",
-    "explanationIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir.\n\nHablar: hable, hables, hable, hablemos, habléis, hablen; comer: coma, comas, coma, comamos, comáis, coman. Irregolari: sea, esté, vaya, haya, sepa, dé. Creo que viene (indicativo); no creo que venga (subjuntivo). Quiero estudiar (stesso soggetto); quiero que estudies (soggetti diversi)."
+    "explanationIt": "Dopo desiderio, dubbio, necessità o finalità: quiero que, dudo que, es necesario que, para que. Desinenze opposte al presente indicativo: -e per -ar, -a per -er/-ir.\n\nHablar: hable, hables, hable, hablemos, habléis, hablen; comer: coma, comas, coma, comamos, comáis, coman. Irregolari: sea, esté, vaya, haya, sepa, dé. Creo que viene (indicativo); no creo que venga (subjuntivo). Quiero estudiar (stesso soggetto); quiero que estudies (soggetti diversi).\n\nPer molti verbi si parte dalla prima persona del presente indicativo: tengo → tenga, conozco → conozca. Attenzione ai cambi di radice: dormir → duerma, durmamos; pedir → pida, pidamos. Dopo es evidente que si usa normalmente l'indicativo."
   },
   {
     "id": "G10",
     "title": "Perfecto e imperfecto de subjuntivo",
-    "explanationIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi.\n\nMe alegra que hayas venido. Quería que vinieras o vinieses. Hablar: hablara, hablaras, hablara, habláramos, hablarais, hablaran; alternativa hablase, hablases, hablase, hablásemos, hablaseis, hablasen. Le due serie sono normalmente equivalenti in questi contesti."
+    "explanationIt": "Haya + participio per evento concluso collegato al presente dopo dubbio/emozione. Imperfecto in -ra o -se dopo desideri passati e ipotesi.\n\nMe alegra que hayas venido. Quería que vinieras o vinieses. Hablar: hablara, hablaras, hablara, habláramos, hablarais, hablaran; alternativa hablase, hablases, hablase, hablásemos, hablaseis, hablasen. Le due serie sono normalmente equivalenti in questi contesti.\n\nIl tempo dipende dal rapporto temporale: Espero que venga mañana; Espero que haya llegado ya; Esperaba que viniera al día siguiente."
   },
   {
     "id": "G11",
@@ -57,6 +57,6 @@
   {
     "id": "G12",
     "title": "Consolidación B1",
-    "explanationIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises.\n\nAunque estoy cansado, estudio (fatto noto); aunque esté cansado, estudiaré (circostanza ipotetica o non rilevante). A pesar de estar cansado, estudio; a pesar de que estoy cansado, estudio. Imperativo afirmativo tú: habla, come, vive; vosotros: hablad, comed, vivid. Negativo: no hables, no comas, no vivas; no habléis, no comáis, no viváis. Irregolari tú: di, haz, ve, pon, sal, sé, ten, ven."
+    "explanationIt": "Scegli il tempo in base al contesto: abitudine, evento concluso, anteriorità, progetto, desiderio o ipotesi. Ripassa connettivi e imperativo: revisa, revisad, no revises.\n\nAunque estoy cansado, estudio (fatto noto); aunque esté cansado, estudiaré (circostanza ipotetica o non rilevante). A pesar de estar cansado, estudio; a pesar de que estoy cansado, estudio. Imperativo afirmativo tú: habla, come, vive; vosotros: hablad, comed, vivid. Negativo: no hables, no comas, no vivas; no habléis, no comáis, no viváis. Irregolari tú: di, haz, ve, pon, sal, sé, ten, ven.\n\nAunque + indicativo presenta il contenuto come fatto asserito; il congiuntivo può presentarlo come ipotetico, già noto o irrilevante per la conclusione. A pesar de + nome o infinito: A pesar de la lluvia, salimos. A pesar de que + verbo coniugato: A pesar de que llovía, salimos."
   }
 ]
