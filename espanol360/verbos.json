@@ -3428,6 +3428,2287 @@
           "hubieran permitido"
         ]
       }
+    },
+    {
+      "id": "VB031",
+      "es": "ser",
+      "it": "essere",
+      "regular": false,
+      "participio": "sido",
+      "gerundio": "siendo",
+      "forms": {
+        "presente": [
+          "soy",
+          "eres",
+          "es",
+          "somos",
+          "sois",
+          "son"
+        ],
+        "indefinido": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ],
+        "imperfecto": [
+          "era",
+          "eras",
+          "era",
+          "éramos",
+          "erais",
+          "eran"
+        ],
+        "subjuntivo": [
+          "sea",
+          "seas",
+          "sea",
+          "seamos",
+          "seáis",
+          "sean"
+        ],
+        "futuro": [
+          "seré",
+          "serás",
+          "será",
+          "seremos",
+          "seréis",
+          "serán"
+        ],
+        "condicional": [
+          "sería",
+          "serías",
+          "sería",
+          "seríamos",
+          "seríais",
+          "serían"
+        ],
+        "subjuntivoImperfecto": [
+          "fuera",
+          "fueras",
+          "fuera",
+          "fuéramos",
+          "fuerais",
+          "fueran"
+        ],
+        "perfecto": [
+          "he sido",
+          "has sido",
+          "ha sido",
+          "hemos sido",
+          "habéis sido",
+          "han sido"
+        ],
+        "pluscuamperfecto": [
+          "había sido",
+          "habías sido",
+          "había sido",
+          "habíamos sido",
+          "habíais sido",
+          "habían sido"
+        ],
+        "futuroCompuesto": [
+          "habré sido",
+          "habrás sido",
+          "habrá sido",
+          "habremos sido",
+          "habréis sido",
+          "habrán sido"
+        ],
+        "condicionalCompuesto": [
+          "habría sido",
+          "habrías sido",
+          "habría sido",
+          "habríamos sido",
+          "habríais sido",
+          "habrían sido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya sido",
+          "hayas sido",
+          "haya sido",
+          "hayamos sido",
+          "hayáis sido",
+          "hayan sido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera sido",
+          "hubieras sido",
+          "hubiera sido",
+          "hubiéramos sido",
+          "hubierais sido",
+          "hubieran sido"
+        ]
+      }
+    },
+    {
+      "id": "VB032",
+      "es": "estar",
+      "it": "stare; essere",
+      "regular": false,
+      "participio": "estado",
+      "gerundio": "estando",
+      "forms": {
+        "presente": [
+          "estoy",
+          "estás",
+          "está",
+          "estamos",
+          "estáis",
+          "están"
+        ],
+        "indefinido": [
+          "estuve",
+          "estuviste",
+          "estuvo",
+          "estuvimos",
+          "estuvisteis",
+          "estuvieron"
+        ],
+        "imperfecto": [
+          "estaba",
+          "estabas",
+          "estaba",
+          "estábamos",
+          "estabais",
+          "estaban"
+        ],
+        "subjuntivo": [
+          "esté",
+          "estés",
+          "esté",
+          "estemos",
+          "estéis",
+          "estén"
+        ],
+        "futuro": [
+          "estaré",
+          "estarás",
+          "estará",
+          "estaremos",
+          "estaréis",
+          "estarán"
+        ],
+        "condicional": [
+          "estaría",
+          "estarías",
+          "estaría",
+          "estaríamos",
+          "estaríais",
+          "estarían"
+        ],
+        "subjuntivoImperfecto": [
+          "estuviera",
+          "estuvieras",
+          "estuviera",
+          "estuviéramos",
+          "estuvierais",
+          "estuvieran"
+        ],
+        "perfecto": [
+          "he estado",
+          "has estado",
+          "ha estado",
+          "hemos estado",
+          "habéis estado",
+          "han estado"
+        ],
+        "pluscuamperfecto": [
+          "había estado",
+          "habías estado",
+          "había estado",
+          "habíamos estado",
+          "habíais estado",
+          "habían estado"
+        ],
+        "futuroCompuesto": [
+          "habré estado",
+          "habrás estado",
+          "habrá estado",
+          "habremos estado",
+          "habréis estado",
+          "habrán estado"
+        ],
+        "condicionalCompuesto": [
+          "habría estado",
+          "habrías estado",
+          "habría estado",
+          "habríamos estado",
+          "habríais estado",
+          "habrían estado"
+        ],
+        "subjuntivoPerfecto": [
+          "haya estado",
+          "hayas estado",
+          "haya estado",
+          "hayamos estado",
+          "hayáis estado",
+          "hayan estado"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera estado",
+          "hubieras estado",
+          "hubiera estado",
+          "hubiéramos estado",
+          "hubierais estado",
+          "hubieran estado"
+        ]
+      }
+    },
+    {
+      "id": "VB033",
+      "es": "ir",
+      "it": "andare",
+      "regular": false,
+      "participio": "ido",
+      "gerundio": "yendo",
+      "forms": {
+        "presente": [
+          "voy",
+          "vas",
+          "va",
+          "vamos",
+          "vais",
+          "van"
+        ],
+        "indefinido": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ],
+        "imperfecto": [
+          "iba",
+          "ibas",
+          "iba",
+          "íbamos",
+          "ibais",
+          "iban"
+        ],
+        "subjuntivo": [
+          "vaya",
+          "vayas",
+          "vaya",
+          "vayamos",
+          "vayáis",
+          "vayan"
+        ],
+        "futuro": [
+          "iré",
+          "irás",
+          "irá",
+          "iremos",
+          "iréis",
+          "irán"
+        ],
+        "condicional": [
+          "iría",
+          "irías",
+          "iría",
+          "iríamos",
+          "iríais",
+          "irían"
+        ],
+        "subjuntivoImperfecto": [
+          "fuera",
+          "fueras",
+          "fuera",
+          "fuéramos",
+          "fuerais",
+          "fueran"
+        ],
+        "perfecto": [
+          "he ido",
+          "has ido",
+          "ha ido",
+          "hemos ido",
+          "habéis ido",
+          "han ido"
+        ],
+        "pluscuamperfecto": [
+          "había ido",
+          "habías ido",
+          "había ido",
+          "habíamos ido",
+          "habíais ido",
+          "habían ido"
+        ],
+        "futuroCompuesto": [
+          "habré ido",
+          "habrás ido",
+          "habrá ido",
+          "habremos ido",
+          "habréis ido",
+          "habrán ido"
+        ],
+        "condicionalCompuesto": [
+          "habría ido",
+          "habrías ido",
+          "habría ido",
+          "habríamos ido",
+          "habríais ido",
+          "habrían ido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya ido",
+          "hayas ido",
+          "haya ido",
+          "hayamos ido",
+          "hayáis ido",
+          "hayan ido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera ido",
+          "hubieras ido",
+          "hubiera ido",
+          "hubiéramos ido",
+          "hubierais ido",
+          "hubieran ido"
+        ]
+      }
+    },
+    {
+      "id": "VB034",
+      "es": "haber",
+      "it": "avere (ausiliare)",
+      "regular": false,
+      "participio": "habido",
+      "gerundio": "habiendo",
+      "forms": {
+        "presente": [
+          "he",
+          "has",
+          "ha",
+          "hemos",
+          "habéis",
+          "han"
+        ],
+        "indefinido": [
+          "hube",
+          "hubiste",
+          "hubo",
+          "hubimos",
+          "hubisteis",
+          "hubieron"
+        ],
+        "imperfecto": [
+          "había",
+          "habías",
+          "había",
+          "habíamos",
+          "habíais",
+          "habían"
+        ],
+        "subjuntivo": [
+          "haya",
+          "hayas",
+          "haya",
+          "hayamos",
+          "hayáis",
+          "hayan"
+        ],
+        "futuro": [
+          "habré",
+          "habrás",
+          "habrá",
+          "habremos",
+          "habréis",
+          "habrán"
+        ],
+        "condicional": [
+          "habría",
+          "habrías",
+          "habría",
+          "habríamos",
+          "habríais",
+          "habrían"
+        ],
+        "subjuntivoImperfecto": [
+          "hubiera",
+          "hubieras",
+          "hubiera",
+          "hubiéramos",
+          "hubierais",
+          "hubieran"
+        ],
+        "perfecto": [
+          "he habido",
+          "has habido",
+          "ha habido",
+          "hemos habido",
+          "habéis habido",
+          "han habido"
+        ],
+        "pluscuamperfecto": [
+          "había habido",
+          "habías habido",
+          "había habido",
+          "habíamos habido",
+          "habíais habido",
+          "habían habido"
+        ],
+        "futuroCompuesto": [
+          "habré habido",
+          "habrás habido",
+          "habrá habido",
+          "habremos habido",
+          "habréis habido",
+          "habrán habido"
+        ],
+        "condicionalCompuesto": [
+          "habría habido",
+          "habrías habido",
+          "habría habido",
+          "habríamos habido",
+          "habríais habido",
+          "habrían habido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya habido",
+          "hayas habido",
+          "haya habido",
+          "hayamos habido",
+          "hayáis habido",
+          "hayan habido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera habido",
+          "hubieras habido",
+          "hubiera habido",
+          "hubiéramos habido",
+          "hubierais habido",
+          "hubieran habido"
+        ]
+      },
+      "notaIt": "Come verbo impersonale si usa alla terza persona singolare: hay, había, hubo, habrá, habría, haya. Le forme personali servono soprattutto come ausiliare."
+    },
+    {
+      "id": "VB035",
+      "es": "tener",
+      "it": "avere",
+      "regular": false,
+      "participio": "tenido",
+      "gerundio": "teniendo",
+      "forms": {
+        "presente": [
+          "tengo",
+          "tienes",
+          "tiene",
+          "tenemos",
+          "tenéis",
+          "tienen"
+        ],
+        "indefinido": [
+          "tuve",
+          "tuviste",
+          "tuvo",
+          "tuvimos",
+          "tuvisteis",
+          "tuvieron"
+        ],
+        "imperfecto": [
+          "tenía",
+          "tenías",
+          "tenía",
+          "teníamos",
+          "teníais",
+          "tenían"
+        ],
+        "subjuntivo": [
+          "tenga",
+          "tengas",
+          "tenga",
+          "tengamos",
+          "tengáis",
+          "tengan"
+        ],
+        "futuro": [
+          "tendré",
+          "tendrás",
+          "tendrá",
+          "tendremos",
+          "tendréis",
+          "tendrán"
+        ],
+        "condicional": [
+          "tendría",
+          "tendrías",
+          "tendría",
+          "tendríamos",
+          "tendríais",
+          "tendrían"
+        ],
+        "subjuntivoImperfecto": [
+          "tuviera",
+          "tuvieras",
+          "tuviera",
+          "tuviéramos",
+          "tuvierais",
+          "tuvieran"
+        ],
+        "perfecto": [
+          "he tenido",
+          "has tenido",
+          "ha tenido",
+          "hemos tenido",
+          "habéis tenido",
+          "han tenido"
+        ],
+        "pluscuamperfecto": [
+          "había tenido",
+          "habías tenido",
+          "había tenido",
+          "habíamos tenido",
+          "habíais tenido",
+          "habían tenido"
+        ],
+        "futuroCompuesto": [
+          "habré tenido",
+          "habrás tenido",
+          "habrá tenido",
+          "habremos tenido",
+          "habréis tenido",
+          "habrán tenido"
+        ],
+        "condicionalCompuesto": [
+          "habría tenido",
+          "habrías tenido",
+          "habría tenido",
+          "habríamos tenido",
+          "habríais tenido",
+          "habrían tenido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya tenido",
+          "hayas tenido",
+          "haya tenido",
+          "hayamos tenido",
+          "hayáis tenido",
+          "hayan tenido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera tenido",
+          "hubieras tenido",
+          "hubiera tenido",
+          "hubiéramos tenido",
+          "hubierais tenido",
+          "hubieran tenido"
+        ]
+      }
+    },
+    {
+      "id": "VB036",
+      "es": "hacer",
+      "it": "fare",
+      "regular": false,
+      "participio": "hecho",
+      "gerundio": "haciendo",
+      "forms": {
+        "presente": [
+          "hago",
+          "haces",
+          "hace",
+          "hacemos",
+          "hacéis",
+          "hacen"
+        ],
+        "indefinido": [
+          "hice",
+          "hiciste",
+          "hizo",
+          "hicimos",
+          "hicisteis",
+          "hicieron"
+        ],
+        "imperfecto": [
+          "hacía",
+          "hacías",
+          "hacía",
+          "hacíamos",
+          "hacíais",
+          "hacían"
+        ],
+        "subjuntivo": [
+          "haga",
+          "hagas",
+          "haga",
+          "hagamos",
+          "hagáis",
+          "hagan"
+        ],
+        "futuro": [
+          "haré",
+          "harás",
+          "hará",
+          "haremos",
+          "haréis",
+          "harán"
+        ],
+        "condicional": [
+          "haría",
+          "harías",
+          "haría",
+          "haríamos",
+          "haríais",
+          "harían"
+        ],
+        "subjuntivoImperfecto": [
+          "hiciera",
+          "hicieras",
+          "hiciera",
+          "hiciéramos",
+          "hicierais",
+          "hicieran"
+        ],
+        "perfecto": [
+          "he hecho",
+          "has hecho",
+          "ha hecho",
+          "hemos hecho",
+          "habéis hecho",
+          "han hecho"
+        ],
+        "pluscuamperfecto": [
+          "había hecho",
+          "habías hecho",
+          "había hecho",
+          "habíamos hecho",
+          "habíais hecho",
+          "habían hecho"
+        ],
+        "futuroCompuesto": [
+          "habré hecho",
+          "habrás hecho",
+          "habrá hecho",
+          "habremos hecho",
+          "habréis hecho",
+          "habrán hecho"
+        ],
+        "condicionalCompuesto": [
+          "habría hecho",
+          "habrías hecho",
+          "habría hecho",
+          "habríamos hecho",
+          "habríais hecho",
+          "habrían hecho"
+        ],
+        "subjuntivoPerfecto": [
+          "haya hecho",
+          "hayas hecho",
+          "haya hecho",
+          "hayamos hecho",
+          "hayáis hecho",
+          "hayan hecho"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera hecho",
+          "hubieras hecho",
+          "hubiera hecho",
+          "hubiéramos hecho",
+          "hubierais hecho",
+          "hubieran hecho"
+        ]
+      }
+    },
+    {
+      "id": "VB037",
+      "es": "poder",
+      "it": "potere",
+      "regular": false,
+      "participio": "podido",
+      "gerundio": "pudiendo",
+      "forms": {
+        "presente": [
+          "puedo",
+          "puedes",
+          "puede",
+          "podemos",
+          "podéis",
+          "pueden"
+        ],
+        "indefinido": [
+          "pude",
+          "pudiste",
+          "pudo",
+          "pudimos",
+          "pudisteis",
+          "pudieron"
+        ],
+        "imperfecto": [
+          "podía",
+          "podías",
+          "podía",
+          "podíamos",
+          "podíais",
+          "podían"
+        ],
+        "subjuntivo": [
+          "pueda",
+          "puedas",
+          "pueda",
+          "podamos",
+          "podáis",
+          "puedan"
+        ],
+        "futuro": [
+          "podré",
+          "podrás",
+          "podrá",
+          "podremos",
+          "podréis",
+          "podrán"
+        ],
+        "condicional": [
+          "podría",
+          "podrías",
+          "podría",
+          "podríamos",
+          "podríais",
+          "podrían"
+        ],
+        "subjuntivoImperfecto": [
+          "pudiera",
+          "pudieras",
+          "pudiera",
+          "pudiéramos",
+          "pudierais",
+          "pudieran"
+        ],
+        "perfecto": [
+          "he podido",
+          "has podido",
+          "ha podido",
+          "hemos podido",
+          "habéis podido",
+          "han podido"
+        ],
+        "pluscuamperfecto": [
+          "había podido",
+          "habías podido",
+          "había podido",
+          "habíamos podido",
+          "habíais podido",
+          "habían podido"
+        ],
+        "futuroCompuesto": [
+          "habré podido",
+          "habrás podido",
+          "habrá podido",
+          "habremos podido",
+          "habréis podido",
+          "habrán podido"
+        ],
+        "condicionalCompuesto": [
+          "habría podido",
+          "habrías podido",
+          "habría podido",
+          "habríamos podido",
+          "habríais podido",
+          "habrían podido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya podido",
+          "hayas podido",
+          "haya podido",
+          "hayamos podido",
+          "hayáis podido",
+          "hayan podido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera podido",
+          "hubieras podido",
+          "hubiera podido",
+          "hubiéramos podido",
+          "hubierais podido",
+          "hubieran podido"
+        ]
+      }
+    },
+    {
+      "id": "VB038",
+      "es": "decir",
+      "it": "dire",
+      "regular": false,
+      "participio": "dicho",
+      "gerundio": "diciendo",
+      "forms": {
+        "presente": [
+          "digo",
+          "dices",
+          "dice",
+          "decimos",
+          "decís",
+          "dicen"
+        ],
+        "indefinido": [
+          "dije",
+          "dijiste",
+          "dijo",
+          "dijimos",
+          "dijisteis",
+          "dijeron"
+        ],
+        "imperfecto": [
+          "decía",
+          "decías",
+          "decía",
+          "decíamos",
+          "decíais",
+          "decían"
+        ],
+        "subjuntivo": [
+          "diga",
+          "digas",
+          "diga",
+          "digamos",
+          "digáis",
+          "digan"
+        ],
+        "futuro": [
+          "diré",
+          "dirás",
+          "dirá",
+          "diremos",
+          "diréis",
+          "dirán"
+        ],
+        "condicional": [
+          "diría",
+          "dirías",
+          "diría",
+          "diríamos",
+          "diríais",
+          "dirían"
+        ],
+        "subjuntivoImperfecto": [
+          "dijera",
+          "dijeras",
+          "dijera",
+          "dijéramos",
+          "dijerais",
+          "dijeran"
+        ],
+        "perfecto": [
+          "he dicho",
+          "has dicho",
+          "ha dicho",
+          "hemos dicho",
+          "habéis dicho",
+          "han dicho"
+        ],
+        "pluscuamperfecto": [
+          "había dicho",
+          "habías dicho",
+          "había dicho",
+          "habíamos dicho",
+          "habíais dicho",
+          "habían dicho"
+        ],
+        "futuroCompuesto": [
+          "habré dicho",
+          "habrás dicho",
+          "habrá dicho",
+          "habremos dicho",
+          "habréis dicho",
+          "habrán dicho"
+        ],
+        "condicionalCompuesto": [
+          "habría dicho",
+          "habrías dicho",
+          "habría dicho",
+          "habríamos dicho",
+          "habríais dicho",
+          "habrían dicho"
+        ],
+        "subjuntivoPerfecto": [
+          "haya dicho",
+          "hayas dicho",
+          "haya dicho",
+          "hayamos dicho",
+          "hayáis dicho",
+          "hayan dicho"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera dicho",
+          "hubieras dicho",
+          "hubiera dicho",
+          "hubiéramos dicho",
+          "hubierais dicho",
+          "hubieran dicho"
+        ]
+      }
+    },
+    {
+      "id": "VB039",
+      "es": "venir",
+      "it": "venire",
+      "regular": false,
+      "participio": "venido",
+      "gerundio": "viniendo",
+      "forms": {
+        "presente": [
+          "vengo",
+          "vienes",
+          "viene",
+          "venimos",
+          "venís",
+          "vienen"
+        ],
+        "indefinido": [
+          "vine",
+          "viniste",
+          "vino",
+          "vinimos",
+          "vinisteis",
+          "vinieron"
+        ],
+        "imperfecto": [
+          "venía",
+          "venías",
+          "venía",
+          "veníamos",
+          "veníais",
+          "venían"
+        ],
+        "subjuntivo": [
+          "venga",
+          "vengas",
+          "venga",
+          "vengamos",
+          "vengáis",
+          "vengan"
+        ],
+        "futuro": [
+          "vendré",
+          "vendrás",
+          "vendrá",
+          "vendremos",
+          "vendréis",
+          "vendrán"
+        ],
+        "condicional": [
+          "vendría",
+          "vendrías",
+          "vendría",
+          "vendríamos",
+          "vendríais",
+          "vendrían"
+        ],
+        "subjuntivoImperfecto": [
+          "viniera",
+          "vinieras",
+          "viniera",
+          "viniéramos",
+          "vinierais",
+          "vinieran"
+        ],
+        "perfecto": [
+          "he venido",
+          "has venido",
+          "ha venido",
+          "hemos venido",
+          "habéis venido",
+          "han venido"
+        ],
+        "pluscuamperfecto": [
+          "había venido",
+          "habías venido",
+          "había venido",
+          "habíamos venido",
+          "habíais venido",
+          "habían venido"
+        ],
+        "futuroCompuesto": [
+          "habré venido",
+          "habrás venido",
+          "habrá venido",
+          "habremos venido",
+          "habréis venido",
+          "habrán venido"
+        ],
+        "condicionalCompuesto": [
+          "habría venido",
+          "habrías venido",
+          "habría venido",
+          "habríamos venido",
+          "habríais venido",
+          "habrían venido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya venido",
+          "hayas venido",
+          "haya venido",
+          "hayamos venido",
+          "hayáis venido",
+          "hayan venido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera venido",
+          "hubieras venido",
+          "hubiera venido",
+          "hubiéramos venido",
+          "hubierais venido",
+          "hubieran venido"
+        ]
+      }
+    },
+    {
+      "id": "VB040",
+      "es": "poner",
+      "it": "mettere",
+      "regular": false,
+      "participio": "puesto",
+      "gerundio": "poniendo",
+      "forms": {
+        "presente": [
+          "pongo",
+          "pones",
+          "pone",
+          "ponemos",
+          "ponéis",
+          "ponen"
+        ],
+        "indefinido": [
+          "puse",
+          "pusiste",
+          "puso",
+          "pusimos",
+          "pusisteis",
+          "pusieron"
+        ],
+        "imperfecto": [
+          "ponía",
+          "ponías",
+          "ponía",
+          "poníamos",
+          "poníais",
+          "ponían"
+        ],
+        "subjuntivo": [
+          "ponga",
+          "pongas",
+          "ponga",
+          "pongamos",
+          "pongáis",
+          "pongan"
+        ],
+        "futuro": [
+          "pondré",
+          "pondrás",
+          "pondrá",
+          "pondremos",
+          "pondréis",
+          "pondrán"
+        ],
+        "condicional": [
+          "pondría",
+          "pondrías",
+          "pondría",
+          "pondríamos",
+          "pondríais",
+          "pondrían"
+        ],
+        "subjuntivoImperfecto": [
+          "pusiera",
+          "pusieras",
+          "pusiera",
+          "pusiéramos",
+          "pusierais",
+          "pusieran"
+        ],
+        "perfecto": [
+          "he puesto",
+          "has puesto",
+          "ha puesto",
+          "hemos puesto",
+          "habéis puesto",
+          "han puesto"
+        ],
+        "pluscuamperfecto": [
+          "había puesto",
+          "habías puesto",
+          "había puesto",
+          "habíamos puesto",
+          "habíais puesto",
+          "habían puesto"
+        ],
+        "futuroCompuesto": [
+          "habré puesto",
+          "habrás puesto",
+          "habrá puesto",
+          "habremos puesto",
+          "habréis puesto",
+          "habrán puesto"
+        ],
+        "condicionalCompuesto": [
+          "habría puesto",
+          "habrías puesto",
+          "habría puesto",
+          "habríamos puesto",
+          "habríais puesto",
+          "habrían puesto"
+        ],
+        "subjuntivoPerfecto": [
+          "haya puesto",
+          "hayas puesto",
+          "haya puesto",
+          "hayamos puesto",
+          "hayáis puesto",
+          "hayan puesto"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera puesto",
+          "hubieras puesto",
+          "hubiera puesto",
+          "hubiéramos puesto",
+          "hubierais puesto",
+          "hubieran puesto"
+        ]
+      }
+    },
+    {
+      "id": "VB041",
+      "es": "salir",
+      "it": "uscire",
+      "regular": false,
+      "participio": "salido",
+      "gerundio": "saliendo",
+      "forms": {
+        "presente": [
+          "salgo",
+          "sales",
+          "sale",
+          "salimos",
+          "salís",
+          "salen"
+        ],
+        "indefinido": [
+          "salí",
+          "saliste",
+          "salió",
+          "salimos",
+          "salisteis",
+          "salieron"
+        ],
+        "imperfecto": [
+          "salía",
+          "salías",
+          "salía",
+          "salíamos",
+          "salíais",
+          "salían"
+        ],
+        "subjuntivo": [
+          "salga",
+          "salgas",
+          "salga",
+          "salgamos",
+          "salgáis",
+          "salgan"
+        ],
+        "futuro": [
+          "saldré",
+          "saldrás",
+          "saldrá",
+          "saldremos",
+          "saldréis",
+          "saldrán"
+        ],
+        "condicional": [
+          "saldría",
+          "saldrías",
+          "saldría",
+          "saldríamos",
+          "saldríais",
+          "saldrían"
+        ],
+        "subjuntivoImperfecto": [
+          "saliera",
+          "salieras",
+          "saliera",
+          "saliéramos",
+          "salierais",
+          "salieran"
+        ],
+        "perfecto": [
+          "he salido",
+          "has salido",
+          "ha salido",
+          "hemos salido",
+          "habéis salido",
+          "han salido"
+        ],
+        "pluscuamperfecto": [
+          "había salido",
+          "habías salido",
+          "había salido",
+          "habíamos salido",
+          "habíais salido",
+          "habían salido"
+        ],
+        "futuroCompuesto": [
+          "habré salido",
+          "habrás salido",
+          "habrá salido",
+          "habremos salido",
+          "habréis salido",
+          "habrán salido"
+        ],
+        "condicionalCompuesto": [
+          "habría salido",
+          "habrías salido",
+          "habría salido",
+          "habríamos salido",
+          "habríais salido",
+          "habrían salido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya salido",
+          "hayas salido",
+          "haya salido",
+          "hayamos salido",
+          "hayáis salido",
+          "hayan salido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera salido",
+          "hubieras salido",
+          "hubiera salido",
+          "hubiéramos salido",
+          "hubierais salido",
+          "hubieran salido"
+        ]
+      }
+    },
+    {
+      "id": "VB042",
+      "es": "querer",
+      "it": "volere; voler bene",
+      "regular": false,
+      "participio": "querido",
+      "gerundio": "queriendo",
+      "forms": {
+        "presente": [
+          "quiero",
+          "quieres",
+          "quiere",
+          "queremos",
+          "queréis",
+          "quieren"
+        ],
+        "indefinido": [
+          "quise",
+          "quisiste",
+          "quiso",
+          "quisimos",
+          "quisisteis",
+          "quisieron"
+        ],
+        "imperfecto": [
+          "quería",
+          "querías",
+          "quería",
+          "queríamos",
+          "queríais",
+          "querían"
+        ],
+        "subjuntivo": [
+          "quiera",
+          "quieras",
+          "quiera",
+          "queramos",
+          "queráis",
+          "quieran"
+        ],
+        "futuro": [
+          "querré",
+          "querrás",
+          "querrá",
+          "querremos",
+          "querréis",
+          "querrán"
+        ],
+        "condicional": [
+          "querría",
+          "querrías",
+          "querría",
+          "querríamos",
+          "querríais",
+          "querrían"
+        ],
+        "subjuntivoImperfecto": [
+          "quisiera",
+          "quisieras",
+          "quisiera",
+          "quisiéramos",
+          "quisierais",
+          "quisieran"
+        ],
+        "perfecto": [
+          "he querido",
+          "has querido",
+          "ha querido",
+          "hemos querido",
+          "habéis querido",
+          "han querido"
+        ],
+        "pluscuamperfecto": [
+          "había querido",
+          "habías querido",
+          "había querido",
+          "habíamos querido",
+          "habíais querido",
+          "habían querido"
+        ],
+        "futuroCompuesto": [
+          "habré querido",
+          "habrás querido",
+          "habrá querido",
+          "habremos querido",
+          "habréis querido",
+          "habrán querido"
+        ],
+        "condicionalCompuesto": [
+          "habría querido",
+          "habrías querido",
+          "habría querido",
+          "habríamos querido",
+          "habríais querido",
+          "habrían querido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya querido",
+          "hayas querido",
+          "haya querido",
+          "hayamos querido",
+          "hayáis querido",
+          "hayan querido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera querido",
+          "hubieras querido",
+          "hubiera querido",
+          "hubiéramos querido",
+          "hubierais querido",
+          "hubieran querido"
+        ]
+      }
+    },
+    {
+      "id": "VB043",
+      "es": "saber",
+      "it": "sapere",
+      "regular": false,
+      "participio": "sabido",
+      "gerundio": "sabiendo",
+      "forms": {
+        "presente": [
+          "sé",
+          "sabes",
+          "sabe",
+          "sabemos",
+          "sabéis",
+          "saben"
+        ],
+        "indefinido": [
+          "supe",
+          "supiste",
+          "supo",
+          "supimos",
+          "supisteis",
+          "supieron"
+        ],
+        "imperfecto": [
+          "sabía",
+          "sabías",
+          "sabía",
+          "sabíamos",
+          "sabíais",
+          "sabían"
+        ],
+        "subjuntivo": [
+          "sepa",
+          "sepas",
+          "sepa",
+          "sepamos",
+          "sepáis",
+          "sepan"
+        ],
+        "futuro": [
+          "sabré",
+          "sabrás",
+          "sabrá",
+          "sabremos",
+          "sabréis",
+          "sabrán"
+        ],
+        "condicional": [
+          "sabría",
+          "sabrías",
+          "sabría",
+          "sabríamos",
+          "sabríais",
+          "sabrían"
+        ],
+        "subjuntivoImperfecto": [
+          "supiera",
+          "supieras",
+          "supiera",
+          "supiéramos",
+          "supierais",
+          "supieran"
+        ],
+        "perfecto": [
+          "he sabido",
+          "has sabido",
+          "ha sabido",
+          "hemos sabido",
+          "habéis sabido",
+          "han sabido"
+        ],
+        "pluscuamperfecto": [
+          "había sabido",
+          "habías sabido",
+          "había sabido",
+          "habíamos sabido",
+          "habíais sabido",
+          "habían sabido"
+        ],
+        "futuroCompuesto": [
+          "habré sabido",
+          "habrás sabido",
+          "habrá sabido",
+          "habremos sabido",
+          "habréis sabido",
+          "habrán sabido"
+        ],
+        "condicionalCompuesto": [
+          "habría sabido",
+          "habrías sabido",
+          "habría sabido",
+          "habríamos sabido",
+          "habríais sabido",
+          "habrían sabido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya sabido",
+          "hayas sabido",
+          "haya sabido",
+          "hayamos sabido",
+          "hayáis sabido",
+          "hayan sabido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera sabido",
+          "hubieras sabido",
+          "hubiera sabido",
+          "hubiéramos sabido",
+          "hubierais sabido",
+          "hubieran sabido"
+        ]
+      }
+    },
+    {
+      "id": "VB044",
+      "es": "dar",
+      "it": "dare",
+      "regular": false,
+      "participio": "dado",
+      "gerundio": "dando",
+      "forms": {
+        "presente": [
+          "doy",
+          "das",
+          "da",
+          "damos",
+          "dais",
+          "dan"
+        ],
+        "indefinido": [
+          "di",
+          "diste",
+          "dio",
+          "dimos",
+          "disteis",
+          "dieron"
+        ],
+        "imperfecto": [
+          "daba",
+          "dabas",
+          "daba",
+          "dábamos",
+          "dabais",
+          "daban"
+        ],
+        "subjuntivo": [
+          "dé",
+          "des",
+          "dé",
+          "demos",
+          "deis",
+          "den"
+        ],
+        "futuro": [
+          "daré",
+          "darás",
+          "dará",
+          "daremos",
+          "daréis",
+          "darán"
+        ],
+        "condicional": [
+          "daría",
+          "darías",
+          "daría",
+          "daríamos",
+          "daríais",
+          "darían"
+        ],
+        "subjuntivoImperfecto": [
+          "diera",
+          "dieras",
+          "diera",
+          "diéramos",
+          "dierais",
+          "dieran"
+        ],
+        "perfecto": [
+          "he dado",
+          "has dado",
+          "ha dado",
+          "hemos dado",
+          "habéis dado",
+          "han dado"
+        ],
+        "pluscuamperfecto": [
+          "había dado",
+          "habías dado",
+          "había dado",
+          "habíamos dado",
+          "habíais dado",
+          "habían dado"
+        ],
+        "futuroCompuesto": [
+          "habré dado",
+          "habrás dado",
+          "habrá dado",
+          "habremos dado",
+          "habréis dado",
+          "habrán dado"
+        ],
+        "condicionalCompuesto": [
+          "habría dado",
+          "habrías dado",
+          "habría dado",
+          "habríamos dado",
+          "habríais dado",
+          "habrían dado"
+        ],
+        "subjuntivoPerfecto": [
+          "haya dado",
+          "hayas dado",
+          "haya dado",
+          "hayamos dado",
+          "hayáis dado",
+          "hayan dado"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera dado",
+          "hubieras dado",
+          "hubiera dado",
+          "hubiéramos dado",
+          "hubierais dado",
+          "hubieran dado"
+        ]
+      }
+    },
+    {
+      "id": "VB045",
+      "es": "ver",
+      "it": "vedere",
+      "regular": false,
+      "participio": "visto",
+      "gerundio": "viendo",
+      "forms": {
+        "presente": [
+          "veo",
+          "ves",
+          "ve",
+          "vemos",
+          "veis",
+          "ven"
+        ],
+        "indefinido": [
+          "vi",
+          "viste",
+          "vio",
+          "vimos",
+          "visteis",
+          "vieron"
+        ],
+        "imperfecto": [
+          "veía",
+          "veías",
+          "veía",
+          "veíamos",
+          "veíais",
+          "veían"
+        ],
+        "subjuntivo": [
+          "vea",
+          "veas",
+          "vea",
+          "veamos",
+          "veáis",
+          "vean"
+        ],
+        "futuro": [
+          "veré",
+          "verás",
+          "verá",
+          "veremos",
+          "veréis",
+          "verán"
+        ],
+        "condicional": [
+          "vería",
+          "verías",
+          "vería",
+          "veríamos",
+          "veríais",
+          "verían"
+        ],
+        "subjuntivoImperfecto": [
+          "viera",
+          "vieras",
+          "viera",
+          "viéramos",
+          "vierais",
+          "vieran"
+        ],
+        "perfecto": [
+          "he visto",
+          "has visto",
+          "ha visto",
+          "hemos visto",
+          "habéis visto",
+          "han visto"
+        ],
+        "pluscuamperfecto": [
+          "había visto",
+          "habías visto",
+          "había visto",
+          "habíamos visto",
+          "habíais visto",
+          "habían visto"
+        ],
+        "futuroCompuesto": [
+          "habré visto",
+          "habrás visto",
+          "habrá visto",
+          "habremos visto",
+          "habréis visto",
+          "habrán visto"
+        ],
+        "condicionalCompuesto": [
+          "habría visto",
+          "habrías visto",
+          "habría visto",
+          "habríamos visto",
+          "habríais visto",
+          "habrían visto"
+        ],
+        "subjuntivoPerfecto": [
+          "haya visto",
+          "hayas visto",
+          "haya visto",
+          "hayamos visto",
+          "hayáis visto",
+          "hayan visto"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera visto",
+          "hubieras visto",
+          "hubiera visto",
+          "hubiéramos visto",
+          "hubierais visto",
+          "hubieran visto"
+        ]
+      }
+    },
+    {
+      "id": "VB046",
+      "es": "traer",
+      "it": "portare",
+      "regular": false,
+      "participio": "traído",
+      "gerundio": "trayendo",
+      "forms": {
+        "presente": [
+          "traigo",
+          "traes",
+          "trae",
+          "traemos",
+          "traéis",
+          "traen"
+        ],
+        "indefinido": [
+          "traje",
+          "trajiste",
+          "trajo",
+          "trajimos",
+          "trajisteis",
+          "trajeron"
+        ],
+        "imperfecto": [
+          "traía",
+          "traías",
+          "traía",
+          "traíamos",
+          "traíais",
+          "traían"
+        ],
+        "subjuntivo": [
+          "traiga",
+          "traigas",
+          "traiga",
+          "traigamos",
+          "traigáis",
+          "traigan"
+        ],
+        "futuro": [
+          "traeré",
+          "traerás",
+          "traerá",
+          "traeremos",
+          "traeréis",
+          "traerán"
+        ],
+        "condicional": [
+          "traería",
+          "traerías",
+          "traería",
+          "traeríamos",
+          "traeríais",
+          "traerían"
+        ],
+        "subjuntivoImperfecto": [
+          "trajera",
+          "trajeras",
+          "trajera",
+          "trajéramos",
+          "trajerais",
+          "trajeran"
+        ],
+        "perfecto": [
+          "he traído",
+          "has traído",
+          "ha traído",
+          "hemos traído",
+          "habéis traído",
+          "han traído"
+        ],
+        "pluscuamperfecto": [
+          "había traído",
+          "habías traído",
+          "había traído",
+          "habíamos traído",
+          "habíais traído",
+          "habían traído"
+        ],
+        "futuroCompuesto": [
+          "habré traído",
+          "habrás traído",
+          "habrá traído",
+          "habremos traído",
+          "habréis traído",
+          "habrán traído"
+        ],
+        "condicionalCompuesto": [
+          "habría traído",
+          "habrías traído",
+          "habría traído",
+          "habríamos traído",
+          "habríais traído",
+          "habrían traído"
+        ],
+        "subjuntivoPerfecto": [
+          "haya traído",
+          "hayas traído",
+          "haya traído",
+          "hayamos traído",
+          "hayáis traído",
+          "hayan traído"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera traído",
+          "hubieras traído",
+          "hubiera traído",
+          "hubiéramos traído",
+          "hubierais traído",
+          "hubieran traído"
+        ]
+      }
+    },
+    {
+      "id": "VB047",
+      "es": "oír",
+      "it": "udire",
+      "regular": false,
+      "participio": "oído",
+      "gerundio": "oyendo",
+      "forms": {
+        "presente": [
+          "oigo",
+          "oyes",
+          "oye",
+          "oímos",
+          "oís",
+          "oyen"
+        ],
+        "indefinido": [
+          "oí",
+          "oíste",
+          "oyó",
+          "oímos",
+          "oísteis",
+          "oyeron"
+        ],
+        "imperfecto": [
+          "oía",
+          "oías",
+          "oía",
+          "oíamos",
+          "oíais",
+          "oían"
+        ],
+        "subjuntivo": [
+          "oiga",
+          "oigas",
+          "oiga",
+          "oigamos",
+          "oigáis",
+          "oigan"
+        ],
+        "futuro": [
+          "oíré",
+          "oírás",
+          "oírá",
+          "oíremos",
+          "oíréis",
+          "oírán"
+        ],
+        "condicional": [
+          "oíría",
+          "oírías",
+          "oíría",
+          "oíríamos",
+          "oíríais",
+          "oírían"
+        ],
+        "subjuntivoImperfecto": [
+          "oyera",
+          "oyeras",
+          "oyera",
+          "oyéramos",
+          "oyerais",
+          "oyeran"
+        ],
+        "perfecto": [
+          "he oído",
+          "has oído",
+          "ha oído",
+          "hemos oído",
+          "habéis oído",
+          "han oído"
+        ],
+        "pluscuamperfecto": [
+          "había oído",
+          "habías oído",
+          "había oído",
+          "habíamos oído",
+          "habíais oído",
+          "habían oído"
+        ],
+        "futuroCompuesto": [
+          "habré oído",
+          "habrás oído",
+          "habrá oído",
+          "habremos oído",
+          "habréis oído",
+          "habrán oído"
+        ],
+        "condicionalCompuesto": [
+          "habría oído",
+          "habrías oído",
+          "habría oído",
+          "habríamos oído",
+          "habríais oído",
+          "habrían oído"
+        ],
+        "subjuntivoPerfecto": [
+          "haya oído",
+          "hayas oído",
+          "haya oído",
+          "hayamos oído",
+          "hayáis oído",
+          "hayan oído"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera oído",
+          "hubieras oído",
+          "hubiera oído",
+          "hubiéramos oído",
+          "hubierais oído",
+          "hubieran oído"
+        ]
+      }
+    },
+    {
+      "id": "VB048",
+      "es": "dormir",
+      "it": "dormire",
+      "regular": false,
+      "participio": "dormido",
+      "gerundio": "durmiendo",
+      "forms": {
+        "presente": [
+          "duermo",
+          "duermes",
+          "duerme",
+          "dormimos",
+          "dormís",
+          "duermen"
+        ],
+        "indefinido": [
+          "dormí",
+          "dormiste",
+          "durmió",
+          "dormimos",
+          "dormisteis",
+          "durmieron"
+        ],
+        "imperfecto": [
+          "dormía",
+          "dormías",
+          "dormía",
+          "dormíamos",
+          "dormíais",
+          "dormían"
+        ],
+        "subjuntivo": [
+          "duerma",
+          "duermas",
+          "duerma",
+          "durmamos",
+          "durmáis",
+          "duerman"
+        ],
+        "futuro": [
+          "dormiré",
+          "dormirás",
+          "dormirá",
+          "dormiremos",
+          "dormiréis",
+          "dormirán"
+        ],
+        "condicional": [
+          "dormiría",
+          "dormirías",
+          "dormiría",
+          "dormiríamos",
+          "dormiríais",
+          "dormirían"
+        ],
+        "subjuntivoImperfecto": [
+          "durmiera",
+          "durmieras",
+          "durmiera",
+          "durmiéramos",
+          "durmierais",
+          "durmieran"
+        ],
+        "perfecto": [
+          "he dormido",
+          "has dormido",
+          "ha dormido",
+          "hemos dormido",
+          "habéis dormido",
+          "han dormido"
+        ],
+        "pluscuamperfecto": [
+          "había dormido",
+          "habías dormido",
+          "había dormido",
+          "habíamos dormido",
+          "habíais dormido",
+          "habían dormido"
+        ],
+        "futuroCompuesto": [
+          "habré dormido",
+          "habrás dormido",
+          "habrá dormido",
+          "habremos dormido",
+          "habréis dormido",
+          "habrán dormido"
+        ],
+        "condicionalCompuesto": [
+          "habría dormido",
+          "habrías dormido",
+          "habría dormido",
+          "habríamos dormido",
+          "habríais dormido",
+          "habrían dormido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya dormido",
+          "hayas dormido",
+          "haya dormido",
+          "hayamos dormido",
+          "hayáis dormido",
+          "hayan dormido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera dormido",
+          "hubieras dormido",
+          "hubiera dormido",
+          "hubiéramos dormido",
+          "hubierais dormido",
+          "hubieran dormido"
+        ]
+      }
+    },
+    {
+      "id": "VB049",
+      "es": "pedir",
+      "it": "chiedere",
+      "regular": false,
+      "participio": "pedido",
+      "gerundio": "pidiendo",
+      "forms": {
+        "presente": [
+          "pido",
+          "pides",
+          "pide",
+          "pedimos",
+          "pedís",
+          "piden"
+        ],
+        "indefinido": [
+          "pedí",
+          "pediste",
+          "pidió",
+          "pedimos",
+          "pedisteis",
+          "pidieron"
+        ],
+        "imperfecto": [
+          "pedía",
+          "pedías",
+          "pedía",
+          "pedíamos",
+          "pedíais",
+          "pedían"
+        ],
+        "subjuntivo": [
+          "pida",
+          "pidas",
+          "pida",
+          "pidamos",
+          "pidáis",
+          "pidan"
+        ],
+        "futuro": [
+          "pediré",
+          "pedirás",
+          "pedirá",
+          "pediremos",
+          "pediréis",
+          "pedirán"
+        ],
+        "condicional": [
+          "pediría",
+          "pedirías",
+          "pediría",
+          "pediríamos",
+          "pediríais",
+          "pedirían"
+        ],
+        "subjuntivoImperfecto": [
+          "pidiera",
+          "pidieras",
+          "pidiera",
+          "pidiéramos",
+          "pidierais",
+          "pidieran"
+        ],
+        "perfecto": [
+          "he pedido",
+          "has pedido",
+          "ha pedido",
+          "hemos pedido",
+          "habéis pedido",
+          "han pedido"
+        ],
+        "pluscuamperfecto": [
+          "había pedido",
+          "habías pedido",
+          "había pedido",
+          "habíamos pedido",
+          "habíais pedido",
+          "habían pedido"
+        ],
+        "futuroCompuesto": [
+          "habré pedido",
+          "habrás pedido",
+          "habrá pedido",
+          "habremos pedido",
+          "habréis pedido",
+          "habrán pedido"
+        ],
+        "condicionalCompuesto": [
+          "habría pedido",
+          "habrías pedido",
+          "habría pedido",
+          "habríamos pedido",
+          "habríais pedido",
+          "habrían pedido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya pedido",
+          "hayas pedido",
+          "haya pedido",
+          "hayamos pedido",
+          "hayáis pedido",
+          "hayan pedido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera pedido",
+          "hubieras pedido",
+          "hubiera pedido",
+          "hubiéramos pedido",
+          "hubierais pedido",
+          "hubieran pedido"
+        ]
+      }
+    },
+    {
+      "id": "VB050",
+      "es": "sentir",
+      "it": "sentire; dispiacersi",
+      "regular": false,
+      "participio": "sentido",
+      "gerundio": "sintiendo",
+      "forms": {
+        "presente": [
+          "siento",
+          "sientes",
+          "siente",
+          "sentimos",
+          "sentís",
+          "sienten"
+        ],
+        "indefinido": [
+          "sentí",
+          "sentiste",
+          "sintió",
+          "sentimos",
+          "sentisteis",
+          "sintieron"
+        ],
+        "imperfecto": [
+          "sentía",
+          "sentías",
+          "sentía",
+          "sentíamos",
+          "sentíais",
+          "sentían"
+        ],
+        "subjuntivo": [
+          "sienta",
+          "sientas",
+          "sienta",
+          "sintamos",
+          "sintáis",
+          "sientan"
+        ],
+        "futuro": [
+          "sentiré",
+          "sentirás",
+          "sentirá",
+          "sentiremos",
+          "sentiréis",
+          "sentirán"
+        ],
+        "condicional": [
+          "sentiría",
+          "sentirías",
+          "sentiría",
+          "sentiríamos",
+          "sentiríais",
+          "sentirían"
+        ],
+        "subjuntivoImperfecto": [
+          "sintiera",
+          "sintieras",
+          "sintiera",
+          "sintiéramos",
+          "sintierais",
+          "sintieran"
+        ],
+        "perfecto": [
+          "he sentido",
+          "has sentido",
+          "ha sentido",
+          "hemos sentido",
+          "habéis sentido",
+          "han sentido"
+        ],
+        "pluscuamperfecto": [
+          "había sentido",
+          "habías sentido",
+          "había sentido",
+          "habíamos sentido",
+          "habíais sentido",
+          "habían sentido"
+        ],
+        "futuroCompuesto": [
+          "habré sentido",
+          "habrás sentido",
+          "habrá sentido",
+          "habremos sentido",
+          "habréis sentido",
+          "habrán sentido"
+        ],
+        "condicionalCompuesto": [
+          "habría sentido",
+          "habrías sentido",
+          "habría sentido",
+          "habríamos sentido",
+          "habríais sentido",
+          "habrían sentido"
+        ],
+        "subjuntivoPerfecto": [
+          "haya sentido",
+          "hayas sentido",
+          "haya sentido",
+          "hayamos sentido",
+          "hayáis sentido",
+          "hayan sentido"
+        ],
+        "subjuntivoPluscuamperfecto": [
+          "hubiera sentido",
+          "hubieras sentido",
+          "hubiera sentido",
+          "hubiéramos sentido",
+          "hubierais sentido",
+          "hubieran sentido"
+        ]
+      }
     }
   ]
 }
