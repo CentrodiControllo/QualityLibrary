@@ -1,0 +1,242 @@
+[
+  {
+    "id": "C01",
+    "week": 1,
+    "title": "Una nueva oportunidad",
+    "level": "A2",
+    "es": "Pablo trabaja en una fábrica desde hace veinte años. Cada mañana se levanta temprano y toma un café antes de salir. Hoy su jefe, Elena, lo espera junto a la puerta. Le ofrece un puesto en calidad. Pablo está nervioso, pero acepta. En su nueva mesa encuentra una carpeta gris con el número 47. Dentro hay un plano antiguo y una nota: «No tires este documento». ¿Quién lo ha dejado allí?\n\nPablo mira por la ventana. Desde allí puede ver la línea donde trabaja habitualmente. —¿Por qué yo? —pregunta. Elena sonríe. —Conoces bien el proceso y sabes escuchar a tus compañeros. Ahora necesitas aprender a analizar los datos. Pablo piensa en todo lo que todavía no sabe. Abre un cuaderno y escribe tres objetivos para su primera semana. Después vuelve a mirar la carpeta gris. No quiere perder ningún detalle. Decide guardarla en un cajón hasta que pueda preguntar por ella.",
+    "it": "Pablo lavora in una fabbrica da vent’anni. Ogni mattina si alza presto e prende un caffè prima di uscire. Oggi la sua responsabile Elena lo aspetta vicino alla porta. Gli offre un posto in qualità. Pablo è nervoso, ma accetta. Sulla nuova scrivania trova una cartella grigia con il numero 47. Dentro c’è un vecchio disegno e una nota: «Non buttare questo documento». Chi l’ha lasciato lì?\n\nPablo guarda dalla finestra. Da lì può vedere la linea dove lavora abitualmente. —Perché io? —chiede. Elena sorride. —Conosci bene il processo e sai ascoltare i colleghi. Ora devi imparare ad analizzare i dati. Pablo pensa a tutto ciò che ancora non sa. Apre un quaderno e scrive tre obiettivi per la prima settimana. Poi torna a guardare la cartella grigia. Non vuole perdere nessun dettaglio. Decide di conservarla in un cassetto finché non potrà chiedere informazioni al riguardo.",
+    "glossaryIds": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V006",
+      "V007",
+      "V008",
+      "V009",
+      "V010"
+    ]
+  },
+  {
+    "id": "C02",
+    "week": 2,
+    "title": "El compañero desconocido",
+    "level": "A2",
+    "es": "Esta semana Pablo ha conocido a Lucía, una ingeniera de calidad. Ella ha visto el plano 47 antes, pero no recuerda dónde. Los dos han abierto el archivo digital y han encontrado una fotografía de una máquina antigua. Hoy también han hablado con Andrés, un técnico de mantenimiento. Andrés se ha quedado callado al ver la foto. Antes de irse, les ha dicho que busquen una caja azul en el almacén.\n\n—¿Has trabajado alguna vez con esa máquina? —le pregunta Pablo a Lucía. —No, pero he encontrado varios informes antiguos. Algunos no tienen fecha. Esta mañana hemos revisado dos de ellos y todavía no hemos entendido su relación con el plano. Pablo anota las preguntas pendientes. No quiere sacar conclusiones sin pruebas. Antes de terminar la jornada, los dos acuerdan buscar juntos la caja. Lucía le recuerda que deben pedir permiso para entrar en el almacén. Pablo llama al responsable y consigue autorización para el día siguiente.",
+    "it": "Questa settimana Pablo ha conosciuto Lucía, un’ingegnera della qualità. Lei ha già visto il disegno 47, ma non ricorda dove. I due hanno aperto l’archivio digitale e hanno trovato una foto di una vecchia macchina. Oggi hanno anche parlato con Andrés, un tecnico della manutenzione. Andrés è rimasto in silenzio vedendo la foto. Prima di andarsene ha detto loro di cercare una scatola blu nel magazzino.\n\n—Hai mai lavorato con quella macchina? —chiede Pablo a Lucía. —No, ma ho trovato diversi rapporti vecchi. Alcuni non hanno una data. Stamattina ne abbiamo esaminati due e non abbiamo ancora capito il loro legame con il disegno. Pablo annota le domande ancora aperte. Non vuole trarre conclusioni senza prove. Prima di finire la giornata, i due decidono di cercare insieme la scatola. Lucía gli ricorda che devono chiedere il permesso di entrare in magazzino. Pablo chiama il responsabile e ottiene l'autorizzazione per il giorno seguente.",
+    "glossaryIds": [
+      "V011",
+      "V012",
+      "V013",
+      "V014",
+      "V015",
+      "V016",
+      "V017",
+      "V018",
+      "V019",
+      "V020"
+    ]
+  },
+  {
+    "id": "C03",
+    "week": 3,
+    "title": "Una máquina que no funciona",
+    "level": "A2",
+    "es": "Ayer Pablo y Lucía fueron al almacén. Encontraron la caja azul detrás de unas estanterías. Dentro había una llave y un billete de tren de 2012. De repente, una alarma sonó en el taller. Pablo corrió hacia la línea y vio que una máquina dejó de funcionar. Andrés llegó unos minutos después y reparó el sensor. Cuando Pablo volvió al almacén, la caja ya no estaba. Lucía le mostró una foto que tomó antes de salir.\n\nPablo examinó la fotografía con atención. En una esquina del billete se distinguía una pequeña mancha. —Menos mal que hiciste la foto —dijo. Lucía le preguntó si alguien más había entrado en el almacén. Pablo no lo sabía. Los dos hablaron con el encargado, que les explicó que varios trabajadores habían pasado por allí durante la mañana. No encontraron ninguna respuesta definitiva. Antes de regresar a su despacho, Pablo escribió la hora aproximada de cada acontecimiento. Comprendió que recordar los hechos no era suficiente: también necesitaba documentarlos.",
+    "it": "Ieri Pablo e Lucía andarono in magazzino. Trovarono la scatola blu dietro alcuni scaffali. Dentro c’erano una chiave e un biglietto ferroviario del 2012. All’improvviso suonò un allarme in officina. Pablo corse verso la linea e vide che una macchina smise di funzionare. Andrés arrivò qualche minuto dopo e riparò il sensore. Quando Pablo tornò in magazzino, la scatola non c’era più. Lucía gli mostrò una foto scattata prima di uscire.\n\nPablo esaminò attentamente la fotografia. In un angolo del biglietto si distingueva una piccola macchia. —Meno male che hai scattato la foto —disse. Lucía gli chiese se qualcun altro fosse entrato in magazzino. Pablo non lo sapeva. I due parlarono con il responsabile, che spiegò loro che diversi lavoratori erano passati di lì durante la mattinata. Non trovarono nessuna risposta definitiva. Prima di tornare in ufficio, Pablo scrisse l'ora approssimativa di ogni avvenimento. Capì che ricordare i fatti non bastava: doveva anche documentarli.",
+    "glossaryIds": [
+      "V021",
+      "V022",
+      "V023",
+      "V024",
+      "V025",
+      "V026",
+      "V027",
+      "V028",
+      "V029",
+      "V030"
+    ]
+  },
+  {
+    "id": "C04",
+    "week": 4,
+    "title": "El mensaje inesperado",
+    "level": "A2",
+    "es": "Cuando Andrés era joven, trabajaba en la misma fábrica con un ingeniero llamado Mateo. La empresa fabricaba una máquina especial y todos guardaban los documentos en papel. Mateo siempre llevaba una libreta roja. Mientras Pablo leía la historia en un informe antiguo, recibió un mensaje de un número desconocido: «La llave abre algo más que una puerta». Lucía pensaba que era una broma, pero Pablo reconoció el número del billete en la fotografía.",
+    "it": "Quando Andrés era giovane lavorava nella stessa fabbrica con un ingegnere di nome Mateo. L’azienda fabbricava una macchina speciale e tutti conservavano i documenti su carta. Mateo portava sempre un taccuino rosso. Mentre Pablo leggeva la storia in un vecchio rapporto ricevette un messaggio da un numero sconosciuto: «La chiave apre più di una porta». Lucía pensava fosse uno scherzo, ma Pablo riconobbe il numero del biglietto nella foto.",
+    "glossaryIds": [
+      "V031",
+      "V032",
+      "V033",
+      "V034",
+      "V035",
+      "V036",
+      "V037",
+      "V038",
+      "V039",
+      "V040"
+    ]
+  },
+  {
+    "id": "C05",
+    "week": 5,
+    "title": "El plano desaparecido",
+    "level": "A2-B1",
+    "es": "Pablo estaba revisando las medidas del plano cuando Elena entró en la oficina. Le pidió el documento para una reunión. Sin embargo, la carpeta estaba vacía. Pablo había dejado el plano sobre la mesa antes de comer. Mientras buscaban entre los papeles, Lucía encontró una copia debajo de la impresora. Por fin pudieron comparar las dos fotografías: una mostraba un número de serie diferente. Alguien había cambiado el plano original.",
+    "it": "Pablo stava verificando le misure del disegno quando Elena entrò in ufficio. Gli chiese il documento per una riunione. Tuttavia la cartella era vuota. Pablo aveva lasciato il disegno sul tavolo prima di mangiare. Mentre cercavano tra le carte Lucía trovò una copia sotto la stampante. Finalmente poterono confrontare le due foto: una mostrava un numero di serie diverso. Qualcuno aveva cambiato il disegno originale.",
+    "glossaryIds": [
+      "V041",
+      "V042",
+      "V043",
+      "V044",
+      "V045",
+      "V046",
+      "V047",
+      "V048",
+      "V049",
+      "V050"
+    ]
+  },
+  {
+    "id": "C06",
+    "week": 6,
+    "title": "Lo que había ocurrido",
+    "level": "A2-B1",
+    "es": "Andrés decidió contar la verdad. En 2012, Mateo había diseñado un sistema para evitar un defecto de montaje. Antes de que la dirección aprobara el proyecto, alguien había sustituido el plano. La máquina falló durante una prueba y el proyecto quedó suspendido. Mateo había guardado una copia en Madrid, donde vivía su hermana. Andrés conservaba la llave de un armario de la antigua oficina. Pablo entendió entonces por qué el número de serie no coincidía.",
+    "it": "Andrés decise di raccontare la verità. Nel 2012 Mateo aveva progettato un sistema per evitare un difetto di montaggio. Prima che la direzione approvasse il progetto qualcuno aveva sostituito il disegno. La macchina si guastò durante una prova e il progetto fu sospeso. Mateo aveva conservato una copia a Madrid, dove viveva sua sorella. Andrés conservava la chiave di un armadio del vecchio ufficio. Pablo capì allora perché il numero di serie non coincideva.",
+    "glossaryIds": [
+      "V051",
+      "V052",
+      "V053",
+      "V054",
+      "V055",
+      "V056",
+      "V057",
+      "V058",
+      "V059",
+      "V060"
+    ]
+  },
+  {
+    "id": "C07",
+    "week": 7,
+    "title": "Un viaje a Madrid",
+    "level": "A2-B1",
+    "es": "El próximo lunes Pablo viajará a Madrid con Lucía. Antes de salir, habrán preparado todas las fotografías y los informes. Elena les dará permiso para consultar el archivo de la antigua oficina. La hermana de Mateo, Clara, los esperará en la estación. Pablo cree que podrán resolver el misterio, aunque todavía faltan muchas respuestas. Durante el viaje hablarán también de sus planes personales. Al llegar, encontrarán una sorpresa: Clara lleva la libreta roja de Mateo.",
+    "it": "Lunedì prossimo Pablo viaggerà a Madrid con Lucía. Prima di partire avranno preparato tutte le foto e i rapporti. Elena darà loro il permesso di consultare l’archivio del vecchio ufficio. La sorella di Mateo, Clara, li aspetterà alla stazione. Pablo crede che potranno risolvere il mistero, anche se mancano ancora molte risposte. Durante il viaggio parleranno anche dei loro progetti personali. All’arrivo troveranno una sorpresa: Clara porta il taccuino rosso di Mateo.",
+    "glossaryIds": [
+      "V061",
+      "V062",
+      "V063",
+      "V064",
+      "V065",
+      "V066",
+      "V067",
+      "V068",
+      "V069",
+      "V070"
+    ]
+  },
+  {
+    "id": "C08",
+    "week": 8,
+    "title": "Una decisión difícil",
+    "level": "A2-B1",
+    "es": "Clara explicó que su hermano nunca quiso acusar a nadie sin pruebas. «Yo revisaría la libreta antes de hablar con la dirección», aconsejó. Pablo habría preferido volver directamente a la fábrica, pero Lucía propuso visitar la antigua oficina. Allí encontraron un armario cerrado. La llave encajó perfectamente. Dentro había una carta de Mateo: el cambio del plano no fue intencionado, sino el resultado de un error en la gestión de documentos. ¿Por qué nadie había corregido aquel error?",
+    "it": "Clara spiegò che suo fratello non volle mai accusare nessuno senza prove. «Io controllerei il taccuino prima di parlare con la direzione», consigliò. Pablo avrebbe preferito tornare direttamente in fabbrica, ma Lucía propose di visitare il vecchio ufficio. Lì trovarono un armadio chiuso. La chiave entrò perfettamente. Dentro c’era una lettera di Mateo: il cambio del disegno non fu intenzionale, ma il risultato di un errore nella gestione dei documenti. Perché nessuno aveva corretto quell’errore?",
+    "glossaryIds": [
+      "V071",
+      "V072",
+      "V073",
+      "V074",
+      "V075",
+      "V076",
+      "V077",
+      "V078",
+      "V079",
+      "V080"
+    ]
+  },
+  {
+    "id": "C09",
+    "week": 9,
+    "title": "No creo que sea una casualidad",
+    "level": "B1/B1+",
+    "es": "De vuelta en la fábrica, Lucía pide que Elena convoque una reunión. No cree que el problema sea una casualidad: varios documentos tienen versiones diferentes. Pablo quiere que todos puedan consultar la versión correcta. Es necesario que mantenimiento y calidad trabajen juntos. Andrés teme que lo culpen por lo ocurrido, pero Elena le asegura que buscan mejorar el proceso, no castigar a nadie. Antes de la reunión reciben otro mensaje: «Revisad la fecha de aprobación».",
+    "it": "Tornati in fabbrica Lucía chiede che Elena convochi una riunione. Non crede che il problema sia una coincidenza: vari documenti hanno versioni diverse. Pablo vuole che tutti possano consultare la versione corretta. È necessario che manutenzione e qualità lavorino insieme. Andrés teme che lo incolpino per l’accaduto, ma Elena gli assicura che cercano di migliorare il processo, non punire nessuno. Prima della riunione ricevono un altro messaggio: «Controllate la data di approvazione».",
+    "glossaryIds": [
+      "V081",
+      "V082",
+      "V083",
+      "V084",
+      "V085",
+      "V086",
+      "V087",
+      "V088",
+      "V089",
+      "V090"
+    ]
+  },
+  {
+    "id": "C10",
+    "week": 10,
+    "title": "Una conversación secreta",
+    "level": "B1/B1+",
+    "es": "Elena se alegra de que Pablo y Lucía hayan encontrado la carta. Les pidió que revisaran los registros antes de presentar conclusiones. Durante la pausa, Andrés confesó que él había enviado los mensajes. Quería que alguien investigara el antiguo error, pero temía perder su trabajo. Pablo duda que Andrés haya actuado con mala intención. Lucía propone que documenten los hechos y que expliquen cómo evitar que el problema vuelva a ocurrir.",
+    "it": "Elena è contenta che Pablo e Lucía abbiano trovato la lettera. Chiese loro di controllare i registri prima di presentare conclusioni. Durante la pausa Andrés confessò di aver inviato i messaggi. Voleva che qualcuno indagasse sul vecchio errore, ma temeva di perdere il lavoro. Pablo dubita che Andrés abbia agito con cattive intenzioni. Lucía propone di documentare i fatti e spiegare come evitare che il problema si ripeta.",
+    "glossaryIds": [
+      "V091",
+      "V092",
+      "V093",
+      "V094",
+      "V095",
+      "V096",
+      "V097",
+      "V098",
+      "V099",
+      "V100"
+    ]
+  },
+  {
+    "id": "C11",
+    "week": 11,
+    "title": "Si lo hubiera sabido antes…",
+    "level": "B1/B1+",
+    "es": "Si la empresa hubiera controlado las versiones de los planos en 2012, el error no habría llegado a producción. Pablo prepara una propuesta: si cada documento tuviera un responsable, sería más fácil detectar cambios. Lucía añade que, si implantan un registro digital, podrán comprobar quién aprueba cada versión. Elena acepta probar el sistema. Andrés se siente aliviado. Si hubiera hablado antes, quizá habrían resuelto el misterio hace años. Pero todavía queda una pregunta: ¿dónde está Mateo?",
+    "it": "Se l’azienda avesse controllato le versioni dei disegni nel 2012, l’errore non sarebbe arrivato in produzione. Pablo prepara una proposta: se ogni documento avesse un responsabile, sarebbe più facile rilevare modifiche. Lucía aggiunge che, se introducono un registro digitale, potranno verificare chi approva ogni versione. Elena accetta di provare il sistema. Andrés si sente sollevato. Se avesse parlato prima, forse avrebbero risolto il mistero anni fa. Ma rimane ancora una domanda: dov’è Mateo?",
+    "glossaryIds": [
+      "V101",
+      "V102",
+      "V103",
+      "V104",
+      "V105",
+      "V106",
+      "V107",
+      "V108",
+      "V109",
+      "V110"
+    ]
+  },
+  {
+    "id": "C12",
+    "week": 12,
+    "title": "La verdad del plano 47",
+    "level": "B1/B1+",
+    "es": "El día de la presentación, Clara llega acompañada de un hombre mayor. Es Mateo. Ha vuelto para conocer el nuevo sistema de control documental. Explica que, después del incidente, había decidido abandonar la empresa, pero nunca dejó de pensar en su proyecto. Pablo presenta los resultados de la prueba piloto: ahora todos consultan la misma versión. Aunque quedan mejoras pendientes, Elena está satisfecha. Mateo entrega la libreta roja a Pablo. «Espero que sigáis haciendo preguntas», dice. Pablo sonríe: el secreto del plano 47 no era un delito, sino una oportunidad para aprender de los errores.",
+    "it": "Il giorno della presentazione Clara arriva accompagnata da un uomo anziano. È Mateo. È tornato per conoscere il nuovo sistema di controllo documentale. Spiega che, dopo l’incidente, aveva deciso di lasciare l’azienda, ma non smise mai di pensare al suo progetto. Pablo presenta i risultati della prova pilota: ora tutti consultano la stessa versione. Anche se restano miglioramenti da fare, Elena è soddisfatta. Mateo consegna il taccuino rosso a Pablo. «Spero che continuiate a fare domande», dice. Pablo sorride: il segreto del disegno 47 non era un reato, ma un’opportunità per imparare dagli errori.",
+    "glossaryIds": [
+      "V111",
+      "V112",
+      "V113",
+      "V114",
+      "V115",
+      "V116",
+      "V117",
+      "V118",
+      "V119",
+      "V120"
+    ]
+  }
+]
