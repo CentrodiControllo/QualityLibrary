@@ -2206,5 +2206,485 @@
     "exampleEs": "Conecta el dispositivo.",
     "exampleIt": "Collega il dispositivo.",
     "week": 12
+  },
+  {
+    "id": "V301",
+    "es": "afición",
+    "it": "passione; hobby",
+    "exampleEs": "La lectura es mi afición favorita.",
+    "exampleIt": "La lettura è il mio hobby preferito.",
+    "week": 3
+  },
+  {
+    "id": "V302",
+    "es": "ocio",
+    "it": "tempo libero",
+    "exampleEs": "Tenemos poco tiempo de ocio.",
+    "exampleIt": "Abbiamo poco tempo libero.",
+    "week": 3
+  },
+  {
+    "id": "V303",
+    "es": "senderismo",
+    "it": "escursionismo",
+    "exampleEs": "Practicamos senderismo los domingos.",
+    "exampleIt": "Facciamo escursioni la domenica.",
+    "week": 3
+  },
+  {
+    "id": "V304",
+    "es": "paseo",
+    "it": "passeggiata",
+    "exampleEs": "Damos un paseo por el parque.",
+    "exampleIt": "Facciamo una passeggiata nel parco.",
+    "week": 3
+  },
+  {
+    "id": "V305",
+    "es": "entrenamiento",
+    "it": "allenamento",
+    "exampleEs": "El entrenamiento dura una hora.",
+    "exampleIt": "L'allenamento dura un'ora.",
+    "week": 3
+  },
+  {
+    "id": "V306",
+    "es": "gimnasio",
+    "it": "palestra",
+    "exampleEs": "Voy al gimnasio tres veces por semana.",
+    "exampleIt": "Vado in palestra tre volte alla settimana.",
+    "week": 3
+  },
+  {
+    "id": "V307",
+    "es": "estiramiento",
+    "it": "allungamento",
+    "exampleEs": "Hago estiramientos después de correr.",
+    "exampleIt": "Faccio stretching dopo aver corso.",
+    "week": 4
+  },
+  {
+    "id": "V308",
+    "es": "competición",
+    "it": "competizione",
+    "exampleEs": "Participó en una competición.",
+    "exampleIt": "Ha partecipato a una competizione.",
+    "week": 4
+  },
+  {
+    "id": "V309",
+    "es": "equipo",
+    "it": "squadra; attrezzatura",
+    "exampleEs": "Nuestro equipo ganó el partido.",
+    "exampleIt": "La nostra squadra ha vinto la partita.",
+    "week": 4
+  },
+  {
+    "id": "V310",
+    "es": "empatar",
+    "it": "pareggiare",
+    "exampleEs": "Los dos equipos empataron.",
+    "exampleIt": "Le due squadre hanno pareggiato.",
+    "week": 4
+  },
+  {
+    "id": "V311",
+    "es": "aficionado",
+    "it": "appassionato; tifoso",
+    "exampleEs": "Es aficionado al cine.",
+    "exampleIt": "È appassionato di cinema.",
+    "week": 4
+  },
+  {
+    "id": "V312",
+    "es": "película",
+    "it": "film",
+    "exampleEs": "Vimos una película divertida.",
+    "exampleIt": "Abbiamo visto un film divertente.",
+    "week": 4
+  },
+  {
+    "id": "V313",
+    "es": "guion",
+    "it": "sceneggiatura; trattino",
+    "exampleEs": "El guion es muy original.",
+    "exampleIt": "La sceneggiatura è molto originale.",
+    "week": 5
+  },
+  {
+    "id": "V314",
+    "es": "escenario",
+    "it": "palcoscenico; scenario",
+    "exampleEs": "Los actores salieron al escenario.",
+    "exampleIt": "Gli attori sono usciti sul palcoscenico.",
+    "week": 5
+  },
+  {
+    "id": "V315",
+    "es": "actuación",
+    "it": "esibizione; interpretazione",
+    "exampleEs": "Me encantó su actuación.",
+    "exampleIt": "Mi è piaciuta moltissimo la sua interpretazione.",
+    "week": 5
+  },
+  {
+    "id": "V316",
+    "es": "entrada",
+    "it": "biglietto d'ingresso; entrata",
+    "exampleEs": "Compré dos entradas para el concierto.",
+    "exampleIt": "Ho comprato due biglietti per il concerto.",
+    "week": 5
+  },
+  {
+    "id": "V317",
+    "es": "estreno",
+    "it": "prima; debutto",
+    "exampleEs": "Fuimos al estreno de la película.",
+    "exampleIt": "Siamo andati alla prima del film.",
+    "week": 5
+  },
+  {
+    "id": "V318",
+    "es": "exposición",
+    "it": "mostra; esposizione",
+    "exampleEs": "Visitamos una exposición de arte.",
+    "exampleIt": "Abbiamo visitato una mostra d'arte.",
+    "week": 5
+  },
+  {
+    "id": "V319",
+    "es": "cuadro",
+    "it": "quadro",
+    "exampleEs": "El cuadro está en el museo.",
+    "exampleIt": "Il quadro è nel museo.",
+    "week": 6
+  },
+  {
+    "id": "V320",
+    "es": "novela",
+    "it": "romanzo",
+    "exampleEs": "Estoy leyendo una novela histórica.",
+    "exampleIt": "Sto leggendo un romanzo storico.",
+    "week": 6
+  },
+  {
+    "id": "V321",
+    "es": "cuento",
+    "it": "racconto; fiaba",
+    "exampleEs": "Leí un cuento a los niños.",
+    "exampleIt": "Ho letto una fiaba ai bambini.",
+    "week": 6
+  },
+  {
+    "id": "V322",
+    "es": "personaje",
+    "it": "personaggio",
+    "exampleEs": "Mi personaje favorito es Pablo.",
+    "exampleIt": "Il mio personaggio preferito è Pablo.",
+    "week": 6
+  },
+  {
+    "id": "V323",
+    "es": "argumento",
+    "it": "trama; argomentazione",
+    "exampleEs": "El argumento de la novela es sencillo.",
+    "exampleIt": "La trama del romanzo è semplice.",
+    "week": 6
+  },
+  {
+    "id": "V324",
+    "es": "desenlace",
+    "it": "epilogo; conclusione",
+    "exampleEs": "El desenlace me sorprendió.",
+    "exampleIt": "Il finale mi ha sorpreso.",
+    "week": 6
+  },
+  {
+    "id": "V325",
+    "es": "editorial",
+    "it": "casa editrice; editoriale",
+    "exampleEs": "Una editorial publicó su novela.",
+    "exampleIt": "Una casa editrice ha pubblicato il suo romanzo.",
+    "week": 7
+  },
+  {
+    "id": "V326",
+    "es": "biblioteca",
+    "it": "biblioteca",
+    "exampleEs": "Estudio en la biblioteca.",
+    "exampleIt": "Studio in biblioteca.",
+    "week": 7
+  },
+  {
+    "id": "V327",
+    "es": "librería",
+    "it": "libreria; negozio di libri",
+    "exampleEs": "Compré el libro en una librería.",
+    "exampleIt": "Ho comprato il libro in una libreria.",
+    "week": 7
+  },
+  {
+    "id": "V328",
+    "es": "marcapáginas",
+    "it": "segnalibro",
+    "exampleEs": "Uso un marcapáginas de papel.",
+    "exampleIt": "Uso un segnalibro di carta.",
+    "week": 7
+  },
+  {
+    "id": "V329",
+    "es": "fiesta",
+    "it": "festa",
+    "exampleEs": "Organizamos una fiesta sorpresa.",
+    "exampleIt": "Organizziamo una festa a sorpresa.",
+    "week": 7
+  },
+  {
+    "id": "V330",
+    "es": "invitación",
+    "it": "invito",
+    "exampleEs": "Gracias por la invitación.",
+    "exampleIt": "Grazie per l'invito.",
+    "week": 7
+  },
+  {
+    "id": "V331",
+    "es": "anfitrión",
+    "it": "padrone di casa; ospitante",
+    "exampleEs": "El anfitrión nos recibió con una sonrisa.",
+    "exampleIt": "Il padrone di casa ci ha accolti con un sorriso.",
+    "week": 8
+  },
+  {
+    "id": "V332",
+    "es": "invitado",
+    "it": "invitato; ospite",
+    "exampleEs": "Llegaron todos los invitados.",
+    "exampleIt": "Sono arrivati tutti gli invitati.",
+    "week": 8
+  },
+  {
+    "id": "V333",
+    "es": "brindar",
+    "it": "brindare; offrire",
+    "exampleEs": "Brindamos por tu éxito.",
+    "exampleIt": "Brindiamo al tuo successo.",
+    "week": 8
+  },
+  {
+    "id": "V334",
+    "es": "regalo",
+    "it": "regalo",
+    "exampleEs": "Te he comprado un regalo.",
+    "exampleIt": "Ti ho comprato un regalo.",
+    "week": 8
+  },
+  {
+    "id": "V335",
+    "es": "cumpleaños",
+    "it": "compleanno",
+    "exampleEs": "Hoy es su cumpleaños.",
+    "exampleIt": "Oggi è il suo compleanno.",
+    "week": 8
+  },
+  {
+    "id": "V336",
+    "es": "aniversario",
+    "it": "anniversario",
+    "exampleEs": "Celebramos nuestro aniversario.",
+    "exampleIt": "Festeggiamo il nostro anniversario.",
+    "week": 8
+  },
+  {
+    "id": "V337",
+    "es": "boda",
+    "it": "matrimonio; cerimonia nuziale",
+    "exampleEs": "Nos invitaron a una boda.",
+    "exampleIt": "Ci hanno invitati a un matrimonio.",
+    "week": 9
+  },
+  {
+    "id": "V338",
+    "es": "abrazo",
+    "it": "abbraccio",
+    "exampleEs": "Te mando un abrazo.",
+    "exampleIt": "Ti mando un abbraccio.",
+    "week": 9
+  },
+  {
+    "id": "V339",
+    "es": "saludar",
+    "it": "salutare",
+    "exampleEs": "Saludó a sus vecinos.",
+    "exampleIt": "Ha salutato i suoi vicini.",
+    "week": 9
+  },
+  {
+    "id": "V340",
+    "es": "despedirse",
+    "it": "congedarsi; salutare",
+    "exampleEs": "Se despidió de sus amigos.",
+    "exampleIt": "Ha salutato i suoi amici prima di andare via.",
+    "week": 9
+  },
+  {
+    "id": "V341",
+    "es": "disculparse",
+    "it": "scusarsi",
+    "exampleEs": "Se disculpó por el retraso.",
+    "exampleIt": "Si è scusato per il ritardo.",
+    "week": 9
+  },
+  {
+    "id": "V342",
+    "es": "perdonar",
+    "it": "perdonare",
+    "exampleEs": "Espero que puedas perdonarme.",
+    "exampleIt": "Spero che tu possa perdonarmi.",
+    "week": 9
+  },
+  {
+    "id": "V343",
+    "es": "agradecer",
+    "it": "ringraziare; apprezzare",
+    "exampleEs": "Te agradezco tu ayuda.",
+    "exampleIt": "Ti ringrazio per il tuo aiuto.",
+    "week": 10
+  },
+  {
+    "id": "V344",
+    "es": "felicitar",
+    "it": "congratularsi; fare gli auguri",
+    "exampleEs": "Quiero felicitarte por tu éxito.",
+    "exampleIt": "Voglio congratularmi con te per il tuo successo.",
+    "week": 10
+  },
+  {
+    "id": "V345",
+    "es": "acompañar",
+    "it": "accompagnare",
+    "exampleEs": "¿Me acompañas al museo?",
+    "exampleIt": "Mi accompagni al museo?",
+    "week": 10
+  },
+  {
+    "id": "V346",
+    "es": "compartir",
+    "it": "condividere",
+    "exampleEs": "Compartimos la comida.",
+    "exampleIt": "Condividiamo il cibo.",
+    "week": 10
+  },
+  {
+    "id": "V347",
+    "es": "apoyar",
+    "it": "sostenere; appoggiare",
+    "exampleEs": "Mis amigos me apoyan.",
+    "exampleIt": "I miei amici mi sostengono.",
+    "week": 10
+  },
+  {
+    "id": "V348",
+    "es": "discutir",
+    "it": "discutere; litigare",
+    "exampleEs": "Discutieron por un malentendido.",
+    "exampleIt": "Hanno litigato per un malinteso.",
+    "week": 10
+  },
+  {
+    "id": "V349",
+    "es": "malentendido",
+    "it": "malinteso",
+    "exampleEs": "Todo fue un malentendido.",
+    "exampleIt": "È stato tutto un malinteso.",
+    "week": 11
+  },
+  {
+    "id": "V350",
+    "es": "resolver",
+    "it": "risolvere",
+    "exampleEs": "Podemos resolver el problema juntos.",
+    "exampleIt": "Possiamo risolvere il problema insieme.",
+    "week": 11
+  },
+  {
+    "id": "V351",
+    "es": "costumbre",
+    "it": "abitudine; usanza",
+    "exampleEs": "Es una costumbre local.",
+    "exampleIt": "È un'usanza locale.",
+    "week": 11
+  },
+  {
+    "id": "V352",
+    "es": "tradición",
+    "it": "tradizione",
+    "exampleEs": "Mantenemos esta tradición.",
+    "exampleIt": "Manteniamo questa tradizione.",
+    "week": 11
+  },
+  {
+    "id": "V353",
+    "es": "patrimonio",
+    "it": "patrimonio",
+    "exampleEs": "Protegemos el patrimonio cultural.",
+    "exampleIt": "Proteggiamo il patrimonio culturale.",
+    "week": 11
+  },
+  {
+    "id": "V354",
+    "es": "artesanía",
+    "it": "artigianato",
+    "exampleEs": "Compramos artesanía local.",
+    "exampleIt": "Abbiamo comprato prodotti dell'artigianato locale.",
+    "week": 11
+  },
+  {
+    "id": "V355",
+    "es": "feria",
+    "it": "fiera",
+    "exampleEs": "Visitamos una feria del libro.",
+    "exampleIt": "Abbiamo visitato una fiera del libro.",
+    "week": 12
+  },
+  {
+    "id": "V356",
+    "es": "espectáculo",
+    "it": "spettacolo",
+    "exampleEs": "El espectáculo empieza a las ocho.",
+    "exampleIt": "Lo spettacolo inizia alle otto.",
+    "week": 12
+  },
+  {
+    "id": "V357",
+    "es": "público",
+    "it": "pubblico",
+    "exampleEs": "El público aplaudió.",
+    "exampleIt": "Il pubblico ha applaudito.",
+    "week": 12
+  },
+  {
+    "id": "V358",
+    "es": "aplaudir",
+    "it": "applaudire",
+    "exampleEs": "Todos empezaron a aplaudir.",
+    "exampleIt": "Tutti hanno iniziato ad applaudire.",
+    "week": 12
+  },
+  {
+    "id": "V359",
+    "es": "divertirse",
+    "it": "divertirsi",
+    "exampleEs": "Nos divertimos mucho ayer.",
+    "exampleIt": "Ieri ci siamo divertiti molto.",
+    "week": 12
+  },
+  {
+    "id": "V360",
+    "es": "aburrirse",
+    "it": "annoiarsi",
+    "exampleEs": "Nunca me aburro leyendo.",
+    "exampleIt": "Non mi annoio mai leggendo.",
+    "week": 12
   }
 ]
