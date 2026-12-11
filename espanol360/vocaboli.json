@@ -3166,5 +3166,189 @@
     "exampleEs": "Hay un pueblo cercano.",
     "exampleIt": "C'è un paese vicino.",
     "week": 12
+  },
+  {
+    "id": "V421",
+    "es": "acercarse",
+    "it": "avvicinarsi",
+    "exampleEs": "Acércate a la ventanilla.",
+    "exampleIt": "Avvicinati allo sportello.",
+    "week": 2
+  },
+  {
+    "id": "V422",
+    "es": "alejarse",
+    "it": "allontanarsi",
+    "exampleEs": "No te alejes del grupo.",
+    "exampleIt": "Non allontanarti dal gruppo.",
+    "week": 2
+  },
+  {
+    "id": "V423",
+    "es": "esquina",
+    "it": "angolo",
+    "exampleEs": "La tienda está en la esquina.",
+    "exampleIt": "Il negozio è all'angolo.",
+    "week": 2
+  },
+  {
+    "id": "V424",
+    "es": "paso de peatones",
+    "it": "attraversamento pedonale",
+    "exampleEs": "Cruza por el paso de peatones.",
+    "exampleIt": "Attraversa sulle strisce pedonali.",
+    "week": 2
+  },
+  {
+    "id": "V425",
+    "es": "acceso",
+    "it": "accesso",
+    "exampleEs": "El acceso es gratuito.",
+    "exampleIt": "L'accesso è gratuito.",
+    "week": 2
+  },
+  {
+    "id": "V426",
+    "es": "carril",
+    "it": "corsia",
+    "exampleEs": "Cambia de carril con cuidado.",
+    "exampleIt": "Cambia corsia con attenzione.",
+    "week": 2
+  },
+  {
+    "id": "V427",
+    "es": "frontera",
+    "it": "confine",
+    "exampleEs": "Cruzamos la frontera ayer.",
+    "exampleIt": "Abbiamo attraversato il confine ieri.",
+    "week": 3
+  },
+  {
+    "id": "V428",
+    "es": "pasaporte",
+    "it": "passaporto",
+    "exampleEs": "Enséñame tu pasaporte.",
+    "exampleIt": "Mostrami il passaporto.",
+    "week": 3
+  },
+  {
+    "id": "V429",
+    "es": "visado",
+    "it": "visto",
+    "exampleEs": "Necesito solicitar un visado.",
+    "exampleIt": "Devo richiedere un visto.",
+    "week": 3
+  },
+  {
+    "id": "V430",
+    "es": "asiento",
+    "it": "posto a sedere",
+    "exampleEs": "Prefiero un asiento junto a la ventana.",
+    "exampleIt": "Preferisco un posto vicino al finestrino.",
+    "week": 3
+  },
+  {
+    "id": "V431",
+    "es": "ventanilla",
+    "it": "sportello; finestrino",
+    "exampleEs": "Compra el billete en la ventanilla.",
+    "exampleIt": "Compra il biglietto allo sportello.",
+    "week": 3
+  },
+  {
+    "id": "V432",
+    "es": "disponibilidad",
+    "it": "disponibilità",
+    "exampleEs": "¿Hay disponibilidad para mañana?",
+    "exampleIt": "C'è disponibilità per domani?",
+    "week": 3
+  },
+  {
+    "id": "V433",
+    "es": "recorrido",
+    "it": "percorso",
+    "exampleEs": "El recorrido dura dos horas.",
+    "exampleIt": "Il percorso dura due ore.",
+    "week": 4
+  },
+  {
+    "id": "V434",
+    "es": "documentación",
+    "it": "documentazione",
+    "exampleEs": "Trae toda la documentación.",
+    "exampleIt": "Porta tutta la documentazione.",
+    "week": 4
+  },
+  {
+    "id": "V435",
+    "es": "turno de espera",
+    "it": "turno di attesa",
+    "exampleEs": "Espera a que llegue tu turno de espera.",
+    "exampleIt": "Aspetta che arrivi il tuo turno.",
+    "week": 4
+  },
+  {
+    "id": "V436",
+    "es": "cola",
+    "it": "fila; coda",
+    "exampleEs": "Hay una cola muy larga.",
+    "exampleIt": "C'è una fila molto lunga.",
+    "week": 4
+  },
+  {
+    "id": "V437",
+    "es": "oficina de correos",
+    "it": "ufficio postale",
+    "exampleEs": "Voy a la oficina de correos.",
+    "exampleIt": "Vado all'ufficio postale.",
+    "week": 4
+  },
+  {
+    "id": "V438",
+    "es": "envío",
+    "it": "spedizione",
+    "exampleEs": "El envío tarda tres días.",
+    "exampleIt": "La spedizione impiega tre giorni.",
+    "week": 4
+  },
+  {
+    "id": "V439",
+    "es": "paquete",
+    "it": "pacco",
+    "exampleEs": "He recibido un paquete.",
+    "exampleIt": "Ho ricevuto un pacco.",
+    "week": 5
+  },
+  {
+    "id": "V440",
+    "es": "sobre",
+    "it": "busta; sopra",
+    "exampleEs": "Mete la carta en el sobre.",
+    "exampleIt": "Metti la lettera nella busta.",
+    "week": 5
+  },
+  {
+    "id": "V441",
+    "es": "remitente",
+    "it": "mittente",
+    "exampleEs": "Escribe el nombre del remitente.",
+    "exampleIt": "Scrivi il nome del mittente.",
+    "week": 5
+  },
+  {
+    "id": "V442",
+    "es": "destinatario",
+    "it": "destinatario",
+    "exampleEs": "Comprueba la dirección del destinatario.",
+    "exampleIt": "Controlla l'indirizzo del destinatario.",
+    "week": 5
+  },
+  {
+    "id": "V443",
+    "es": "extraviar",
+    "it": "smarrire",
+    "exampleEs": "He extraviado mis documentos.",
+    "exampleIt": "Ho smarrito i miei documenti.",
+    "week": 5
   }
 ]
