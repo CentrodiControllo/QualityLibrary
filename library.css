@@ -539,3 +539,20 @@ body[data-view="backup"] #search {display:none}
 .spanish-reader-page{padding:1rem;border-radius:12px;line-height:1.75;overflow-wrap:anywhere}.spanish-reader-page[data-reader-theme=light]{background:#faf7f1;color:#262125}.spanish-reader-page[data-reader-theme=dark]{background:#211c23;color:#f4edf1}.spanish-reader-page .spanish-prose{color:inherit}.spanish-reader-page [hidden]{display:none!important}
 
 .spanish-mobile-controls{display:none}@media(max-width:760px){.spanish-mobile-controls{display:flex;gap:.5rem;flex-wrap:wrap;margin:.5rem 0}.spanish-layout.academy-study{display:flex;flex-direction:column;min-width:0}.spanish-layout:not(.spanish-menu-open)>.academy-outline,.spanish-layout:not(.spanish-help-open)>.academy-notes{display:none}.spanish-layout>.academy-stage{width:100%;min-width:0;box-sizing:border-box}.spanish-layout>.academy-outline,.spanish-layout>.academy-notes{width:100%;box-sizing:border-box}}
+
+/* Academy AI: independent from the existing course editor and document reader. */
+.academy-ai-wrap { padding-bottom: 0; }
+.academy-ai { border:1px solid var(--line);border-radius:var(--glass-radius);padding:.8rem;background:var(--surface);min-width:0; }
+.academy-ai>summary {cursor:pointer;font-weight:700;color:var(--control-ink);padding:.38rem 0;}
+.academy-ai-note,.academy-ai small {color:var(--muted);}
+.academy-ai-options {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;}
+.academy-ai :is(input,textarea,select){width:100%;min-width:0;}
+.academy-ai-identity {align-items:end;gap:.5rem;}
+.academy-ai-identity label {flex:1;min-width:10rem;}
+.academy-ai-log:not(:empty){max-height:46dvh;overflow-y:auto;display:flex;flex-direction:column;gap:.55rem;border:1px solid var(--line);border-radius:12px;padding:.65rem;margin:.75rem 0;}
+.academy-ai-message {padding:.6rem .8rem;border:1px solid var(--line);border-radius:12px;max-width:92%;overflow-wrap:anywhere;white-space:pre-wrap;}
+.academy-ai-message.user {align-self:flex-end;background:var(--pale);}
+.academy-ai-message.assistant {align-self:flex-start;background:var(--control-surface);}
+.academy-ai-message p {margin:.3rem 0;}
+.academy-ai-actions {gap:.55rem;flex-wrap:wrap;}
+@media(max-width:600px){.academy-ai-options{grid-template-columns:1fr 1fr}.academy-ai-options label:first-child{grid-column:1/-1}}
