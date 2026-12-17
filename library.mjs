@@ -1,3 +1,4 @@
+import {initAcademyAI} from './academy-ai.mjs?v=1';
 import {
   auth, db, registerLibrary, openCatalogPdf, clearPdf, restoreFolders,
   navigatePdf, zoomPdf, findPdfPages, makeCoverFromPdf, downloadCatalogHtml
@@ -28,6 +29,7 @@ let currentPage;
 let bookmarks = [];
 let searchGeneration = 0;
 startWorkspace({ db, openDocument: read });
+const academyAI = initAcademyAI(() => auth.currentUser);
 if ('serviceWorker' in navigator) {
  let previousController = navigator.serviceWorker.controller;
  navigator.serviceWorker.addEventListener('controllerchange', () => {
@@ -317,6 +319,7 @@ registerLibrary({
 onAuthStateChanged(auth, (user) => {
   unsubscribe?.();
   userId = user?.uid;
+  academyAI.setUser(user);
   setWorkspaceUser(userId);
   items = [];
   active = undefined;
