@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=espanol360-4"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
+<title>Quality Library</title><meta name="theme-color" content="#9F3655"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./library.css?v=academy-ai-1"><link rel="icon" href="./library-icon.svg" type="image/svg+xml">
 </head>
 <body data-view="scrivania">
 <aside class="sidebar">
@@ -40,7 +40,27 @@
   <section id="catalog" class="panel catalog" data-page="biblioteca" hidden><div class="head"><h2>Biblioteca</h2><button id="favorites" aria-pressed="false" disabled>Preferiti</button></div><div class="body row"><label class="inline">Categoria <select id="category-filter" disabled><option value="">Tutte</option></select></label><button id="view-toggle" aria-pressed="true" disabled>Vista elenco</button></div><div id="documents" class="body">Accedi per visualizzare il catalogo.</div></section>
   <section id="cards" class="panel catalog" data-page="schede-rapide" hidden><div class="head"><h2>Schede rapide</h2><button id="new-card" class="primary" disabled>Nuova scheda</button></div><div id="cards-list" class="body">Accedi per consultare le schede.</div></section>
   <section id="collections" class="panel catalog" data-page="raccolte" hidden><div class="head"><h2>Raccolte</h2><button id="new-collection" class="primary" disabled>Nuova raccolta</button></div><div id="collections-list" class="body">Accedi per consultare le raccolte.</div></section>
-  <section id="courses" class="panel catalog" data-page="academy" hidden><div class="head"><h2>Academy</h2><button id="new-course" class="primary" disabled>Nuovo corso</button></div><div id="courses-list" class="body">Accedi per consultare i corsi.</div></section>
+  <section id="courses" class="panel catalog" data-page="academy" hidden><div class="head"><h2>Academy</h2><button id="new-course" class="primary" disabled>Nuovo corso</button></div><div class="body academy-ai-wrap">
+    <details id="academy-ai" class="academy-ai">
+      <summary>Assistente IA — studio e lingue</summary>
+      <p class="academy-ai-note">GPT-6 Luna · budget gestito da ControlRoom. Conversazione testuale, traduzioni e un esercizio alla volta.</p>
+      <div id="academy-ai-identity" class="row academy-ai-identity" hidden>
+        <label>Codice utente per autorizzazione <input id="academy-ai-uid" readonly></label><button type="button" id="academy-ai-copy">Copia codice utente</button>
+      </div>
+      <form id="academy-ai-form">
+        <div class="academy-ai-options">
+          <label>Modalità<select id="academy-ai-mode"><option value="conversation">Conversazione</option><option value="translation">Traduzione</option><option value="exercise">Esercizi</option><option value="study">Tutor studio</option></select></label>
+          <label>Lingua<select id="academy-ai-language"><option value="es">Spagnolo</option><option value="en">Inglese</option><option value="it">Italiano</option><option value="fr">Francese</option><option value="de">Tedesco</option><option value="zh">Cinese</option></select></label>
+          <label>Livello<select id="academy-ai-level"><option>A1</option><option>A2</option><option selected>B1</option><option>B2</option><option>C1</option></select></label>
+        </div>
+        <div id="academy-ai-log" class="academy-ai-log" role="log" aria-live="polite" aria-label="Conversazione IA"></div>
+        <label>Messaggio<textarea id="academy-ai-input" rows="3" maxlength="1800" placeholder="Scrivi un messaggio" disabled></textarea></label>
+        <div class="row academy-ai-actions"><button type="submit" class="primary" id="academy-ai-send" disabled>Invia</button><button type="button" id="academy-ai-start" hidden disabled>Proponi esercizio</button><button type="button" id="academy-ai-reset" disabled>Nuova conversazione</button></div>
+        <p id="academy-ai-status" role="status">Accedi per utilizzare l’assistente IA.</p>
+      </form>
+      <small>Solo testo inserito qui e fino a tre scambi recenti vengono inviati. Non vengono caricati PDF, appunti o documenti della biblioteca. Non inserire dati personali o aziendali riservati. La conversazione rimane in memoria e si cancella cambiando modalità, lingua, livello o account.</small>
+    </details>
+  </div><div id="courses-list" class="body">Accedi per consultare i corsi.</div></section>
   <section id="data-tools" class="panel catalog" data-page="backup" hidden>
     <div class="head"><h2>Backup e cestino</h2></div>
     <div class="body">
@@ -179,5 +199,5 @@
       </div>
       <p id="firestore-status" role="status"></p>
     </section></div>
-</main><script type="module" src="./appearance.mjs?v=category-columns-1"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=espanol360-4"></script>
+</main><script type="module" src="./appearance.mjs?v=category-columns-1"></script><script type="module" src="./glass.mjs?v=1"></script><script type="module" src="./views.mjs?v=sections-1"></script><script type="module" src="./library.mjs?v=academy-ai-1"></script>
 </body></html>
